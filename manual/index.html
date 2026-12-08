@@ -1,0 +1,1530 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UCalendar 用户手册 v3.8.0</title>
+<meta name="description" content="UCalendar 用户手册：安装、日程、待办、桌面组件、AI 秘书、截图贴图与隐私速览。">
+<meta name="theme-color" content="#080b09">
+<link rel="canonical" href="https://tobaba.github.io/ucalendar-site/manual/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="UCalendar 用户手册 v3.8.0">
+<meta property="og:description" content="UCalendar 用户手册：安装、日程、待办、桌面组件、AI 秘书、截图贴图与隐私速览。">
+<meta property="og:url" content="https://tobaba.github.io/ucalendar-site/manual/">
+<meta property="og:image" content="https://tobaba.github.io/ucalendar-site/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="UCalendar 用户手册 v3.8.0">
+<meta name="twitter:description" content="UCalendar 用户手册：安装、日程、待办、桌面组件、AI 秘书、截图贴图与隐私速览。">
+<meta name="twitter:image" content="https://tobaba.github.io/ucalendar-site/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23211f1a'/%3E%3Crect x='14' y='16' width='36' height='32' rx='6' fill='none' stroke='%23f4efe5' stroke-width='3'/%3E%3Cpath d='M14 26h36' stroke='%23f4efe5' stroke-width='3'/%3E%3Cpath d='M24 12v8M40 12v8' stroke='%23c4472d' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='37' r='4' fill='%23c4472d'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="manual.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "UCalendar 用户手册 v3.8.0",
+  "description": "UCalendar 用户手册：安装、日程、待办、桌面组件、AI 秘书、截图贴图与隐私速览。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-08",
+  "version": "3.8.0",
+  "url": "https://tobaba.github.io/ucalendar-site/manual/",
+  "author": { "@type": "Person", "name": "Tobaba" },
+  "about": { "@type": "SoftwareApplication", "name": "UCalendar", "applicationCategory": "DesktopApplication", "operatingSystem": "Windows 10, Windows 11" }
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#manual-content">跳到正文</a>
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+
+<div class="manual-shell">
+  <aside class="manual-sidebar" id="manual-sidebar" aria-label="手册导航">
+    <a class="brand" href="../" aria-label="返回 UCalendar 官网">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="8" width="48" height="48" rx="14" fill="#101612"/><rect x="17" y="19" width="30" height="27" rx="5" fill="none" stroke="#e9e5d6" stroke-width="2.5"/><path d="M17 28h30" stroke="#e9e5d6" stroke-width="2.5"/><path d="M25 15v7M39 15v7" stroke="#7bd7b1" stroke-width="3.5" stroke-linecap="round"/><circle cx="32" cy="37" r="3.5" fill="#7bd7b1"/></svg>
+      <b>UCalendar</b><span class="brand-ver">v3.8.0</span>
+    </a>
+    <p class="side-sub">Windows 桌面日历 · 待办 · AI 秘书</p>
+    <p class="side-label">章节</p>
+
+    <div class="manual-nav-scroll">
+      <nav class="manual-nav" aria-label="手册章节">
+        <div class="nav-group"><p class="nav-label">开始使用</p><div class="nav-chapter" data-chapter="0-五分钟上手"><a class="nav-link" href="#0-五分钟上手"><span class="nav-num">00</span><span>五分钟上手</span></a><div class="nav-sub"><a href="#01-按你的情况找答案"><span>0.1</span>按你的情况找答案</a><a href="#02-日程待办便签怎么分"><span>0.2</span>日程、待办、便签怎么分</a></div></div><div class="nav-chapter" data-chapter="1-功能地图"><a class="nav-link" href="#1-功能地图"><span class="nav-num">01</span><span>功能地图</span></a></div><div class="nav-chapter" data-chapter="2-安装与首次运行"><a class="nav-link" href="#2-安装与首次运行"><span class="nav-num">02</span><span>安装与首次运行</span></a><div class="nav-sub"><a href="#21-运行前提"><span>2.1</span>运行前提</a><a href="#22-首次启动会发生什么"><span>2.2</span>首次启动会发生什么</a><a href="#23-首启默认值开箱即见完整效果随时可改"><span>2.3</span>首启默认值（开箱即见完整效果，随时可改）</a><a href="#24-退出"><span>2.4</span>退出</a></div></div><div class="nav-chapter" data-chapter="3-四个入口"><a class="nav-link" href="#3-四个入口"><span class="nav-num">03</span><span>四个入口</span></a><div class="nav-sub"><a href="#31-任务栏时钟左键"><span>3.1</span>任务栏时钟（左键）</a><a href="#32-windows-托盘图标v1517-起"><span>3.2</span>Windows 托盘图标（v1.5.17 起）</a><a href="#33-全局热键"><span>3.3</span>全局热键</a><a href="#34-右键菜单"><span>3.4</span>右键菜单</a><a href="#35-行为细节"><span>3.5</span>行为细节</a></div></div></div><div class="nav-group"><p class="nav-label">日程与待办</p><div class="nav-chapter" data-chapter="4-主面板"><a class="nav-link" href="#4-主面板"><span class="nav-num">04</span><span>主面板</span></a><div class="nav-sub"><a href="#41-左栏自上而下"><span>4.1</span>左栏（自上而下）</a><a href="#42-右栏自上而下"><span>4.2</span>右栏（自上而下）</a><a href="#43-月历"><span>4.3</span>月历</a><a href="#44-面板底部工具条"><span>4.4</span>面板底部工具条</a><a href="#45-日迹"><span>4.5</span>日迹</a><a href="#46-截图与贴图pro"><span>4.6</span>截图与贴图</a><a href="#47-隐私速览pro"><span>4.7</span>隐私速览</a></div></div><div class="nav-chapter" data-chapter="5-日程"><a class="nav-link" href="#5-日程"><span class="nav-num">05</span><span>日程</span></a><div class="nav-sub"><a href="#51-新建"><span>5.1</span>新建</a><a href="#52-字段"><span>5.2</span>字段</a><a href="#53-黄历择时建议"><span>5.3</span>黄历择时建议</a><a href="#54-重复日程的提醒"><span>5.4</span>重复日程的提醒</a><a href="#55-日历订阅与-ics-导入"><span>5.5</span>日历订阅与 ICS 导入</a><a href="#56-日程管理页"><span>5.6</span>日程管理页</a></div></div><div class="nav-chapter" data-chapter="6-待办"><a class="nav-link" href="#6-待办"><span class="nav-num">06</span><span>待办</span></a><div class="nav-sub"><a href="#61-分段过滤"><span>6.1</span>分段过滤</a><a href="#62-批量删除可撤销"><span>6.2</span>批量删除（可撤销）</a><a href="#63-删除与回收站"><span>6.3</span>删除与回收站</a><a href="#64-待办管理页"><span>6.4</span>待办管理页</a></div></div><div class="nav-chapter" data-chapter="7-自然语言快速添加"><a class="nav-link" href="#7-自然语言快速添加"><span class="nav-num">07</span><span>自然语言快速添加</span></a></div><div class="nav-chapter" data-chapter="8-提醒与语音播报"><a class="nav-link" href="#8-提醒与语音播报"><span class="nav-num">08</span><span>提醒与语音播报</span></a><div class="nav-sub"><a href="#81-日程--待办提醒"><span>8.1</span>日程 / 待办提醒</a><a href="#82-整点报时默认开启"><span>8.2</span>整点报时（默认开启）</a><a href="#83-久坐提醒默认开启"><span>8.3</span>久坐提醒（默认开启）</a></div></div></div><div class="nav-group"><p class="nav-label">桌面与 AI</p><div class="nav-chapter" data-chapter="9-桌面组件"><a class="nav-link" href="#9-桌面组件"><span class="nav-num">09</span><span>桌面组件</span></a><div class="nav-sub"><a href="#91-开关与摆位"><span>9.1</span>开关与摆位</a><a href="#92-组件清单16-款"><span>9.2</span>组件清单（16 款）</a><a href="#93-组件工具栏"><span>9.3</span>组件工具栏</a><a href="#94-鼠标穿透与窗口层级v1518-调整"><span>9.4</span>鼠标穿透与窗口层级（v1.5.18 调整）</a><a href="#95-贴边隐藏prowindows"><span>9.5</span>贴边隐藏</a><a href="#96-其他"><span>9.6</span>其他</a><a href="#97-每日打卡与健康快记pro"><span>9.7</span>每日打卡与健康快记</a></div></div><div class="nav-chapter" data-chapter="10-天气"><a class="nav-link" href="#10-天气"><span class="nav-num">10</span><span>天气</span></a></div><div class="nav-chapter" data-chapter="11-ai-私人秘书"><a class="nav-link" href="#11-ai-私人秘书"><span class="nav-num">11</span><span>AI 私人秘书</span></a><div class="nav-sub"><a href="#111-打开方式"><span>11.1</span>打开方式</a><a href="#112-配置模型服务设置--ai-大模型"><span>11.2</span>配置模型服务（设置 → AI 大模型）</a><a href="#113-对话"><span>11.3</span>对话</a><a href="#114-会话管理"><span>11.4</span>会话管理</a><a href="#115-智能体"><span>11.5</span>智能体</a><a href="#116-工具与安全边界"><span>11.6</span>工具与安全边界</a></div></div></div><div class="nav-group"><p class="nav-label">设置与数据</p><div class="nav-chapter" data-chapter="12-设置全解"><a class="nav-link" href="#12-设置全解"><span class="nav-num">12</span><span>设置全解</span></a><div class="nav-sub"><a href="#121-基本设置"><span>12.1</span>基本设置</a><a href="#122-语音提醒"><span>12.2</span>语音提醒</a><a href="#123-桌面插件"><span>12.3</span>桌面插件</a><a href="#124-世界时钟"><span>12.4</span>世界时钟</a><a href="#125-节假日管理"><span>12.5</span>节假日管理</a><a href="#126-ai-大模型"><span>12.6</span>AI 大模型</a><a href="#127-我的智能体"><span>12.7</span>我的智能体</a></div></div><div class="nav-chapter" data-chapter="13-数据备份与迁移"><a class="nav-link" href="#13-数据备份与迁移"><span class="nav-num">13</span><span>数据、备份与迁移</span></a><div class="nav-sub"><a href="#131-数据目录在哪"><span>13.1</span>数据目录在哪</a><a href="#132-数据目录里有什么"><span>13.2</span>数据目录里有什么</a><a href="#133-备份与换机"><span>13.3</span>备份与换机</a><a href="#134-卸载--彻底清除"><span>13.4</span>卸载 / 彻底清除</a></div></div></div><div class="nav-group"><p class="nav-label">帮助与附录</p><div class="nav-chapter" data-chapter="14-常见问题faq"><a class="nav-link" href="#14-常见问题faq"><span class="nav-num">14</span><span>常见问题（FAQ）</span></a></div><div class="nav-chapter" data-chapter="15-附录"><a class="nav-link" href="#15-附录"><span class="nav-num">15</span><span>附录</span></a><div class="nav-sub"><a href="#151-快捷键"><span>15.1</span>快捷键</a><a href="#152-常用路径"><span>15.2</span>常用路径</a><a href="#153-排查日志反馈问题时用"><span>15.3</span>排查日志（反馈问题时用）</a><a href="#154-术语速查"><span>15.4</span>术语速查</a></div></div></div>
+      </nav>
+    </div>
+
+    <div class="sidebar-foot">
+      <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>13.6 MB</small></a>
+      <div class="sidebar-links">
+        <button type="button" data-print>打印 / PDF</button>
+        <a href="https://github.com/tobaba/UCalendar" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://github.com/tobaba/UCalendar/issues/new?title=%5B%E6%89%8B%E5%86%8C%5D%20&body=%E9%97%AE%E9%A2%98%E6%89%80%E5%9C%A8%E7%AB%A0%E8%8A%82%EF%BC%9A%0A%0A%E5%85%B7%E4%BD%93%E9%97%AE%E9%A2%98%EF%BC%9A" target="_blank" rel="noopener">手册反馈 ↗</a>
+      </div>
+    </div>
+  </aside>
+
+  <div class="manual-page">
+    <main id="manual-content" class="manual-content">
+      <div class="manual-tools">
+        <div class="crumb">
+          <a href="../">UCalendar</a>
+          <span>/</span>
+          <b>用户手册</b>
+          <span class="crumb-version">v3.8.0</span>
+        </div>
+        <div class="tools-actions">
+          <button class="search-trigger tools-search" type="button" data-search-open aria-label="搜索手册">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" stroke-width="1.5"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span>搜索</span>
+            <kbd>Ctrl K</kbd>
+          </button>
+          <button class="icon-btn" type="button" data-print aria-label="打印或另存为 PDF">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M6 7V3.5h8V7M6 14H4.5A1.5 1.5 0 0 1 3 12.5v-4A1.5 1.5 0 0 1 4.5 7h11A1.5 1.5 0 0 1 17 8.5v4A1.5 1.5 0 0 1 15.5 14H14" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><rect x="6" y="11" width="8" height="5.5" rx="1" stroke="currentColor" stroke-width="1.4"/></svg>
+          </button>
+          <a class="icon-btn" href="https://github.com/tobaba/UCalendar" target="_blank" rel="noopener" aria-label="打开 GitHub">
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.7a8.3 8.3 0 0 0-2.6 16.2c.4.1.6-.2.6-.4v-1.5c-2.3.5-2.8-1-2.8-1a2.2 2.2 0 0 0-.9-1.2c-.8-.5.1-.5.1-.5.9.1 1.3.9 1.3.9.8 1.3 2.1.9 2.6.7.1-.6.3-1 .6-1.3-1.8-.2-3.7-.9-3.7-4a3.1 3.1 0 0 1 .8-2.2 2.9 2.9 0 0 1 .1-2.1s.7-.2 2.2.8a7.7 7.7 0 0 1 4 0c1.5-1 2.2-.8 2.2-.8.3.7.3 1.5.1 2.1a3.1 3.1 0 0 1 .8 2.2c0 3.1-1.9 3.8-3.7 4 .3.3.6.8.6 1.5v2.2c0 .2.1.5.6.4A8.3 8.3 0 0 0 10 1.7Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <section class="manual-hero" aria-labelledby="manual-title">
+  <div class="hero-copy">
+    <p class="hero-kicker">v3.8.0 <span>Windows 10 / 11</span></p>
+    <h1 id="manual-title">UCalendar 用户手册</h1>
+    <p class="hero-lead">从第一次打开，到每天顺手使用。</p>
+    <p class="hero-desc">日程、待办、桌面组件、AI 秘书、截图与隐私浏览，按需要查阅。</p>
+    <p class="hero-meta"><span>16 款桌面组件</span><span>28 套主题</span></p>
+    <nav class="quick-links" aria-label="常用入口">
+      <span>常用</span>
+      <a href="../#demo">看演示</a>
+      <a href="#01-按你的情况找答案">按情况找答案</a>
+      <a href="#0-五分钟上手">5 分钟上手</a>
+      <a href="#5-日程">新建日程</a>
+      <a href="#9-桌面组件">桌面组件</a>
+      <a href="#11-ai-私人秘书">AI 秘书</a>
+      <a href="#14-常见问题faq">遇到问题</a>
+    </nav>
+  </div>
+</section>
+
+      <div class="content-body">
+        <section id="0-五分钟上手" class="level2 chapter"><h2><span class="chapter-no">00</span><span class="chapter-name">五分钟上手</span><a class="heading-anchor" href="#0-五分钟上手" aria-label="本节链接">#</a></h2>
+<blockquote>
+<p><strong>不用一次学完。</strong> 你只要会「呼出面板、看日程、加待办」这三件事，就能日常使用；其他功能需要时再查。</p>
+</blockquote>
+<ol type="1">
+<li>下载 <code>UCalendar.exe</code>，<strong>放到一个固定的文件夹</strong>（比如 <code>D:\Tools\UCalendar\</code>）。 建议整个文件夹放在<strong>可写</strong>的位置——正式版会把数据放在程序旁边的 <code>data\</code> 里（见 <a href="#13-数据备份与迁移">§13</a>）。</li>
+<li>双击运行。程序<strong>常驻后台没有主窗口</strong>，任务栏右下角的时钟随即被接管（显示秒）。</li>
+<li><strong>左键点任务栏时钟</strong>（或按 <kbd>Ctrl+Alt+C</kbd>）→ 弹出主面板。</li>
+<li>已经有演示日程和待办铺在月历上——那是示例数据，点 <a href="#121-基本设置">设置 → 基本设置 → 演示数据 → 清除</a> 一键清掉即可换成你自己的日程。</li>
+<li>想让它开机就在：右键任务栏时钟 → 打开「<strong>开机自启</strong>」开关（或 设置 → 基本设置 → 开机启动）。</li>
+</ol>
+<blockquote>
+<p><strong>找不到程序？</strong> 它没有主窗口是正常的。点任务栏时钟或按 <kbd>Ctrl+Alt+C</kbd> 就能呼出；要彻底退出见 <a href="#24-退出">§2.4</a>。</p>
+</blockquote>
+<section id="01-按你的情况找答案" class="level3 section"><h3><span class="section-no">0.1</span><span class="section-name">按你的情况找答案</span><a class="heading-anchor" href="#01-按你的情况找答案" aria-label="本节链接">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>你的情况</th>
+<th>先看这里</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>刚下载，不知道从哪开始</td>
+<td>本章 → <a href="#22-首次启动会发生什么">§2.2 首次启动</a></td>
+</tr>
+<tr>
+<td>事情太多，日程和待办分不清</td>
+<td><a href="#02-日程待办便签怎么分">§0.2 三个词分清</a> → <a href="#5-日程">§5</a> / <a href="#6-待办">§6</a></td>
+</tr>
+<tr>
+<td>总忘事，想要到点提醒</td>
+<td><a href="#81-日程--待办提醒">§8.1 日程 / 待办提醒</a></td>
+</tr>
+<tr>
+<td>想让桌面好看又实用</td>
+<td><a href="#9-桌面组件">§9 桌面组件</a></td>
+</tr>
+<tr>
+<td>想用 AI，但不会配置</td>
+<td><a href="#112-配置模型服务设置--ai-大模型">§11.2 配置模型服务</a></td>
+</tr>
+<tr>
+<td>怕数据丢，想换电脑</td>
+<td><a href="#133-备份与换机">§13.3 备份与换机</a></td>
+</tr>
+<tr>
+<td>打不开、没声音、提醒不响</td>
+<td><a href="#14-常见问题faq">§14 常见问题</a></td>
+</tr>
+<tr>
+<td>看不懂「穿透 / 组件 / 面板」</td>
+<td><a href="#154-术语速查">§15.4 术语速查</a></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="02-日程待办便签怎么分" class="level3 section"><h3><span class="section-no">0.2</span><span class="section-name">日程、待办、便签怎么分</span><a class="heading-anchor" href="#02-日程待办便签怎么分" aria-label="本节链接">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>一句话理解</th>
+<th>适合放什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>日程</td>
+<td><strong>有开始和结束时间，会占住一段时间</strong></td>
+<td>开会、上课、看病、出差、约会</td>
+</tr>
+<tr>
+<td>待办</td>
+<td><strong>只要做完就行，通常有截止日，不占时间块</strong></td>
+<td>交报告、买东西、回消息、办手续</td>
+</tr>
+<tr>
+<td>便签</td>
+<td><strong>随手记，不提醒、不占日历</strong></td>
+<td>临时想法、电话、地址、会议记录</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>拿不准就记成「待办」：它不会占住日历，做完打勾即可；确定要几点做，再改成日程。</p>
+</blockquote>
+<hr />
+</section>
+</section>
+<section id="1-功能地图" class="level2 chapter"><h2><span class="chapter-no">01</span><span class="chapter-name">功能地图</span><a class="heading-anchor" href="#1-功能地图" aria-label="本节链接">#</a></h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>模块</th>
+<th>能做什么</th>
+<th>在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>任务栏时钟</td>
+<td>带秒显示、日期格式可选（年月日 / 年月日+星期 / 跟随系统）</td>
+<td>任务栏右下角</td>
+</tr>
+<tr>
+<td>托盘图标</td>
+<td>常驻通知区的第二条入口：左键呼出面板、右键出菜单</td>
+<td>任务栏通知区</td>
+</tr>
+<tr>
+<td>弹出面板</td>
+<td>月历 + 农历/节日/节气/调休 + 黄历宜忌 + 今日日程待办 + 快速添加 + 天气卡 + 倒计时</td>
+<td>左键时钟 / <kbd>Ctrl+Alt+C</kbd></td>
+</tr>
+<tr>
+<td>日程</td>
+<td>重复规则、提醒（可推迟）、颜色、自动分类、黄历择时建议、跨天色彩；独立日程管理页支持月/周/列表、多选批量删除</td>
+<td>面板 / 组件 / 月历右键 / 日程管理页</td>
+</tr>
+<tr>
+<td>待办</td>
+<td>四象限优先级、截止日期、提醒、备注、搜索、逾期/今天/未来分段、已完成折叠、批量完成/顺延/删除可撤销；独立待办管理页支持统计、导出、四象限新建</td>
+<td>面板待办 tab / 待办管理页</td>
+</tr>
+<tr>
+<td>自然语言添加</td>
+<td>「明天下午3点开会」「10-26到10-30出差」直接解析成日程/待办</td>
+<td>面板输入条 / 新建日程·待办弹窗</td>
+</tr>
+<tr>
+<td>提醒与语音</td>
+<td>到点提醒卡片（可推迟）、整点报时、久坐提醒、在线神经音色与语气微调</td>
+<td>提醒 / 设置 → 语音提醒</td>
+</tr>
+<tr>
+<td>截图与贴图</td>
+<td>区域 / 窗口 / 全屏 / 滚动长截图、10 种标注、文字/二维码识别、精确尺寸与边缘吸附；钉图到桌面并管理</td>
+<td><kbd>Ctrl+Alt+S</kbd> / 面板右上角截图 / 菜单「贴图管理」</td>
+</tr>
+<tr>
+<td>隐私速览（Pro）</td>
+<td>InPrivate 内置浏览器：网址/搜索、页面图片收集与钉图、网页助手、网页长截图、转 Markdown</td>
+<td>主面板右上角地球按钮</td>
+</tr>
+<tr>
+<td>桌面组件</td>
+<td>16 款：世界时钟 / 桌面日历 / 课程表 / 今日安排 / 天气预报 / 时间进度 / 倒计时 / 番茄钟 / 秒表 / 便签 / 项目进度 / 股票行情 / 音乐播放 / 系统监控 / 每日打卡 / 剪贴板历史</td>
+<td>桌面</td>
+</tr>
+<tr>
+<td>项目管理</td>
+<td>阶段与当前进度、时间轴拖拽改期、阶段待办、月历项目条</td>
+<td>面板「项目」/ 项目进度组件</td>
+</tr>
+<tr>
+<td>天气</td>
+<td>多城市、3 天预报 + 逐时、日出日落/风/湿度等详情、30 分钟缓存、断网回落</td>
+<td>面板天气卡 / 天气组件</td>
+</tr>
+<tr>
+<td>AI 私人秘书</td>
+<td>多服务商多智能体、流式对话、图片附件、读文件/写文件/只读命令、周月年报</td>
+<td>面板 / 托盘菜单</td>
+</tr>
+<tr>
+<td>个性化</td>
+<td>28 款主题（6 免费 + 22 Pro）、12–24px 字号、托盘常驻、鼠标穿透、开机自启</td>
+<td>设置 / 右键菜单</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+</section>
+<section id="2-安装与首次运行" class="level2 chapter"><h2><span class="chapter-no">02</span><span class="chapter-name">安装与首次运行</span><a class="heading-anchor" href="#2-安装与首次运行" aria-label="本节链接">#</a></h2>
+<section id="21-运行前提" class="level3 section"><h3><span class="section-no">2.1</span><span class="section-name">运行前提</span><a class="heading-anchor" href="#21-运行前提" aria-label="本节链接">#</a></h3>
+<ul>
+<li>Windows 10 / 11（64 位）。</li>
+<li>微软 <strong>WebView2 运行时</strong>：Win11 与较新的 Win10 通常已自带。若缺失，UCalendar 首次启动会自动联网下载并静默安装；离线或下载失败时会提示，也可到微软官网手动安装「WebView2 Evergreen Runtime」（免费）。</li>
+<li>macOS：可运行，入口为全局热键与菜单栏托盘图标（无任务栏注入）。</li>
+</ul>
+</section>
+<section id="22-首次启动会发生什么" class="level3 section"><h3><span class="section-no">2.2</span><span class="section-name">首次启动会发生什么</span><a class="heading-anchor" href="#22-首次启动会发生什么" aria-label="本节链接">#</a></h3>
+<ol type="1">
+<li>程序接管任务栏时钟（显示秒），<strong>约 1 秒后自动弹出主面板</strong>（仅首次），并弹出<strong>欢迎卡片</strong>。</li>
+<li>欢迎卡分三块：任务栏时钟、16 个桌面组件、AI 私人秘书；底部说明演示数据已填入、数据只在本机，并默认勾选「推荐」的开机启动。</li>
+<li>点「<strong>开始使用</strong>」直接关闭；点「<strong>新手导览</strong>」看一遍逐项说明（约 2 分钟），最后会提示新建日程/待办/便签、音乐搜索播放（Pro）与快捷菜单热键。之后想重看导览，点面板右上角「<strong>?</strong>」。</li>
+<li>重复双击不会开出第二个进程（单实例保护）。</li>
+</ol>
+</section>
+<section id="23-首启默认值开箱即见完整效果随时可改" class="level3 section"><h3><span class="section-no">2.3</span><span class="section-name">首启默认值（开箱即见完整效果，随时可改）</span><a class="heading-anchor" href="#23-首启默认值开箱即见完整效果随时可改" aria-label="本节链接">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>默认</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>演示数据</td>
+<td><strong>已自动填入</strong>——44 日程 + 34 待办 + 24 课程（上班 / 进修考证 / 副业 / 家庭 / 健康 / 兴趣社交 / 财务 / 旅行八类场景；含日/周/月/年重复、跨天出差、全天生日、四档优先级与四象限待办、子任务、每条带分类；课程表含单双周与晚课），打开即满月历。可一键清除（见下）</td>
+</tr>
+<tr>
+<td>开机自启</td>
+<td>勾选（欢迎卡片内可取消）</td>
+</tr>
+<tr>
+<td>桌面组件</td>
+<td>桌面右上角默认放好<strong>桌面日历 + 今日安排</strong>两件套（80% 不透明度、贴右缘竖排）；其余 14 款默认关闭</td>
+</tr>
+<tr>
+<td>主题</td>
+<td><strong>墨劫</strong>（Pro 首启；水墨雷劫）</td>
+</tr>
+<tr>
+<td>热键</td>
+<td><kbd>Ctrl+Alt+C</kbd></td>
+</tr>
+<tr>
+<td>语音播报</td>
+<td>开启</td>
+</tr>
+<tr>
+<td>整点报时 / 久坐提醒</td>
+<td>开启（不想要可在设置里关）</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>演示数据怎么清</strong>：设置 → 基本设置 → 演示数据 → <strong>清除</strong>。只撤销「填入」生成的那批记录——你自己或 AI 之后创建的日程/待办、以及全部设置都不受影响。想再要一组示例，点「<strong>填入</strong>」。</p>
+</blockquote>
+</section>
+<section id="24-退出" class="level3 section"><h3><span class="section-no">2.4</span><span class="section-name">退出</span><a class="heading-anchor" href="#24-退出" aria-label="本节链接">#</a></h3>
+<ul>
+<li><strong>Windows</strong>：右键任务栏时钟 →「<strong>退出</strong>」（托盘图标右键同样有）。</li>
+<li><strong>macOS</strong>：菜单栏托盘图标 → 退出。</li>
+<li>退出时程序会把系统时钟格式<strong>恢复成修改前的原样</strong>（含 Win10 的「小任务栏按钮」开关）。</li>
+</ul>
+<hr />
+</section>
+</section>
+<section id="3-四个入口" class="level2 chapter"><h2><span class="chapter-no">03</span><span class="chapter-name">四个入口</span><a class="heading-anchor" href="#3-四个入口" aria-label="本节链接">#</a></h2>
+<section id="31-任务栏时钟左键" class="level3 section"><h3><span class="section-no">3.1</span><span class="section-name">任务栏时钟（左键）</span><a class="heading-anchor" href="#31-任务栏时钟左键" aria-label="本节链接">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>左键单击</td>
+<td>弹出 / 收起主面板（面板自动定位在时钟正上方）</td>
+</tr>
+<tr>
+<td>右键单击</td>
+<td>弹出菜单（见 <a href="#34-右键菜单">§3.4</a>）</td>
+</tr>
+<tr>
+<td>显示内容</td>
+<td>时间 <code>HH:mm:ss</code>（带秒）+ 日期行</td>
+</tr>
+</tbody>
+</table></div>
+<p>日期行格式三选一：设置 → 基本设置 → 任务栏日期 → <code>2026/10/20</code>（年月日，默认）/ <code>2026/10/20 星期二</code> / <strong>跟随系统</strong>（不覆盖系统或其他日历软件写入的格式）。改完即时生效，退出程序时还原系统原值。</p>
+<blockquote>
+<p><strong>Win10 小任务栏按钮模式</strong>：系统此时只显示「星期 + 时间」不显示日期，UCalendar 运行期间会<strong>自动切回普通任务栏</strong>以显示日期，退出时恢复你的原设置。</p>
+</blockquote>
+</section>
+<section id="32-windows-托盘图标v1517-起" class="level3 section"><h3><span class="section-no">3.2</span><span class="section-name">Windows 托盘图标（v1.5.17 起）</span><a class="heading-anchor" href="#32-windows-托盘图标v1517-起" aria-label="本节链接">#</a></h3>
+<p>任务栏通知区多了一个 UCalendar 图标——<strong>不用再点「^」展开去找它</strong>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>左键单击</td>
+<td>呼出 / 隐藏主面板（与点时钟完全一致）</td>
+</tr>
+<tr>
+<td>右键单击</td>
+<td>弹出与时钟右键<strong>完全相同</strong>的菜单</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Win11 上图标<strong>常驻在通知区</strong>（不塞进「^」溢出区）；若曾手动把它拖进溢出区，程序尊重你的选择不再强行挪回。</li>
+<li>没有托盘图标？右键任务栏任意空白处 →「任务栏设置」→ 找到「UCalendar」并打开通知区域显示。</li>
+<li>macOS 没有这个图标，对应位置是菜单栏托盘图标。</li>
+</ul>
+</section>
+<section id="33-全局热键" class="level3 section"><h3><span class="section-no">3.3</span><span class="section-name">全局热键</span><a class="heading-anchor" href="#33-全局热键" aria-label="本节链接">#</a></h3>
+<p>默认 <kbd>Ctrl+Alt+C</kbd>（呼出/收起面板）、<kbd>Ctrl+Alt+E</kbd>（新建日程）、<kbd>Ctrl+Alt+N</kbd>（新建待办）、<kbd>Ctrl+Alt+B</kbd>（新建便签）、<kbd>Ctrl+Alt+M</kbd>（快捷菜单：在光标处打开任务栏菜单，Windows）。Pro 版另有 <kbd>Ctrl+Alt+P</kbd>（贴图管理，Pro + Windows）。<strong>设置 → 快捷键</strong> 可重新录制：点一下按键框 → 直接按下想用的组合键（至少含一个 Ctrl/Alt/Shift/Win + 字母或 F1–F24；macOS 上 Win 显示为 ⌘）。</p>
+</section>
+<section id="34-右键菜单" class="level3 section"><h3><span class="section-no">3.4</span><span class="section-name">右键菜单</span><a class="heading-anchor" href="#34-右键菜单" aria-label="本节链接">#</a></h3>
+<blockquote>
+<p><strong>v1.5.18 起</strong>：右键菜单改为自绘卡片（不再是系统那套灰底菜单），配色跟随你的主题。</p>
+</blockquote>
+<p>卡片顶部是日期/时间，右上角齿轮打设置、电源图标退出程序。下面是<strong>一排快捷操作</strong>：新建日程 / 新建待办 / 私人秘书 / 新建便签；Pro 版另有贴图管理。图标在上、文字在下，等宽铺满一行；「私人秘书」与主面板右上角 AI 使用同一个消息图标。再往下「日程 / 待办 / 逾期」三个数字可点，直接打开今日安排。</p>
+<p>卡片主体分三个标签页：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>标签页</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>桌面组件</td>
+<td>16 款组件逐项开关，<strong>勾上后桌面上那个组件会闪一圈高亮</strong>告诉你「我在这」；底部还有「专注模式」「收起全部组件」「贴边」（选左/右/顶/底一键贴齐）「解除穿透」。面板不关闭，可连续操作</td>
+</tr>
+<tr>
+<td>主题外观</td>
+<td>28 款主题点一下即换，全部窗口同步；当前主题带勾，未解锁主题带锁</td>
+</tr>
+<tr>
+<td>系统设置</td>
+<td>开机自启；桌面布局预设（Pro）；日程管理、待办管理、便签管理、贴图管理（Pro）、项目管理（Pro）、导出时间册（Pro）、打开回收站；底部显示版本号</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>菜单卡片永远贴在时钟/托盘图标<strong>左侧</strong>，切换标签页时卡片<strong>原地不动</strong>；屏幕右边不够放时卡片自动翻到左侧。</p>
+</blockquote>
+</section>
+<section id="35-行为细节" class="level3 section"><h3><span class="section-no">3.5</span><span class="section-name">行为细节</span><a class="heading-anchor" href="#35-行为细节" aria-label="本节链接">#</a></h3>
+<ul>
+<li><strong>多显示器</strong>：每个显示器的任务栏时钟区都能点，面板出现在对应显示器的时钟上方。</li>
+<li><strong>面板右上角 ×</strong> 只是收起（关闭 ≠ 退出，程序继续在后台常驻；<kbd>Alt+F4</kbd> 同理）。</li>
+<li><strong>全屏程序在前台时</strong>（游戏、放映），时钟区点击不会被系统截走。</li>
+<li>退出程序后，任务栏时钟立即恢复系统默认样式。</li>
+</ul>
+<hr />
+</section>
+</section>
+<section id="4-主面板" class="level2 chapter"><h2><span class="chapter-no">04</span><span class="chapter-name">主面板</span><a class="heading-anchor" href="#4-主面板" aria-label="本节链接">#</a></h2>
+<p>面板分左右两栏。拖动窗口边缘可缩放；双击顶部拖动条最大化，再双击还原窗口。需要固定回到默认大小时，点右上角「还原默认尺寸」按钮（840×665）。</p>
+<p>右上角从左到右：AI、音乐（Pro）、截图（Pro）、使用引导、设置 ｜ 最大化/还原、还原默认尺寸、收起。设置与右侧窗口控制之间有一条细分隔线。</p>
+<section id="41-左栏自上而下" class="level3 section"><h3><span class="section-no">4.1</span><span class="section-name">左栏（自上而下）</span><a class="heading-anchor" href="#41-左栏自上而下" aria-label="本节链接">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>区块</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>日期卡</td>
+<td>选中日期、星期、农历；标题行右侧「今天」，下方是「安排 / 日迹」两个按钮（写过日迹后高亮）</td>
+</tr>
+<tr>
+<td>宜忌卡</td>
+<td>当日黄历宜 / 忌</td>
+</tr>
+<tr>
+<td>日程 / 待办区</td>
+<td>两个标签页（今日日程 / 待办清单），手风琴折叠；底部是快速添加输入条</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="42-右栏自上而下" class="level3 section"><h3><span class="section-no">4.2</span><span class="section-name">右栏（自上而下）</span><a class="heading-anchor" href="#42-右栏自上而下" aria-label="本节链接">#</a></h3>
+<ul>
+<li><strong>齿轮</strong> → 打开设置</li>
+<li><strong>时钟</strong>（时:分:秒）与「已开机 …」时长</li>
+<li><strong>下一个日程倒计时</strong></li>
+<li><strong>天气卡</strong>（当前城市、最高/最低温、天气文字与图标）——<strong>点它直接打开桌面天气组件</strong>并闪一圈高亮，面板同时收起不挡组件</li>
+<li><strong>月历</strong>（见下）</li>
+</ul>
+</section>
+<section id="43-月历" class="level3 section"><h3><span class="section-no">4.3</span><span class="section-name">月历</span><a class="heading-anchor" href="#43-月历" aria-label="本节链接">#</a></h3>
+<ul>
+<li><strong>信息标记</strong>：农历、节日、节气、调休/补班；事件圆点；待办到期标记；多日日程跨格色条；今天高亮；ISO 周数。</li>
+<li><strong>日期排版</strong>：主面板日期数字统一基线，项目条不会把不同列的日期挤歪；桌面日历窄窗下也会给「休/班/调」徽标留出位置，不遮日期。</li>
+<li><strong>切换月份</strong>：鼠标滚轮 / 左右箭头；<strong>键盘导航</strong>：方向键移动、回车选中。</li>
+<li><strong>日期格右键</strong>：添加日程 / 添加待办 / 记录日迹 / 今日节奏 / 导出当天 / 当天详情 / 回到今天。</li>
+<li><strong>日程条目右键</strong>：编辑 / 删除。</li>
+</ul>
+</section>
+<section id="44-面板底部工具条" class="level3 section"><h3><span class="section-no">4.4</span><span class="section-name">面板底部工具条</span><a class="heading-anchor" href="#44-面板底部工具条" aria-label="本节链接">#</a></h3>
+<p>规划 / 记录 / ＋（快速添加）/ 工具 / 设置。</p>
+</section>
+<section id="45-日迹" class="level3 section"><h3><span class="section-no">4.5</span><span class="section-name">日迹</span><a class="heading-anchor" href="#45-日迹" aria-label="本节链接">#</a></h3>
+<ul>
+<li>日期卡「日迹」；写过后高亮。桌面日历单击、右键菜单「记录日迹」、日期卡都会打开独立日迹窗；右上角 X 只关闭窗口，不保存；要落库请点「保存并关闭」，保存失败留在窗口。编辑内容会留在本机草稿，下次打开自动恢复。月历有日迹的日期右下角带一个「日」标记。</li>
+<li>60 秒完成：窗口先显示折叠的「今日事实」底稿（日程 / 完成待办 / 专注分钟），点「展开」查看，空正文可一键采用；你只需补<strong>心情、能量、一句最值得记住的话</strong>。顶部「最近 7 天」色带显示心情/能量，点一天即可切换。</li>
+<li>日迹窗已加大正文与标签字号；能量选择改为五档纵向能量柱，最近 7 天能量柱同步加宽。</li>
+<li>月历日期悬浮提示会跟随当前主题，显示日期、日程与待办，不再出现系统白色提示框。</li>
+<li>编辑时实时保存到本地草稿，点「保存并关闭」才写入日迹库；右上角 X 只关闭不保存，下次打开恢复草稿。有未保存内容时 AI 复盘会先提示保存。勾选「不参与 AI 分析」后，该天不会发给 AI。</li>
+<li>「AI 复盘本周」打开日迹分析师，按「事实 / 模式 / 一个实验」复盘；实验可以让 AI 帮你加入待办。</li>
+<li>导出：设置 → 基本设置 → 时间册「导出时间册」，或右键「导出当天」/日迹窗「装订今天/装订当天」→ 选起止日期（单日/近 7/30 天/本月）→ 选模板「画册 / 清单」、字体与字号（收在「样式」弹层，默认微软雅黑 110%）→ 保存 HTML / Markdown，或点「打印 / PDF」在系统打印对话框选择「另存为 PDF」。从日迹打开默认当天，从菜单/设置打开默认本月。窗口可最小化/最大化；滚动条与导出内容跟随当前主题。封面含自动洞察与下一步建议，文件在 <code>data/exports</code>。</li>
+</ul>
+</section>
+<section id="46-截图与贴图pro" class="level3 section"><h3><span class="section-no">4.6</span><span class="section-name">截图与贴图</span><span class="badge badge-pro">Pro</span><a class="heading-anchor" href="#46-截图与贴图pro" aria-label="本节链接">#</a></h3>
+<ul>
+<li>默认热键 <kbd>Ctrl+Alt+S</kbd>，也可点面板右上角「截图」或托盘/菜单入口；支持区域、窗口、全屏与滚动长截图。选区阶段鼠标悬停会自动框选当前窗口，桌面组件、便签、贴图等 UCalendar 自身窗口也能识别。</li>
+<li>选区可标注：矩形、椭圆、箭头、画笔、马赛克、文字等 10 种工具；文字可调字号、字体、颜色，双击重新编辑。点选区上方的尺寸标签可输入精确宽高（px），按 Enter 应用。</li>
+<li>橡皮擦（快捷键 <code>X</code>）拖动擦除已画的标注，按住 Ctrl 可水平或垂直擦除；自动检测界面元素开启时，右键可直接擦除光标下的元素区域。</li>
+<li>窗口边缘吸附默认开启：拖选、移动选区或拖边缩放时，靠近屏幕/窗口边缘 6px 会自动贴齐；工具条磁铁按钮可关闭。</li>
+<li>「自动检测界面元素」开关（工具条）开启后：选区阶段按鼠标右键可直接选中光标下的界面元素并进入标注；编辑阶段使用矩形、椭圆、记号笔、马赛克、模糊或荧光笔时，按鼠标右键会把当前元素区域作为标注区域。元素识别基于 Windows UI Automation，找不到时回退到窗口范围。</li>
+<li>「钉图」把截图贴到桌面：拖动、八向缩放、透明度、置顶、点击穿透；右键可复制、另存为、管理或删除。</li>
+<li>贴图拼贴：<kbd>Ctrl+V</kbd> 或右键「粘贴图片」加层，拖动/缩放图层，可复制或另存为合并图；网页图片可多选批量钉图。</li>
+<li>贴图标题：右键贴图选「添加标题/编辑标题」，或双击贴图顶部的标题文字修改；Enter 提交、Esc 取消，最多 80 字符。</li>
+<li>贴图管理页支持分组、搜索、显示隐藏、批量删除；卡片标题可直接点击修改，搜索会匹配标题；剪贴板历史里的图片也可直接钉图。</li>
+<li>从资源管理器复制 GIF 文件后钉图，贴图会保留动画；从网页直接复制的位图只有首帧。</li>
+<li>「识别文字」框选后提取文字；「识别二维码」可识别截图中的二维码（多码按行显示），结果可复制；首次使用若未自动找到本机识别组件，可在提示里选择目录。</li>
+<li>截图热键会先收起主面板再抓屏；工具条与识别结果面板可拖动、缩放，不抢焦点。</li>
+</ul>
+</section>
+<section id="47-隐私速览pro" class="level3 section"><h3><span class="section-no">4.7</span><span class="section-name">隐私速览</span><span class="badge badge-pro">Pro</span><a class="heading-anchor" href="#47-隐私速览pro" aria-label="本节链接">#</a></h3>
+<ul>
+<li>入口：主面板右上角地球按钮。打开独立无边框 InPrivate 窗口，关闭即结束会话；不做多标签、书签、历史、密码与自动填充。</li>
+<li>地址栏：输入网址或关键词回车；裸域名自动补协议，显式非 http(s) 协议会拒绝，其他文本走 Bing 搜索；点击地址栏自动全选。</li>
+<li>页面图片：工具栏图片按钮扫描页面图片（含懒加载与背景图），按标题分组并支持最小尺寸过滤；可钉图、复制、打开原图，也可「滚动收集」懒加载图片并随时停止。</li>
+<li>网页助手：工具栏或右键打开右侧栏，支持总结、翻译、提问；可引用选中文字，回答可复制、存为便签或重答。会话按网页保留在当前窗口，关闭窗口即失。</li>
+<li>转 Markdown：提取网页正文为可编辑 Markdown；预览可显示远程图片，源码模式使用 CodeMirror，可复制、存为便签或保存 <code>.md</code>。</li>
+<li>页面右键可「网页长截图」；右键图片可钉为贴图、复制图片/地址或用系统浏览器打开。</li>
+<li>隐私边界：InPrivate 只隐藏本机浏览痕迹，不匿名、不防网站追踪；页面无法访问 Tauri 宿主；只有主动触发 AI 才会把正文或选中内容发送给你配置的模型服务。</li>
+</ul>
+<hr />
+</section>
+</section>
+<section id="5-日程" class="level2 chapter"><h2><span class="chapter-no">05</span><span class="chapter-name">日程</span><a class="heading-anchor" href="#5-日程" aria-label="本节链接">#</a></h2>
+<blockquote>
+<p><strong>日程 = 占时间的事。</strong> 有明确开始、结束时间，会出现在月历的时间条里；开会、上课、看病、出差都适合。</p>
+</blockquote>
+<section id="51-新建" class="level3 section"><h3><span class="section-no">5.1</span><span class="section-name">新建</span><a class="heading-anchor" href="#51-新建" aria-label="本节链接">#</a></h3>
+<ul>
+<li>月历上右键目标日期 →「添加日程」；</li>
+<li>面板底部输入条（见 <a href="#7-自然语言快速添加">§7</a>）；</li>
+<li>桌面组件右键 →「添加日程」。</li>
+</ul>
+<p>「添加日程」弹窗的<strong>标题</strong>也吃口语（见 <a href="#7-自然语言快速添加">§7</a>）：写「明天下午3点开会 提前15分钟提醒」，日期 / 时间 / 提醒 / 重复会自动填好，标题只留下「开会」。</p>
+<p><strong>默认时间</strong>：今天 → 下一个半点；其他日期 → 09:00，结束时间自动 +30 分钟。</p>
+<p><strong>全天跨天</strong>：打开「全天」后，开始 / 结束都只选日期，结束日可晚于开始日；保存后月历画跨格色条。</p>
+</section>
+<section id="52-字段" class="level3 section"><h3><span class="section-no">5.2</span><span class="section-name">字段</span><a class="heading-anchor" href="#52-字段" aria-label="本节链接">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>字段</th>
+<th>选项</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>标题</td>
+<td>必填</td>
+</tr>
+<tr>
+<td>开始 / 结束</td>
+<td>日期 + <code>HH:mm</code>；时长快捷：15 分 / 30 分 / 1 时 / 2 时 / 半天 / 1 天；全天时改选日期段（可跨天）</td>
+</tr>
+<tr>
+<td>地点</td>
+<td>可选</td>
+</tr>
+<tr>
+<td>提醒</td>
+<td>可多选：准点 / 提前 5 分 / 15 分 / 30 分 / 1 小时 / 1 天（可同时设多个）</td>
+</tr>
+<tr>
+<td>重复</td>
+<td>不重复 / 每天 / 每周 / 每月 / 每年</td>
+</tr>
+<tr>
+<td>分类</td>
+<td>输入标题时自动识别（带「自动」标记，可改/忽略）；也可手动多选</td>
+</tr>
+<tr>
+<td>颜色</td>
+<td>决定月历圆点与跨格色条</td>
+</tr>
+<tr>
+<td>备注</td>
+<td>可选</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>列表时间态</strong>：已结束的日程淡化显示，进行中的高亮并带「进行中」小标——不用看时间就知道哪些已经过掉了。</p>
+</section>
+<section id="53-黄历择时建议" class="level3 section"><h3><span class="section-no">5.3</span><span class="section-name">黄历择时建议</span><a class="heading-anchor" href="#53-黄历择时建议" aria-label="本节链接">#</a></h3>
+<p>编辑日程/待办时，窗口底部按<strong>标题关键词 + 当日宜忌</strong>给建议：</p>
+<ul>
+<li>✓ <strong>宜</strong>：与当日宜事匹配；</li>
+<li>⚠ <strong>忌</strong>：与当日忌事冲突，附「<strong>改期</strong>」按钮，一键挪到建议的吉日。</li>
+</ul>
+<p>识别不出内容时不显示，不打扰。</p>
+</section>
+<section id="54-重复日程的提醒" class="level3 section"><h3><span class="section-no">5.4</span><span class="section-name">重复日程的提醒</span><a class="heading-anchor" href="#54-重复日程的提醒" aria-label="本节链接">#</a></h3>
+<p>每天/每周/每月/每年的日程，提醒按<strong>每一次发生的时间</strong>触发（例：「每天 9:00 站会、提前 5 分钟提醒」→ 每天 8:55 提醒）。</p>
+</section>
+<section id="55-日历订阅与-ics-导入" class="level3 section"><h3><span class="section-no">5.5</span><span class="section-name">日历订阅与 ICS 导入</span><a class="heading-anchor" href="#55-日历订阅与-ics-导入" aria-label="本节链接">#</a></h3>
+<p><strong>设置 → 日历订阅</strong>：</p>
+<ul>
+<li><strong>添加订阅</strong>：粘贴 Outlook / Google / Apple 日历的 ICS 链接，填名称、颜色、刷新间隔（15 分钟 / 每小时 / 每 6 小时 / 每天，默认 6 小时）。支持 <code>https://</code>、<code>http://</code>、<code>webcal://</code>（自动转 https）；本机/内网地址会被拒绝，单个文件上限 10 MB。</li>
+<li><strong>只读同步</strong>：订阅来的日程不能直接改，删除订阅会同时删掉它同步进来的日程；想改请回原日历改，再等同步。</li>
+<li><strong>后台刷新</strong>：程序启动约 8 秒后首轮同步，之后每 15 分钟检查一次到期订阅；也可在订阅行点「立即同步」。</li>
+<li><strong>同步范围</strong>：过去 180 天到未来 730 天，太远的历史/未来不会导入。</li>
+<li><strong>一次性导入</strong>：同一页可导入本地 <code>.ics</code> 文件；导入后生成本地可编辑日程，不建立订阅、不自动刷新。Outlook 导出的 GB18030 编码文件也能识别。</li>
+<li>订阅和一次性导入都<strong>免费</strong>，不占 Pro 权益。</li>
+</ul>
+<blockquote>
+<p>链接怎么拿：Outlook 网页版「发布日历 → 生成 ICS 链接」；Google 日历「设置 → 日历 → 私密地址（iCal 格式）」；Apple 日历「共享 → 公开日历 → 复制链接」。这些链接通常含私密令牌，别公开发送。</p>
+</blockquote>
+</section>
+<section id="56-日程管理页" class="level3 section"><h3><span class="section-no">5.6</span><span class="section-name">日程管理页</span><a class="heading-anchor" href="#56-日程管理页" aria-label="本节链接">#</a></h3>
+<p>日程多起来后，面板月历放不下全部内容，可以打开独立的日程管理页：</p>
+<ul>
+<li><strong>入口</strong>：控制中心菜单「日程管理」、菜单「系统设置」里的工具区、设置 → 基础设置 →「日程与待办」，或面板日程 tab 右上角的展开按钮。</li>
+<li><strong>三种视图</strong>：月历 / 周 / 列表。周视图是 7 天单行看板，列顺序跟随「一周开始于」；跨月会自动带上相邻月份，翻周不丢日程。</li>
+<li><strong>筛选与定位</strong>：左侧迷你月历 + 标签分类计数；顶部搜索只搜当前月；点日程条目直接打开编辑窗，点空白只选日期，新建按钮默认带上选中日。</li>
+<li><strong>多选批量删除</strong>：月历、周、列表都支持。点「多选」后，月格/周格日程条、选中日议程、列表行都能勾选；「全选」只作用于当前视图。删除会移入回收站，重复日程会提示删除整个系列；只读的订阅日程不能选。切换筛选、月份或视图会自动退出多选，避免误删看不见的条目。</li>
+</ul>
+<hr />
+</section>
+</section>
+<section id="6-待办" class="level2 chapter"><h2><span class="chapter-no">06</span><span class="chapter-name">待办</span><a class="heading-anchor" href="#6-待办" aria-label="本节链接">#</a></h2>
+<blockquote>
+<p><strong>待办 = 做完就打勾的事。</strong> 不一定要占住某个时间段；交报告、买东西、回消息、办手续都适合。拿不准时先记待办，确定几点做再改成日程。</p>
+</blockquote>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>字段</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>标题</td>
+<td>必填</td>
+</tr>
+<tr>
+<td>优先级</td>
+<td>四象限：低（灰）/ 中（蓝）/ 高（橙）/ 紧急（红）</td>
+</tr>
+<tr>
+<td>截止日期</td>
+<td>可带具体时间；带时间按时刻提醒，仅日期则当天 9:00 提醒</td>
+</tr>
+<tr>
+<td>提醒</td>
+<td>同日程，可多选多个提前量</td>
+</tr>
+<tr>
+<td>备注</td>
+<td>可选</td>
+</tr>
+<tr>
+<td>子任务</td>
+<td>可选，最多 50 项；完成进度显示为「2/5」</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>勾选复选框即完成；可编辑、可删除。</li>
+<li>有截止日期的待办会在月历对应日期显示标记；<strong>逾期未完成</strong>的在列表中突出显示。</li>
+<li>到期提醒为右下角卡片，可推迟（5/10/15 分钟 / 1 小时 / 明天）；只推迟提醒，不改截止时间。</li>
+<li>子任务在待办编辑窗内逐条添加/勾选/删除；父待办完成<strong>不会强制</strong>勾选全部子任务。重复待办完成后，下一期的子任务会复制文本但重置为未完成。</li>
+<li>「添加待办」弹窗的<strong>标题</strong>同样吃口语（见 <a href="#7-自然语言快速添加">§7</a>）：写「明天交报告 紧急 提前30分钟提醒」，截止 / 优先级 / 提醒会自动填好，标题只留下「交报告」。</li>
+</ul>
+<section id="61-分段过滤" class="level3 section"><h3><span class="section-no">6.1</span><span class="section-name">分段过滤</span><a class="heading-anchor" href="#61-分段过滤" aria-label="本节链接">#</a></h3>
+<p>待办 tab 顶部只有 <code>已逾期 N / 当天 N</code> 两块：默认都显示，点一块只看该块，再点恢复。<code>待办</code> 角标 = 已逾期 + 选中日去重后的未完成条数，已完成单独折叠、不计入；当天日程 / 待办 / 便签数统一看底部 tab。</p>
+</section>
+<section id="62-批量删除可撤销" class="level3 section"><h3><span class="section-no">6.2</span><span class="section-name">批量删除（可撤销）</span><a class="heading-anchor" href="#62-批量删除可撤销" aria-label="本节链接">#</a></h3>
+<p>面板列表 tab 栏右侧点「<strong>多选</strong>」进入选择模式（日程、待办都可）→ 点整行或行首勾选框选中多条 → 底部操作条 <code>全选 / 取消 / 删除</code>。</p>
+<ul>
+<li>删除后弹出 6 秒「已删除 N 项」提示，点「<strong>撤销</strong>」原样恢复（编号、颜色、地点、重复规则、提醒、子任务全部保留）。</li>
+<li>删除后自动退出多选；多选模式下点行 = 选中，不会误开编辑、不会误勾完成。</li>
+</ul>
+</section>
+<section id="63-删除与回收站" class="level3 section"><h3><span class="section-no">6.3</span><span class="section-name">删除与回收站</span><a class="heading-anchor" href="#63-删除与回收站" aria-label="本节链接">#</a></h3>
+<ul>
+<li>单条删除日程、待办或便签时，会提示「已移入回收站，30 天内可恢复」；删除的记录不再出现在原列表。</li>
+<li>设置 → 基本设置 → <strong>回收站</strong> 可查看、搜索、恢复或彻底删除；<strong>清空回收站</strong>不可撤销。</li>
+<li>恢复会保留原编号和字段；若原编号已有新记录，会提示先处理冲突。</li>
+<li>回收站保留 <strong>30 天</strong>，到期自动清理；期间附件不会丢，彻底删除记录时才清理附件。</li>
+<li>日程的重复系列按「整个系列」进入回收站；「仅此实例 / 本次及以后」只修改例外或截止规则，不进回收站。</li>
+<li>批量删除仍使用 6 秒撤销条，撤销成功后不会在回收站留下记录。</li>
+</ul>
+</section>
+<section id="64-待办管理页" class="level3 section"><h3><span class="section-no">6.4</span><span class="section-name">待办管理页</span><a class="heading-anchor" href="#64-待办管理页" aria-label="本节链接">#</a></h3>
+<ul>
+<li><strong>入口</strong>：控制中心菜单「待办管理」、菜单「系统设置」工具区、设置 → 基础设置 →「日程与待办」，或面板待办 tab 的展开按钮。</li>
+<li><strong>左导航</strong>：今天 / 计划 / 全部 / 已完成 / 统计信息；下方是标签筛选。</li>
+<li><strong>范围与视图</strong>：顶部可选今日 / 本周 / 本月 / 今年 / 全部，支持搜索；列表和四象限随时切换。「今天」导航不显示范围，直接看今天到期。</li>
+<li><strong>四象限</strong>：重要 = 高优先级（含紧急），紧急 = 已逾期或今天到期；已完成按完成时间归入范围，四象限下不可用。四象限空白处右键或象限头「+」可直接新建，并预填优先级与截止日。</li>
+<li><strong>统计信息</strong>：完成率环、待完成 / 已完成 / 已逾期 / 本周完成 KPI，今日 / 本周 / 本月 / 今年完成概览，标签与优先级分布，近 14 天完成趋势。</li>
+<li><strong>导出</strong>：页头「导出」可选择「当前筛选」或「全部」，导出 Markdown 或 CSV；CSV 带 BOM，Excel 打开不乱码。</li>
+<li><strong>批量操作</strong>：列表行支持多选，批量完成或删除；删除同样移入回收站。</li>
+</ul>
+<hr />
+</section>
+</section>
+<section id="7-自然语言快速添加" class="level2 chapter"><h2><span class="chapter-no">07</span><span class="chapter-name">自然语言快速添加</span><a class="heading-anchor" href="#7-自然语言快速添加" aria-label="本节链接">#</a></h2>
+<p>面板输入条支持口语化输入，<strong>边输入边显示解析预览</strong>（识别出的日期、时间、时长、优先级、地点等），回车即添加。</p>
+<p>「添加日程 / 添加待办」弹窗的标题框用同一套规则，但<strong>不会边打边改你写的字</strong>：停顿一下后下方出现「识别」条，写明这句话会被填成什么（如 <code>11月8日 · 15:00 · 🔔 提前15分</code>），识别到的日期、时间、提醒、地点等<strong>直接填好</strong>；你手改过的字段不会被覆盖。换一句重打时，新句子没提到的字段会退回上一次自动填之前的值（例如先说「到北京」再改成「去学校」，地点会自动清空），不会留下上一句的残留。编辑已有条目时不会触发，避免标题静默改字段。</p>
+<p><strong>日程还是待办？</strong> 判定口径是"时间是否占用一段"：有时长 / 显式起止（<code>3点到5点</code>、<code>周一到周三</code>）/ 重复（<code>每周一三五</code>）/ 地点 → 更像<strong>日程</strong>；出现"要完成一件事"的动作词（交 / 提交 / 买 / 回复 / 预约 / 报销…）→ 更像<strong>待办</strong>。两路都命中或都没命中时<strong>不提示</strong>，交给你选的入口决定。明显对不上时，面板输入条和弹窗都会多一句「更像日程 / 更像待办」的提醒（只提醒，不自动切换入口）；弹窗里的提示带「改到日程 / 改到待办」按钮，点了会把已打的这句话原样带到另一种新建窗，不用重打。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>相对日期</td>
+<td>今天 / 明天 / 后天 / 昨天 / 前天 / 3 天后 / 下周五 / 下下周 X</td>
+</tr>
+<tr>
+<td>绝对日期</td>
+<td>10月26日 / 10-26 / 10月26号 / 月底 / 下个月3号</td>
+</tr>
+<tr>
+<td>日期段</td>
+<td>「10-26到10-30 出差」→ 跨天全天日程（月历画跨格色条）；也可在编辑器里开全天选结束日期</td>
+</tr>
+<tr>
+<td>时间</td>
+<td>下午3点 / 15:30 / 1430 / 两点半 / 十一点</td>
+</tr>
+<tr>
+<td>时长</td>
+<td>2 小时 / 1 个半小时</td>
+</tr>
+<tr>
+<td><strong>提醒</strong></td>
+<td>提前15分钟提醒 / 提前半小时提醒 / 提前1小时提醒 / 提前1天提醒 / 准点提醒（落库为「提醒」字段）</td>
+</tr>
+<tr>
+<td><strong>重复</strong></td>
+<td>每天 / 每周 / 每周三 / 每周末 / 每月 / 每月1号 / 每年（落库为日程的「重复」；待办不支持重复，这类词会留在标题里）</td>
+</tr>
+<tr>
+<td>地点</td>
+<td>在会议室 / @上海 / 到北京（「到X」会保留在标题里）</td>
+</tr>
+<tr>
+<td>待办优先级</td>
+<td>紧急 / 重要 / 不急</td>
+</tr>
+<tr>
+<td>复合示例</td>
+<td>「每周三下午3点周会 提前15分钟提醒」→ 10月21日 · 15:00 · 🔔 提前15分 · 每周 · 周会</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>AI 解析兜底</strong>：规则识别不了时，预览行出现 AI 解析入口（✨），点它由 AI 整理成结构化日程/待办（含<strong>提醒</strong>与<strong>重复</strong>；需要先在设置里配好 AI，见 <a href="#11-ai-私人秘书">§11</a>）。</p>
+<hr />
+</section>
+<section id="8-提醒与语音播报" class="level2 chapter"><h2><span class="chapter-no">08</span><span class="chapter-name">提醒与语音播报</span><a class="heading-anchor" href="#8-提醒与语音播报" aria-label="本节链接">#</a></h2>
+<blockquote>
+<p><strong>语音播报（默认开启）</strong>：整点报时与到点提醒用语音朗读，比提示音更清楚。例如：「2 小时 38 分钟后，有健身课，别忘了哦」。 默认使用<strong>在线神经音色</strong>（Edge 神经语音，含方言女声：东北 / 陕西 / 粤语 / 台湾，设置里可换音色并试听）；播报文案会发送到微软服务器，断网或失败自动回落本地语音（Win11 有自然语音包时同样自动优先）。 全部关闭后回退为系统提示音。<strong>语气可调</strong>：语速 / 音调 / 音量三个滑条，外加「温柔 / 活泼 / 沉稳 / 标准」一键预设（高亮 = 当前语气；番茄钟转场播报固定用「场景，说明」文案，音色与语气自动跟随）。</p>
+</blockquote>
+<section id="81-日程--待办提醒" class="level3 section"><h3><span class="section-no">8.1</span><span class="section-name">日程 / 待办提醒</span><a class="heading-anchor" href="#81-日程--待办提醒" aria-label="本节链接">#</a></h3>
+<ul>
+<li>到点弹出<strong>右下角置顶卡片</strong>，伴随语音播报（关语音则系统提示音），15 秒后自动消失，也可手动关闭。</li>
+<li>日程 / 待办提醒卡片都可<strong>推迟</strong>：5 分钟 / 10 分钟 / 15 分钟 / 1 小时 / 明天。日程的「明天」= 把开始时间改到明天同一时刻；待办的「明天」= 次日 9:00 再提醒。</li>
+<li>多条提醒几乎同时到点时<strong>排队逐条</strong>展示（角上显示「还有 N 条」），不会挤在一起。</li>
+<li>提醒<strong>不抢焦点</strong>（输入、菜单等操作不被打断）。</li>
+<li>提醒由本机程序发出，UCalendar 需保持运行。</li>
+</ul>
+</section>
+<section id="82-整点报时默认开启" class="level3 section"><h3><span class="section-no">8.2</span><span class="section-name">整点报时（默认开启）</span><a class="heading-anchor" href="#82-整点报时默认开启" aria-label="本节链接">#</a></h3>
+<p>每个整点发一条轻量提示（语音 + 通知）。报时文案完全可自定义，<strong>支持 11 个变量</strong>（无数据的变量自动消失、残标点自动清理）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>变量</th>
+<th>含义</th>
+<th>示例展开</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>{time}</code></td>
+<td>智能时间（整点→点整，其余→正常报分）</td>
+<td>17点整 / 17点35分</td>
+</tr>
+<tr>
+<td><code>{h}</code> <code>{m}</code></td>
+<td>时 / 分数</td>
+<td>17 / 35</td>
+</tr>
+<tr>
+<td><code>{weekday}</code></td>
+<td>星期</td>
+<td>星期六</td>
+</tr>
+<tr>
+<td><code>{md}</code></td>
+<td>日期</td>
+<td>10月17日</td>
+</tr>
+<tr>
+<td><code>{greeting}</code></td>
+<td>按时段问候</td>
+<td>傍晚好</td>
+</tr>
+<tr>
+<td><code>{lunar}</code></td>
+<td>农历</td>
+<td>农历九月廿七</td>
+</tr>
+<tr>
+<td><code>{holiday}</code></td>
+<td>节日 / 节气</td>
+<td>今天是重阳节。</td>
+</tr>
+<tr>
+<td><code>{almanac}</code></td>
+<td>黄历宜忌（前两项）</td>
+<td>今日宜会友、出行，忌动土。</td>
+</tr>
+<tr>
+<td><code>{next_event}</code></td>
+<td>未来 24h 内下一场日程（含重复日程）</td>
+<td>2小时38分钟后，有健身课，别忘了哦。</td>
+</tr>
+<tr>
+<td><code>{todo_note}</code></td>
+<td>今日到期未完成待办数</td>
+<td>今天还有3条待办待完成，加油哦。</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>5 个文案预设</strong>一键套用（当前生效的高亮）：老板版（默认，全变量串联）/ 简约版 / 黄历版 / 日程版 / 元气版。</li>
+<li>输入框右侧 <strong>×</strong> 一键清空（清空后整点只弹卡片、不播语音）。</li>
+<li><strong>我的方案</strong>：调好的文案可命名保存（上限 12 个，点一下切回、× 删除；同名保存自动覆盖）。</li>
+<li>编辑体验：输入框上方一排<strong>变量按钮，点击即插到光标处</strong>（悬停显示真实示例）；下方<strong>实时预览行</strong>显示此刻实际会念出的内容——预览、试听与整点报时用同一个解析器，所见即所播。</li>
+</ul>
+<p>位置：设置 → 语音提醒 → 报时文案。</p>
+</section>
+<section id="83-久坐提醒默认开启" class="level3 section"><h3><span class="section-no">8.3</span><span class="section-name">久坐提醒（默认开启）</span><a class="heading-anchor" href="#83-久坐提醒默认开启" aria-label="本节链接">#</a></h3>
+<p>连续使用电脑达到设定时长（15–180 分钟，默认 60 分钟）后提醒起身活动。位置：设置 → 语音提醒 → 提醒开关。</p>
+<hr />
+</section>
+</section>
+<section id="9-桌面组件" class="level2 chapter"><h2><span class="chapter-no">09</span><span class="chapter-name">桌面组件</span><a class="heading-anchor" href="#9-桌面组件" aria-label="本节链接">#</a></h2>
+<blockquote>
+<p><strong>组件 = 放在桌面上的小卡片。</strong> 不用打开主面板，就能看日程、天气、倒计时、系统状态。<strong>先开一两个最常用的</strong>，桌面才不会乱；以后随时在设置里加减。</p>
+</blockquote>
+<section id="91-开关与摆位" class="level3 section"><h3><span class="section-no">9.1</span><span class="section-name">开关与摆位</span><a class="heading-anchor" href="#91-开关与摆位" aria-label="本节链接">#</a></h3>
+<p><strong>设置 → 桌面插件</strong>：</p>
+<ul>
+<li>每个组件一张卡片：<strong>开关</strong>即「放上桌面 / 收起」，顶部还有「全开 / 全关」。</li>
+<li>卡片内可调：不透明度（30%–100%）、背景色、<strong>「无背景色」</strong>（回到纯色卡外观）、<strong>「最大化 · 铺满工作区」</strong>、恢复默认尺寸。</li>
+<li>首次放到桌面时组件自动排成对齐的列：避开左侧桌面图标、互不重叠，空间不够时自动缩小；之后记住你拖动过的位置。</li>
+</ul>
+<p>也可以从<a href="#34-右键菜单">右键菜单</a> →「桌面组件」直接开关——<strong>勾上后桌面上那个组件会闪一圈高亮</strong>（半透明组件贴桌面上不好找，闪一下就知道「我在这」；启动自动恢复时不闪，避免开屏满屏闪）。</p>
+</section>
+<section id="92-组件清单16-款" class="level3 section"><h3><span class="section-no">9.2</span><span class="section-name">组件清单（16 款）</span><a class="heading-anchor" href="#92-组件清单16-款" aria-label="本节链接">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>组件</th>
+<th>说明</th>
+<th>专属配置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>世界时钟</td>
+<td>多城市大字时间（最多 4 个，夏令时自动）</td>
+<td>设置 → 世界时钟</td>
+</tr>
+<tr>
+<td>桌面日历</td>
+<td>迷你月历，含农历/节日与事件标记（<strong>首启默认开启</strong>）；窄窗下休/班/调徽标不遮日期</td>
+<td>—</td>
+</tr>
+<tr>
+<td>课程表（Pro）</td>
+<td>按周展示课程网格，按开学日期计算教学周，支持单双周/起止周、教师/地点与 20 种课程颜色；宽窗周网格、窄窗逐日议程，点空白处添加、点课程编辑；周末有课自动显示；课程独立存储，不进日历/待办/提醒</td>
+<td>设置 → 桌面插件 → 课程表（开学日期）</td>
+</tr>
+<tr>
+<td>今日安排</td>
+<td>今日/本周/本月/全年日程与待办列表（含逾期、搜索框；全年视图右侧月份导轨点击跳月、滚动高亮，「今天」浮钮一键定位；行悬停可删除）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>天气预报</td>
+<td>当前天气 + 3 天预报 + 详情（日出日落/风/湿度等）</td>
+<td>组件内「+」添加城市</td>
+</tr>
+<tr>
+<td>时间进度</td>
+<td>今天/本周/本月/今年进度条 + 人生进度（生日/寿命可配，显示已出生/剩余天数）</td>
+<td>设置 → 桌面插件 → 时间进度（生日、寿命）</td>
+</tr>
+<tr>
+<td>倒计时</td>
+<td>生日/纪念日/节日/考试/旅行；公历/农历、标题自动配图标，最近 4 条一屏</td>
+<td>设置 → 桌面插件 → 倒计时</td>
+</tr>
+<tr>
+<td>番茄钟</td>
+<td>专注/短休/长休循环，可配轮次、自动开始、全屏休息、通知档位；可绑定待办并记录专注</td>
+<td>设置 → 桌面插件 → 番茄钟</td>
+</tr>
+<tr>
+<td>秒表</td>
+<td>计次、最佳成绩高亮</td>
+<td>—</td>
+</tr>
+<tr>
+<td>项目进度（Pro）</td>
+<td>进行中项目按截止日排序，显示当前阶段、进度与逾期；最多 3 个，点行打开项目</td>
+<td>—</td>
+</tr>
+<tr>
+<td>股票行情（Pro）</td>
+<td>自选最多 20 只，实时行情 + K 线，支持红涨绿跌 / 绿涨红跌</td>
+<td>组件内搜索添加；设置 → 桌面插件 → 股票行情</td>
+</tr>
+<tr>
+<td>音乐播放（Pro）</td>
+<td>接管 Windows 媒体会话，显示封面、歌名、进度，支持播放 / 暂停 / 上下一首 / 音量；5 种布局（自动 / 控制 / 封面 / 黑胶横竖）与 6 种系统混音频谱（自动 / 关闭）；内置搜索页可播放五平台歌曲/歌单，支持续播、跨平台换源与歌词匹配</td>
+<td>主面板右上角音乐图标 / 设置 → 桌面插件 → 音乐播放</td>
+</tr>
+<tr>
+<td>系统监控（Pro）</td>
+<td>CPU / 温度 / 内存 / GPU / 磁盘 / 网络实时读数；桌面组件 4 种样式（列表 / 紧凑 / 曲线 / 仪表），任务栏浮层可显示同一组指标；开启桌面组件时任务栏监控自动开启（可再手动关闭）</td>
+<td>设置 → 桌面插件 → 系统监控</td>
+</tr>
+<tr>
+<td>每日打卡（Pro）</td>
+<td>习惯打卡（打卡 / 计数 / 数值三种模式）、连续天数、月历热力、血压 / 体重快记与 30 / 90 / 180 天趋势；组件支持今日 / 本月两面，页脚可打开日常页；每个习惯可单独设提醒时间和星期</td>
+<td>设置 → 桌面插件 → 每日打卡；组件页脚「日常页」</td>
+</tr>
+<tr>
+<td>剪贴板历史（Pro）</td>
+<td>自动记录文本 / 图片 / 文件（最多 500 条）；类型识别与筛选、全文搜索、置顶、暂停记录；敏感内容默认打码，可改为跳过；固定文字片段可编辑，URL 可直接打开，文件 / 路径可定位所在文件夹</td>
+<td>设置 → 桌面插件 → 剪贴板</td>
+</tr>
+<tr>
+<td>便签</td>
+<td>多条彩色便签，点开即 Pad 编辑；支持 Markdown 源码/预览（完整格式工具条、表格插入、Ctrl+B/I，预览可显示 http(s) 远程图片）、换色、标签、星标、日期、SQLite 持久化；管理页为主题化索引卡 + 书写纸，可搜索/筛选/模板（含「空白便签」）/单条导出；日期选择器与弹层跟随主题，小窗自动夹回屏幕；管理页与桌面便签右上角可最小化/最大化，标签与排序下拉跟随主题；把管理页或组件里的卡片拖出可固定为桌面便签，关闭桌面便签仅取消固定；删除进回收站</td>
+<td>组件「管理」或 设置 → 基本设置 →「便签管理」</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="93-组件工具栏" class="level3 section"><h3><span class="section-no">9.3</span><span class="section-name">组件工具栏</span><a class="heading-anchor" href="#93-组件工具栏" aria-label="本节链接">#</a></h3>
+<p>鼠标移到组件上，右上角出现 5 个按钮：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>按钮</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>不透明度</td>
+<td>30%–100% 滑条</td>
+</tr>
+<tr>
+<td>锁定</td>
+<td>锁定后不可拖动/缩放（位置写死在盘上）</td>
+</tr>
+<tr>
+<td><strong>鼠标穿透</strong></td>
+<td>开启后点击<strong>直接透到下层</strong>，组件收不到鼠标</td>
+</tr>
+<tr>
+<td>最大化 / 还原</td>
+<td>铺满所在显示器工作区；最大化期间不落盘，还原回到持久化尺寸</td>
+</tr>
+<tr>
+<td>关闭</td>
+<td>从桌面移除（等同在设置里关掉开关）；面板/设置里的开关会立即同步变为关闭，不是临时隐藏</td>
+</tr>
+</tbody>
+</table></div>
+<p>组件<strong>移动</strong>：拖组件空白处；<strong>缩放</strong>：拖组件边缘。</p>
+</section>
+<section id="94-鼠标穿透与窗口层级v1518-调整" class="level3 section"><h3><span class="section-no">9.4</span><span class="section-name">鼠标穿透与窗口层级（v1.5.18 调整）</span><a class="heading-anchor" href="#94-鼠标穿透与窗口层级v1518-调整" aria-label="本节链接">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>状态</th>
+<th>表现</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>穿透<strong>开</strong></td>
+<td>组件<strong>浮在最上层</strong>（不被资源管理器、浏览器等窗口盖住），同时鼠标点击直达下层</td>
+</tr>
+<tr>
+<td>穿透<strong>关</strong></td>
+<td>组件回到<strong>普通层级</strong>——可以被别的窗口盖住、能点到、能拖到前面</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>开启穿透后组件收不到鼠标，<strong>解除途径</strong>：右键任务栏时钟 →「解除穿透」（菜单里一直有这一项）。</p>
+</blockquote>
+</section>
+<section id="95-贴边隐藏prowindows" class="level3 section"><h3><span class="section-no">9.5</span><span class="section-name">贴边隐藏</span><span class="badge badge-pro">Pro</span><span class="badge badge-windows">Windows</span><a class="heading-anchor" href="#95-贴边隐藏prowindows" aria-label="本节链接">#</a></h3>
+<p>把组件拖到工作区<strong>左 / 右 / 上 / 下</strong>边缘松手（约 56 像素内），它会收起成贴边的 52 像素图标标签：</p>
+<ul>
+<li>悬停标签约 0.1 秒滑出完整组件，移开约 0.6 秒再收起；点标签立即展开。</li>
+<li>只支持四条边、不支持四角；同一方向多个组件按显示位置依次排列，贴到会被其他显示器挡住的方向会提示并放弃。</li>
+<li>收起成胶囊、最大化、开启鼠标穿透、取消置顶、自动排版、关闭组件或 Pro 到期都会自动解除贴边。</li>
+<li>控制中心菜单 →「桌面组件 → 贴边」可一键把所有已展开组件贴到指定边。</li>
+<li>组件工具栏出现「取消贴边」按钮；从贴边状态直接拖动也会先解除贴边再移动。</li>
+</ul>
+</section>
+<section id="96-其他" class="level3 section"><h3><span class="section-no">9.6</span><span class="section-name">其他</span><a class="heading-anchor" href="#96-其他" aria-label="本节链接">#</a></h3>
+<ul>
+<li>组件位置、尺寸、不透明度、锁定、穿透状态自动保存，重启后恢复。</li>
+<li>课程表按开学日期计算教学周；开学日期留空时显示全部课程。课程数据独立存储，不会出现在日历、今日安排或提醒里。</li>
+<li><strong>音乐组件（Pro）</strong>：内置搜索页播放五平台歌曲/歌单，支持续播、跨平台换源与歌词匹配；四种布局都显示滚动歌词（黑胶竖版在唱片下方、横版在右侧信息栏）。选择布局会自动采用紧凑的布局默认尺寸（控制 280×220、封面 260×260、黑胶竖版 260×280、横版 300×240），手动缩放只在当前布局保留。翻译编辑、逐字高亮编辑与完整封面体系暂不做。</li>
+<li>便签、秒表计次、番茄钟进度、世界时钟城市等保存在本地，退出重开不丢；便签已改为 SQLite 存储，正文按 Markdown 文本保存，不再依赖浏览器 localStorage。</li>
+<li>番茄钟开启「全屏休息」后，休息时段盖一层全屏遮罩，倒计时结束自动收起。</li>
+</ul>
+</section>
+<section id="97-每日打卡与健康快记pro" class="level3 section"><h3><span class="section-no">9.7</span><span class="section-name">每日打卡与健康快记</span><span class="badge badge-pro">Pro</span><a class="heading-anchor" href="#97-每日打卡与健康快记pro" aria-label="本节链接">#</a></h3>
+<ul>
+<li><strong>桌面组件</strong>：今日 / 本月两面。今日面显示完成环、习惯行（打卡 / 计数 / 数值）和血压 / 体重快记；本月面显示月历热力、每个习惯的完成率与连续天数。页脚可切换两面、打开 AI 小结或进入日常页。</li>
+<li><strong>日常页</strong>：从组件页脚或设置抽屉进入。左侧是月历热力、习惯统计与管理，右侧是血压 / 体重 30 / 90 / 180 天趋势和最近记录；健康记录可编辑、删除。AI 小结会先确认，再把最近 30 天习惯与健康摘要发给当前 AI 模型（不做医学诊断）。</li>
+<li><strong>习惯</strong>：名称、emoji、颜色、模式（打卡 / 计数 / 数值）、目标 / 步长 / 单位、连续目标（每天或每周 N 天）、排序、归档、提醒时间与星期。</li>
+<li><strong>提醒</strong>：每个习惯单独设时间与星期，只提醒未完成项；错过 2 小时内补提醒，稍后可选 10 / 30 / 60 分钟或「今天不再」。应用未运行时不提醒；Lite 不注册该组件与提醒。</li>
+<li><strong>数据</strong>：习惯与健康记录只存本机 SQLite；Pro 过期后组件锁定、提醒停止。</li>
+</ul>
+<hr />
+</section>
+</section>
+<section id="10-天气" class="level2 chapter"><h2><span class="chapter-no">10</span><span class="chapter-name">天气</span><a class="heading-anchor" href="#10-天气" aria-label="本节链接">#</a></h2>
+<ul>
+<li><strong>数据源</strong>：内置公共天气接口，无需申请 Key。</li>
+<li><strong>展示位置</strong>：面板天气卡（当前温度/天气/图标，点它直达桌面天气组件）+ 天气组件（更详细）。</li>
+<li><strong>详情</strong>：3 天预报、逐小时（24 小时）、日出日落、风向风力、湿度、降水概率、气压、云量、露点。</li>
+<li><strong>城市管理</strong>（天气组件内操作）：
+<ul>
+<li>点城市条上的「<strong>+</strong>」→ 弹出独立的「添加城市」窗口：搜索城市/省份（回车选第一个结果）、热门城市一键添加、「使用当前定位」（按 IP 定位）；已添加的城市显示「已添加」并禁点。</li>
+<li>搜索支持<strong>省份关键字</strong>（如「黑龙江」→ 哈尔滨/大庆…；城市库按真实省份收录 28 省 / 194 城）。</li>
+<li>点城市胶囊切换当前城市；点胶囊上的「×」删除（最后一个不能删）。</li>
+</ul></li>
+<li><strong>可折叠</strong>：逐时预报 / 3 天预报点标题收起展开（状态记住）；组件高度不受折叠影响，想大想小直接拖右下角。</li>
+<li><strong>缓存</strong>：每城缓存 30 分钟；断网时显示最近一次的数据（不是空白）。</li>
+</ul>
+<hr />
+</section>
+<section id="11-ai-私人秘书" class="level2 chapter"><h2><span class="chapter-no">11</span><span class="chapter-name">AI 私人秘书</span><a class="heading-anchor" href="#11-ai-私人秘书" aria-label="本节链接">#</a></h2>
+<blockquote>
+<p><strong>把 AI 当成一个能查你日程的助手。</strong> 可以直接说「明天下午有什么安排」「帮我把周五的会改到四点」；它写入或修改前会先问你，不会偷偷改。<strong>不会配置模型也没关系</strong>，先跳过本章，其他功能照常使用。</p>
+</blockquote>
+<section id="111-打开方式" class="level3 section"><h3><span class="section-no">11.1</span><span class="section-name">打开方式</span><a class="heading-anchor" href="#111-打开方式" aria-label="本节链接">#</a></h3>
+<ul>
+<li>主面板右侧的「AI 秘书」按钮；</li>
+<li>右键任务栏时钟或托盘图标 →「私人秘书」；</li>
+<li>可在<a href="#127-我的智能体">设置 → 我的智能体</a>指定默认智能体（打开即用）。</li>
+</ul>
+</section>
+<section id="112-配置模型服务设置--ai-大模型" class="level3 section"><h3><span class="section-no">11.2</span><span class="section-name">配置模型服务（设置 → AI 大模型）</span><a class="heading-anchor" href="#112-配置模型服务设置--ai-大模型" aria-label="本节链接">#</a></h3>
+<ol type="1">
+<li>点服务商卡片（内置 <strong>DeepSeek</strong> 官方 API、<strong>OpenCode Go</strong> 订阅制聚合）快速填入端点。</li>
+<li>选择<strong>请求协议</strong>：OpenAI 兼容（/chat/completions）/ Anthropic Messages / Responses；API 地址可改成自己的中转站。</li>
+<li>填 <strong>API Key</strong> → 点「<strong>测试连接</strong>」验证。</li>
+<li>勾选可用<strong>模型</strong>（可从服务商拉取模型清单），点模型名设为默认；DeepSeek 还显示账户余额。</li>
+<li>高级项：<strong>网页搜索</strong>（部分路由支持服务端联网搜索）、<strong>思考模式</strong>（开/关 + 强度）与「对话显示思考过程」「流式思考」开关。</li>
+<li><strong>自定义供应商</strong>（卡片行末尾「＋」）：接入任意兼容服务（中转站、聚合网关、自建 API），在独立编辑窗口里配置：
+<ul>
+<li>名称、<strong>API 地址</strong>（可填基地址，自动追加端点；也可填完整请求地址，输入框下方实时预览最终地址）；</li>
+<li><strong>API 格式</strong>（Chat Completions / Anthropic Messages / Responses）、API Key；</li>
+<li><strong>模型列表</strong>：点「拉取模型」自动读取；读不到就手动添加（回车加一个），勾选启用，支持搜索过滤；</li>
+<li><strong>兼容设置</strong>（通常不用改）：模型列表地址、额外请求头、额外请求体（JSON 顶层合并）、Anthropic 用 Authorization: Bearer、余额查询 URL；</li>
+<li>窗口底部显示「有/无未保存更改」；保存后卡片即时出现在设置页（删除按钮也在窗口里）。</li>
+</ul></li>
+</ol>
+<blockquote>
+<p>每个服务商的 Key、勾选模型、高级配置<strong>互相独立</strong>保存，切换服务商互不干扰。</p>
+</blockquote>
+</section>
+<section id="113-对话" class="level3 section"><h3><span class="section-no">11.3</span><span class="section-name">对话</span><a class="heading-anchor" href="#113-对话" aria-label="本节链接">#</a></h3>
+<ul>
+<li>流式输出，回复支持 Markdown 渲染；思考过程折叠显示在回复上方（可开「流式思考」实时滚动）。</li>
+<li>可直接<strong>粘贴图片</strong>附加发送（需模型支持视觉）。</li>
+<li>窗口底部状态栏随时切换当前模型与思考档位（与设置页同源）。</li>
+<li>输入「生成本周周报 / 生成本月月报 / 生成本年年报」（或点智能体的建议词）→ 生成 Markdown 报告，聊天中展示卡片并保存为 md 文件。</li>
+<li>可直接让秘书「查一下我的便签」「把这段记成便签」「把这条便签改到明天」；删除便签会先弹确认，删除后进回收站。</li>
+<li><strong>朗读</strong>：每条回复（含报告卡片）悬停点喇叭图标朗读（自动剥 Markdown、长文截 1500 字、后端自动分句预合成）；再点停止；标题栏喇叭 = <strong>自动朗读</strong>开关（回复完成即播）。在线音色被提醒打断时<strong>自动暂停并在提醒播完后续播</strong>。</li>
+<li><strong>长对话导航</strong>：右侧圆点轨道 = 每轮提问，悬停预览、点击跳转、当前轮高亮；上翻阅读时<strong>不会被新内容拽回底部</strong>，右下角「回到底部」浮钮一键回最新（正在回复时带脉冲提示）。</li>
+</ul>
+</section>
+<section id="114-会话管理" class="level3 section"><h3><span class="section-no">11.4</span><span class="section-name">会话管理</span><a class="heading-anchor" href="#114-会话管理" aria-label="本节链接">#</a></h3>
+<p>顶部抽屉：历史会话列表，可新建、切换、删除。「导出会话」把整段对话导出为 Markdown 文件（保存位置见 <a href="#13-数据备份与迁移">§13</a>）。</p>
+</section>
+<section id="115-智能体" class="level3 section"><h3><span class="section-no">11.5</span><span class="section-name">智能体</span><a class="heading-anchor" href="#115-智能体" aria-label="本节链接">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>内置智能体</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>今日参谋</td>
+<td>汇总今日宜忌/节日/调休/日程/待办/便签/空闲/天气，给出今日决策建议</td>
+</tr>
+<tr>
+<td>日程秘书</td>
+<td>查日程、便签，建日程，答时间问题</td>
+</tr>
+<tr>
+<td>周报官</td>
+<td>基于本周日程+待办生成周报</td>
+</tr>
+<tr>
+<td>月报官</td>
+<td>基于本月数据生成月报</td>
+</tr>
+<tr>
+<td>年报官</td>
+<td>基于全年数据生成年报</td>
+</tr>
+<tr>
+<td>待办管家</td>
+<td>查询、创建、完成待办</td>
+</tr>
+<tr>
+<td>日迹分析师</td>
+<td>复盘指定范围的日迹、日程与便签，找模式并给一个可执行实验</td>
+</tr>
+</tbody>
+</table></div>
+<p>每个智能体带推荐指令（建议词）按钮，点一下即发送。</p>
+<p><strong>自定义智能体</strong>（侧栏「+ 新建」，上限 20 个）：</p>
+<ul>
+<li>填名称、图标、一句话说明、系统提示词、建议词。</li>
+<li>提示词支持<strong>变量占位符</strong>，发送时自动替换为实时数据： <code>{{today}}</code> <code>{{lunar}}</code> <code>{{yiji}}</code> <code>{{events}}</code> <code>{{todos}}</code> <code>{{free_slots}}</code> <code>{{weather}}</code> （模板不含某变量时不会去取对应数据）</li>
+<li>编辑窗提供 AI 辅助：「帮我生成」「优化」「从当前会话提炼」「试一句」——结果先预览，点「应用」才写入。</li>
+<li>在<a href="#127-我的智能体">设置 → 我的智能体</a>指定打开秘书时默认选中的智能体。</li>
+</ul>
+</section>
+<section id="116-工具与安全边界" class="level3 section"><h3><span class="section-no">11.6</span><span class="section-name">工具与安全边界</span><a class="heading-anchor" href="#116-工具与安全边界" aria-label="本节链接">#</a></h3>
+<ul>
+<li>秘书可调用工具操作本机数据：查询/创建/修改/删除日程、待办与便签，区间查询，生成报告，浏览/读写/移动文件，执行<strong>白名单内的只读命令</strong>。</li>
+<li>敏感操作弹<strong>确认气泡</strong>：删除日程/待办/便签、写文件、工作区之外的任何文件操作、危险命令（管道/重定向等一律拒绝执行）。</li>
+<li>文件工具默认工作区为<strong>用户主目录</strong>；访问工作区之外的文件需逐次批准。</li>
+<li>日迹分析师只读日迹；标记「不参与 AI 分析」的日期不会被发送。便签标记「不参与 AI」后，秘书不会查询、预览、修改或删除它。分析前会先确认范围，不后台自动上传。</li>
+<li>API Key 保存在本机设置文件中，仅与你选择的服务商通信。</li>
+</ul>
+<hr />
+</section>
+</section>
+<section id="12-设置全解" class="level2 chapter"><h2><span class="chapter-no">12</span><span class="chapter-name">设置全解</span><a class="heading-anchor" href="#12-设置全解" aria-label="本节链接">#</a></h2>
+<p>设置窗口在免费版共 <strong>10 个分区</strong>，左侧按三组彩色卡片排列：01 基础（常规 / 快捷键 / 主题外观 / 语音播报）、02 桌面（桌面组件 / 日历订阅）、03 智能（AI 模型 / 技能库 / 智能体），底部为「关于」；Pro 版另有任务栏时钟、桌面布局、微信机器人。</p>
+<section id="121-基本设置" class="level3 section"><h3><span class="section-no">12.1</span><span class="section-name">基本设置</span><a class="heading-anchor" href="#121-基本设置" aria-label="本节链接">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主题</td>
+<td>28 款：深色 / 浅色 / 护眼 / 暖阳 / 粉蓝 / 黛蓝 / 浅紫 / 霞樱 / 青岚 / 檀棕 / 金曜 / 流光 / 流银 / 蓝图 / 超立方 / 奇点 / 霓虹 / 量子 / 棱镜 / 泰坦 / 墨劫 / 蒙德里安 / 智核 / 洛可可 / 马卡龙 / 莫兰迪 / 马蒂斯 / 勃艮第。全部窗口同步</td>
+</tr>
+<tr>
+<td>字体大小</td>
+<td>12–24px 滑条，日历与全部界面同步缩放</td>
+</tr>
+<tr>
+<td>任务栏日期</td>
+<td><code>2026/10/20</code>（年月日，默认）/ <code>2026/10/20 星期二</code> / 跟随系统。时间行始终带秒；改完即时生效，退出程序恢复系统原值</td>
+</tr>
+<tr>
+<td>一周开始于</td>
+<td>月历列顺序：星期一（默认 <code>一…日</code>）/ 星期日（<code>日…六</code>）/ 星期六（<code>六一二三四五</code> 后接周日）。只影响日历显示，不影响提醒与自然语言解析</td>
+</tr>
+<tr>
+<td>开机启动</td>
+<td>开关（首启欢迎卡默认勾选）</td>
+</tr>
+<tr>
+<td>演示数据</td>
+<td>「填入 / 清除」两个按钮：填入按今天重新生成；清除只撤销「填入」生成的记录，不影响你自己或 AI 后续创建的内容与配置</td>
+</tr>
+<tr>
+<td>回收站 / 导出便签</td>
+<td>「打开回收站」查看 30 天内删除的日程/待办/便签；「导出便签」生成 Markdown 到数据目录 <code>exports\</code>；「便签管理」可单条导出 Markdown/TXT</td>
+</tr>
+<tr>
+<td>日程与待办</td>
+<td>「日程管理」「待办管理」两个按钮，打开独立管理窗口</td>
+</tr>
+<tr>
+<td><strong>数据目录</strong></td>
+<td>底部显示当前数据所在文件夹（便携版带「便携」标记），点「打开文件夹」直接打开</td>
+</tr>
+</tbody>
+</table></div>
+<p>左侧「快捷键」分区集中管理全局热键：呼出/隐藏面板（必填）、私人秘书、截图（Pro + Windows）、贴图管理（Pro + Windows）、专注模式、新建日程、新建待办、新建便签、快捷菜单（Windows）；后八者可清除，留空即不注册。下方「应用内快捷键」是只读参考。</p>
+</section>
+<section id="122-语音提醒" class="level3 section"><h3><span class="section-no">12.2</span><span class="section-name">语音提醒</span><a class="heading-anchor" href="#122-语音提醒" aria-label="本节链接">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>分组</th>
+<th>项</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>总开关</td>
+<td>语音播报（关闭后只弹卡片不播语音）</td>
+</tr>
+<tr>
+<td>音色与语气</td>
+<td>在线音色（开关 + 音色下拉同行）/ 语气预设（高亮 = 当前）/ 语气微调（速·调·量三滑条合一）</td>
+</tr>
+<tr>
+<td>提醒开关</td>
+<td>整点报时；久坐提醒（番茄钟转场固定播报，音色与语气跟随上方设置）</td>
+</tr>
+<tr>
+<td>报时文案</td>
+<td>报时文案 + 试听、插入变量、实时预览、文案预设、我的方案（详见 <a href="#82-整点报时默认开启">§8.2</a>）</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="123-桌面插件" class="level3 section"><h3><span class="section-no">12.3</span><span class="section-name">桌面插件</span><a class="heading-anchor" href="#123-桌面插件" aria-label="本节链接">#</a></h3>
+<p>组件卡片墙：开关、不透明度、背景色、<strong>无背景色</strong>、<strong>最大化·铺满工作区</strong>、<strong>还原</strong>（与组件工具栏的最大化状态双向同步）、专属参数（番茄钟周期/通知、时间进度生日）、恢复默认尺寸、全开/全关。详见 <a href="#9-桌面组件">§9</a>。</p>
+</section>
+<section id="124-世界时钟" class="level3 section"><h3><span class="section-no">12.4</span><span class="section-name">世界时钟</span><a class="heading-anchor" href="#124-世界时钟" aria-label="本节链接">#</a></h3>
+<p>管理世界时钟组件的城市列表：每行可设启用开关、显示名称、时区（下拉搜索）；最多 4 个城市。</p>
+</section>
+<section id="125-节假日管理" class="level3 section"><h3><span class="section-no">12.5</span><span class="section-name">节假日管理</span><a class="heading-anchor" href="#125-节假日管理" aria-label="本节链接">#</a></h3>
+<p>显示节假日/调休数据的覆盖年份范围与上次更新时间；点「立即更新」联网拉取最新数据（含调休安排）。</p>
+</section>
+<section id="126-ai-大模型" class="level3 section"><h3><span class="section-no">12.6</span><span class="section-name">AI 大模型</span><a class="heading-anchor" href="#126-ai-大模型" aria-label="本节链接">#</a></h3>
+<p>服务商、协议、Key、模型、网页搜索、思考模式、显示/流式思考。详见 <a href="#112-配置模型服务设置--ai-大模型">§11.2</a>。</p>
+</section>
+<section id="127-我的智能体" class="level3 section"><h3><span class="section-no">12.7</span><span class="section-name">我的智能体</span><a class="heading-anchor" href="#127-我的智能体" aria-label="本节链接">#</a></h3>
+<p>选择打开私人秘书时默认选中的智能体（内置 + 你的自定义）。</p>
+<hr />
+</section>
+</section>
+<section id="13-数据备份与迁移" class="level2 chapter"><h2><span class="chapter-no">13</span><span class="chapter-name">数据、备份与迁移</span><a class="heading-anchor" href="#13-数据备份与迁移" aria-label="本节链接">#</a></h2>
+<p>所有数据都在本机，<strong>不上传</strong>。</p>
+<section id="131-数据目录在哪" class="level3 section"><h3><span class="section-no">13.1</span><span class="section-name">数据目录在哪</span><a class="heading-anchor" href="#131-数据目录在哪" aria-label="本节链接">#</a></h3>
+<p>正式版默认把数据放在<strong>程序（<code>UCalendar.exe</code>）所在目录</strong>的 <code>data\</code> 里（如 <code>D:\Tools\UCalendar\data\</code>）——<strong>拷走整个文件夹就带走全部数据</strong>，重装系统、换机、放 U 盘运行都不丢。</p>
+<ul>
+<li>首次启用时会把 <code>%LOCALAPPDATA%\UCalendar</code> 里的旧数据<strong>复制</strong>到 <code>data\</code>（旧目录原样保留作备份，确认无误后可手动删除），并弹一条通知。</li>
+<li>以下情况自动回退到 <code>%LOCALAPPDATA%\UCalendar</code>：程序目录不可写（例如放在 Program Files）、数据目录解析失败。</li>
+<li>macOS 默认用 <code>~/Library/Application Support/UCalendar</code>，需在 <code>.app</code> 同级放一个 <code>portable.txt</code> 才启用便携（.app 包内写入会破坏签名）。</li>
+</ul>
+</section>
+<section id="132-数据目录里有什么" class="level3 section"><h3><span class="section-no">13.2</span><span class="section-name">数据目录里有什么</span><a class="heading-anchor" href="#132-数据目录里有什么" aria-label="本节链接">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>位置</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>settings.json</code></td>
+<td>全部设置（热键、自启动、AI 配置、智能体等）</td>
+</tr>
+<tr>
+<td><code>widgets.json</code></td>
+<td>桌面组件开关、位置、尺寸、不透明度、锁定/穿透</td>
+</tr>
+<tr>
+<td><code>note-windows.json</code></td>
+<td>桌面单条便签窗口的位置、尺寸、置顶、锁定</td>
+</tr>
+<tr>
+<td><code>ucalendar.db</code></td>
+<td>日程、待办、便签、回收站、AI 会话与消息（SQLite）</td>
+</tr>
+<tr>
+<td><code>weather-cities.json</code> / <code>weather-cache_*.json</code></td>
+<td>天气城市列表 / 各城缓存</td>
+</tr>
+<tr>
+<td><code>reports\*.md</code></td>
+<td>AI 生成的报告与导出的会话</td>
+</tr>
+<tr>
+<td><code>exports\notes-*.md</code></td>
+<td>设置 → 基本设置 →「导出便签」生成的 Markdown</td>
+</tr>
+<tr>
+<td><code>exports\note-{id}-*.md</code> / <code>.txt</code></td>
+<td>便签管理页单条导出</td>
+</tr>
+<tr>
+<td><code>webview\</code>（便携）或 <code>%LOCALAPPDATA%\com.ucalendar.desktop\EBWebView\</code>（默认）</td>
+<td>WebView2 界面数据（主题、字号等偏好 + 浏览器缓存，上限 100MB）</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="133-备份与换机" class="level3 section"><h3><span class="section-no">13.3</span><span class="section-name">备份与换机</span><a class="heading-anchor" href="#133-备份与换机" aria-label="本节链接">#</a></h3>
+<p><strong>最省事的办法</strong>：退出程序，把整个 <code>UCalendar</code> 文件夹（里面包含 <code>UCalendar.exe</code> 和 <code>data\</code>）复制到 U 盘或新电脑，再双击运行即可。</p>
+<p>默认模式的数据在 <code>%LOCALAPPDATA%\UCalendar</code>，换机时还要带上 <code>%LOCALAPPDATA%\com.ucalendar.desktop</code>；放回相同位置。</p>
+</section>
+<section id="134-卸载--彻底清除" class="level3 section"><h3><span class="section-no">13.4</span><span class="section-name">卸载 / 彻底清除</span><a class="heading-anchor" href="#134-卸载--彻底清除" aria-label="本节链接">#</a></h3>
+<ol type="1">
+<li>先「退出程序」（恢复系统时钟）；</li>
+<li>删除 <code>UCalendar.exe</code>（或整个程序文件夹）；</li>
+<li>删除实际使用的数据目录；</li>
+<li>若曾用默认模式，再删 <code>%LOCALAPPDATA%\com.ucalendar.desktop</code>。</li>
+</ol>
+<hr />
+</section>
+</section>
+<section id="14-常见问题faq" class="level2 chapter"><h2><span class="chapter-no">14</span><span class="chapter-name">常见问题（FAQ）</span><a class="heading-anchor" href="#14-常见问题faq" aria-label="本节链接">#</a></h2>
+<blockquote>
+<p><strong>先按症状找：</strong> 打不开 → 下面第 1–3 条；时钟没变 → 第 4–6 条；组件点不动 → 第 7–9 条；AI 连不上 → 第 10–11 条；提醒不响 → 第 12 条；数据/升级 → 最后两条。</p>
+</blockquote>
+<p><strong>Q：双击 exe 后没有任何窗口，是不是没启动？</strong> 正常。程序常驻后台、无主窗口。点任务栏时钟、按 <kbd>Ctrl+Alt+C</kbd>、或点托盘图标即可呼出。</p>
+<p><strong>Q：面板关掉后找不到程序了，怎么彻底退出？</strong> 面板右上角 <strong>×</strong> 只是收起。要彻底退出：<strong>右键任务栏右下角时钟 →「退出」</strong>（或托盘图标右键 → 退出）。若开了开机自启，下次开机还会自动运行——先在右键菜单或设置里关掉。</p>
+<p><strong>Q：找不到托盘图标？</strong> 通知区图标太多会被折叠进「^」。点「^」展开找 UCalendar；或右键任务栏空白处 →「任务栏设置」→ 找到「UCalendar」打开通知区域显示。</p>
+<p><strong>Q：任务栏时钟没有变化 / 没有秒？</strong> 确认 UCalendar 正在运行；必要时注销重新登录让任务栏刷新（程序退出时也会自动恢复系统默认时钟）。</p>
+<p><strong>Q：任务栏日期变成「2026/10/20 星期二」，怎么改回年月日？</strong> 设置 → 基本设置 → 任务栏日期 → 选「2026/10/20（年月日）」。选「跟随系统」则完全不覆盖日期（适合装了其他会自定义任务栏日期格式的软件）。</p>
+<p><strong>Q：热键没反应？</strong> 可能与其它软件冲突，在设置 → 快捷键重新录制。组合键需含至少一个修饰键（Ctrl/Alt/Shift/Win）+ 字母或 F1–F24。</p>
+<p><strong>Q：点击时钟弹出的是系统日历？</strong> 说明 UCalendar 进程不在运行（被任务管理器结束或未启动），重新运行即可。</p>
+<p><strong>Q：桌面组件点不动了？</strong> 组件被设为「鼠标穿透」。右键任务栏时钟 →「解除穿透」恢复（解除后组件回到普通层级，可点、可拖）。</p>
+<p><strong>Q：开了穿透后组件不见了 / 被别的窗口挡住？</strong> 开启穿透期间组件会浮在最上层（不被资源管理器等盖住）。若仍看不到：确认穿透已开（工具栏的穿透图标高亮），或用「解除穿透」关掉再打开；换显示器后组件可能被拉回主屏。</p>
+<p><strong>Q：组件跑到屏幕外面了？</strong> 换显示器/分辨率后程序会尝试拉回主屏右缘；也可以删掉 <code>widgets.json</code> 里对应条目，或关掉再打开该组件恢复默认位置。</p>
+<p><strong>Q：天气一直不更新？</strong> 缓存 30 分钟属正常；长时间不更新检查网络。接口临时不可用时会显示上一次的数据而不是空白。</p>
+<p><strong>Q：AI 明明勾了网页搜索还说「无法联网」？</strong> 网页搜索仅部分路由支持（Anthropic 格式路由），确认当前协议的「网页搜索」开关已打开。</p>
+<p><strong>Q：AI「测试连接」失败？</strong> 依次检查：API Key、API 地址与协议是否匹配（中转站必须兼容所选协议）、模型名是否可用。程序内网络请求直连，不读取系统代理环境变量。</p>
+<p><strong>Q：日程提醒没弹出来？</strong> 确认 UCalendar 在运行，且该日程的「提醒」不是「不提醒」；重复日程按每次发生时间提醒。</p>
+<p><strong>Q：数据会被上传吗？</strong> 不会。日程/待办等全部在本机；只有你主动使用 AI 对话时，对话内容才会发送到你配置的模型服务商（语音播报文案会发送到微软服务器）。</p>
+<p><strong>Q：怎么升级新版本？</strong> 退出程序 → 用新的 <code>UCalendar.exe</code> 覆盖旧的 → 重新运行。数据文件完全兼容，无需迁移。</p>
+<hr />
+</section>
+<section id="15-附录" class="level2 chapter"><h2><span class="chapter-no">15</span><span class="chapter-name">附录</span><a class="heading-anchor" href="#15-附录" aria-label="本节链接">#</a></h2>
+<section id="151-快捷键" class="level3 section"><h3><span class="section-no">15.1</span><span class="section-name">快捷键</span><a class="heading-anchor" href="#151-快捷键" aria-label="本节链接">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>快捷键</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Ctrl+Alt+C</kbd>（默认，可改）</td>
+<td>呼出 / 收起主面板</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Alt+P</kbd>（默认，可改）</td>
+<td>贴图管理（Pro + Windows）</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Alt+H</kbd>（默认，可改）</td>
+<td>切换专注模式</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Alt+E</kbd>（默认，可改）</td>
+<td>新建日程：打开当天的新建日程编辑器</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Alt+N</kbd>（默认，可改）</td>
+<td>新建待办：打开当天的新建待办编辑器</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Alt+B</kbd>（默认，可改）</td>
+<td>新建便签：创建当天便签并打开便签窗</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Alt+M</kbd>（默认，可改）</td>
+<td>快捷菜单：光标处打开/关闭任务栏菜单（Windows）</td>
+</tr>
+<tr>
+<td>月历内方向键 / 回车</td>
+<td>移动选中日期 / 选中</td>
+</tr>
+<tr>
+<td>月历滚轮</td>
+<td>切换月份</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="152-常用路径" class="level3 section"><h3><span class="section-no">15.2</span><span class="section-name">常用路径</span><a class="heading-anchor" href="#152-常用路径" aria-label="本节链接">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>路径</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>&lt;程序目录&gt;\data\</code>（便携，正式版默认）</td>
+<td>数据目录（设置 / 组件 / 数据库 / 天气 / 报告）</td>
+</tr>
+<tr>
+<td><code>%LOCALAPPDATA%\UCalendar\</code>（回退）</td>
+<td>同上（程序目录不可写时）</td>
+</tr>
+<tr>
+<td>数据目录下 <code>reports\</code></td>
+<td>AI 报告与对话导出</td>
+</tr>
+<tr>
+<td>数据目录下 <code>ucalendar.db</code></td>
+<td>日程/待办/AI 会话数据库</td>
+</tr>
+<tr>
+<td><code>HKCU\Control Panel\NotifyIconSettings\</code></td>
+<td>托盘图标在通知区的显示偏好（Windows 内部项，一般不用管）</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="153-排查日志反馈问题时用" class="level3 section"><h3><span class="section-no">15.3</span><span class="section-name">排查日志（反馈问题时用）</span><a class="heading-anchor" href="#153-排查日志反馈问题时用" aria-label="本节链接">#</a></h3>
+<p>正式版默认<strong>不写任何日志</strong>（数据目录保持干净）。需要排查时：设置环境变量 <code>UCALENDAR_LOG=1</code> 后重启程序，会在数据目录生成 <code>taskbar.log</code>（超过 1MB 自动清空重写）；排查完把环境变量去掉即可。开发版自动开启日志。</p>
+<p>反馈问题请附上：版本号（设置 → 关于）、系统版本、复现步骤，以及（如有）<code>taskbar.log</code> 的内容。</p>
+</section>
+<section id="154-术语速查" class="level3 section"><h3><span class="section-no">15.4</span><span class="section-name">术语速查</span><a class="heading-anchor" href="#154-术语速查" aria-label="本节链接">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>词</th>
+<th>意思</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>穿透</td>
+<td>桌面组件不吃鼠标事件，点击直达下层窗口</td>
+</tr>
+<tr>
+<td>面板</td>
+<td>点时钟/热键弹出的主界面</td>
+</tr>
+<tr>
+<td>桌面组件</td>
+<td>常驻桌面的独立小窗（16 款）</td>
+</tr>
+<tr>
+<td>便携版</td>
+<td>数据放在程序目录 <code>data\</code> 的形态，正式版默认</td>
+</tr>
+<tr>
+<td>宜 / 忌</td>
+<td>黄历当日的适宜 / 忌讳事项</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</section>
+
+      </div>
+      <footer class="manual-footer">
+  <div class="footer-main">
+    <a class="footer-brand" href="../"><b>UCalendar</b><span>Windows 桌面日历 · 待办 · AI 秘书</span></a>
+    <p>本手册对应 UCalendar v3.8.0。功能随版本更新，手册与程序不一致时以程序为准。</p>
+    <div class="footer-links">
+      <a href="https://github.com/tobaba/UCalendar" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://github.com/tobaba/UCalendar/releases" target="_blank" rel="noopener">更新记录 ↗</a>
+      <a href="https://github.com/tobaba/UCalendar/issues/new?title=%5B%E6%89%8B%E5%86%8C%5D%20&body=%E9%97%AE%E9%A2%98%E6%89%80%E5%9C%A8%E7%AB%A0%E8%8A%82%EF%BC%9A%0A%0A%E5%85%B7%E4%BD%93%E9%97%AE%E9%A2%98%EF%BC%9A" target="_blank" rel="noopener">报告手册问题 ↗</a>
+      <a href="https://github.com/tobaba/UCalendar/blob/main/docs/%E7%94%A8%E6%88%B7%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md" target="_blank" rel="noopener">在 GitHub 编辑 ↗</a>
+    </div>
+  </div>
+  <p class="footer-meta">最后更新 2026-12-08 · 适用于 Windows 10 / 11</p>
+</footer>
+    </main>
+
+  </div>
+</div>
+
+<button class="back-top" id="back-top" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 12V4M4.5 7.5 8 4l3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<div class="search-modal" id="search-modal" hidden>
+  <div class="search-backdrop" data-search-close></div>
+  <div class="search-dialog" role="dialog" aria-modal="true" aria-labelledby="search-title">
+    <h2 id="search-title" class="visually-hidden">搜索用户手册</h2>
+    <div class="search-head">
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" stroke-width="1.5"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <input id="search-input" type="search" autocomplete="off" spellcheck="false" placeholder="搜索功能、快捷键、问题…">
+      <kbd>Esc</kbd>
+    </div>
+    <p class="search-meta" id="search-meta">输入关键词，搜索整本手册</p>
+    <ol class="search-results" id="search-results"></ol>
+    <div class="search-empty" id="search-empty" hidden>
+      <b>没有找到相关内容</b>
+      <span>试试「日程」「提醒」「截图」「备份」等更短的关键词。</span>
+    </div>
+    <div class="search-foot"><span>↑ ↓ 选择</span><span>Enter 打开</span><span>Esc 关闭</span></div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片预览" hidden>
+  <button class="lightbox-close" id="lightbox-close" type="button" aria-label="关闭大图">×</button>
+  <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="">
+</div>
+
+<script src="manual.js" defer></script>
+</body>
+</html>

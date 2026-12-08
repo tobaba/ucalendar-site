@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UCalendar · 日历最难的，不是看，是改</title>
 <meta name="description" content="UCalendar，Windows 桌面日历 + AI 秘书。项目阶段、黄历吉日、日程待办放在同一张桌面；16 个桌面组件、28 套主题、本地 SQLite。Pro 新增隐私速览：独立 InPrivate 浏览器、网页助手、页面图片与转 Markdown。Lite 也有 AI 秘书与便签。">
-<meta name="theme-color" content="#f6f2ea">
+<meta name="theme-color" content="#080b09">
 <link rel="canonical" href="https://tobaba.github.io/ucalendar-site/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="UCalendar · 日历最难的，不是看，是改">
@@ -15,22 +15,23 @@
 <meta name="twitter:title" content="UCalendar · 日历最难的，不是看，是改">
 <meta name="twitter:description" content="项目阶段、黄历吉日、日程待办；16 个桌面组件、28 套主题、本地数据。Pro 新增隐私速览：独立 InPrivate 浏览器、网页助手、页面图片与转 Markdown。">
 <meta name="twitter:image" content="https://tobaba.github.io/ucalendar-site/og.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23211f1a'/%3E%3Crect x='14' y='16' width='36' height='32' rx='6' fill='none' stroke='%23f4efe5' stroke-width='3'/%3E%3Cpath d='M14 26h36' stroke='%23f4efe5' stroke-width='3'/%3E%3Cpath d='M24 12v8M40 12v8' stroke='%23c4472d' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='37' r='4' fill='%23c4472d'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23101612'/%3E%3Crect x='14' y='16' width='36' height='32' rx='6' fill='none' stroke='%23e9e5d6' stroke-width='3'/%3E%3Cpath d='M14 26h36' stroke='%23e9e5d6' stroke-width='3'/%3E%3Cpath d='M24 12v8M40 12v8' stroke='%237bd7b1' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='37' r='4' fill='%237bd7b1'/%3E%3C/svg%3E">
 <style>
 :root{
-  --bg:#f7f5f2;
-  --sidebar:#f0ede9;
-  --surface:#ffffff;
-  --surface-2:#efece9;
-  --ink:#1a1a1a;
-  --ink-2:#525252;
-  --muted:#8a8a8a;
-  --line:#e2deda;
-  --line-strong:#d4cec6;
-  --accent:#c4452d;
-  --accent-strong:#a33620;
-  --accent-soft:rgba(196,69,45,.08);
-  --dark:#171614;
+  --bg:#080b09;
+  --sidebar:#0b100d;
+  --surface:#101612;
+  --surface-2:#162019;
+  --ink:#e9e5d6;
+  --ink-2:#c3c9bd;
+  --muted:#9caa9e;
+  --line:#2b3a32;
+  --line-strong:#3a4c42;
+  --accent:#7bd7b1;
+  --accent-strong:#9ee8c8;
+  --accent-soft:rgba(123,215,177,.10);
+  --accent-line:rgba(123,215,177,.30);
+  --dark:#050705;
   --font:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif;
   --mono:ui-monospace,SFMono-Regular,Consolas,"Cascadia Mono",monospace;
   --ease:cubic-bezier(.22,1,.36,1);
@@ -45,9 +46,9 @@ a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
 figure{margin:0}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-::selection{background:var(--accent);color:#fff8ef}
+::selection{background:var(--accent);color:#06100b}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
-.skip{position:fixed;left:16px;top:12px;z-index:100;background:var(--ink);color:#fff8ef;padding:8px 12px;border-radius:6px;transform:translateY(-160%);transition:transform .16s var(--ease)}
+.skip{position:fixed;left:16px;top:12px;z-index:100;background:var(--accent);color:#06100b;padding:8px 12px;border-radius:6px;transform:translateY(-160%);transition:transform .16s var(--ease)}
 .skip:focus{transform:none}
 .wrap{width:min(1080px,calc(100% - 64px));margin:0 auto}
 .mono{font-family:var(--mono)}
@@ -70,7 +71,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   border:1px solid transparent;border-radius:7px;font-size:13.5px;color:var(--ink-2);
   transition:color .15s,background .15s,border-color .15s;
 }
-.side-nav a:hover{background:rgba(255,255,255,.55);color:var(--ink)}
+.side-nav a:hover{background:rgba(233,229,214,.05);color:var(--ink)}
 .side-nav a[aria-current]{background:var(--surface);border-color:var(--line);color:var(--ink);font-weight:500}
 .side-nav a[aria-current]::before{content:"";position:absolute;left:-1px;top:8px;bottom:8px;width:2px;border-radius:2px;background:var(--accent)}
 .side-foot{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);display:grid;gap:8px}
@@ -99,15 +100,15 @@ h3{line-height:1.35;margin:0}
 }
 .btn:active{transform:scale(.98)}
 .btn small{font-size:11.5px;font-weight:400;opacity:.7}
-.btn.primary{background:var(--ink);color:#fff8ef}
-.btn.primary:hover{background:#000}
+.btn.primary{background:var(--accent);color:#06100b}
+.btn.primary:hover{background:var(--accent-strong)}
 .btn.ghost{background:var(--surface);border-color:var(--line-strong);color:var(--ink)}
 .btn.ghost:hover{border-color:var(--ink)}
-.btn.light{background:var(--accent);color:#fff8ef}
-.btn.light:hover{background:var(--accent-strong)}
+.btn.light{background:var(--accent);color:#06100b}
+.btn.light:hover{background:#a6efd0}
 .cta-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
 .hero-note{margin:14px 0 0;font-size:12.5px;line-height:1.7;color:var(--muted);max-width:540px}
-.hero-note a{color:var(--accent-strong);border-bottom:1px solid rgba(150,48,31,.35)}
+.hero-note a{color:var(--accent-strong);border-bottom:1px solid var(--accent-line)}
 .hero-note a:hover{border-color:var(--accent-strong)}
 .facts{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
 .facts b{color:var(--ink);font-weight:600}
@@ -115,8 +116,8 @@ h3{line-height:1.35;margin:0}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:48px;align-items:center}
 .shot{min-width:0}
 .hero > div{min-width:0}
-.shot-frame{background:var(--dark);border:1px solid #2d2924;border-radius:12px;padding:6px}
-.shot-frame img{width:100%;height:auto;border-radius:7px}
+.shot-frame{background:var(--dark);border:1px solid var(--line-strong);border-radius:12px;padding:6px;overflow:hidden}
+.shot-frame img{width:100%;height:auto;border-radius:0;clip-path:inset(0 round 2.4%)}
 .shot-cap{display:flex;justify-content:space-between;gap:14px;margin-top:10px;font-size:12px;color:var(--muted)}
 .shot-cap .real{display:flex;align-items:center;gap:6px}
 .shot-cap .real::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent)}
@@ -140,7 +141,8 @@ h3{line-height:1.35;margin:0}
 .how-step blockquote{margin:12px 0 8px;font-size:14.5px;line-height:1.7;color:var(--ink)}
 .how-step p{margin:0;font-size:12.5px;line-height:1.65;color:var(--muted)}
 .panel-wrap{margin-top:20px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--dark)}
-.panel-wrap img{width:100%;height:auto;display:block}
+.panel-wrap img{width:100%;height:auto;display:block;clip-path:inset(0 round 2.4%)}
+.demo-wrap video{display:block;width:100%;height:auto;background:var(--dark);clip-path:inset(0 round 2.4%)}
 .panel-cap{display:flex;justify-content:space-between;gap:16px;padding:10px 14px;background:var(--surface);border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
 .panel-cap b{color:var(--ink-2);font-weight:600}
 
@@ -149,7 +151,7 @@ h3{line-height:1.35;margin:0}
 .update .tag{display:block;font:11px var(--mono);color:var(--muted);margin-bottom:8px}
 .update h3{font-size:17px;margin-bottom:4px}
 .update p{margin:0;font-size:13px;line-height:1.7;color:var(--muted)}
-.update .more{display:inline-block;margin-top:10px;font:11.5px var(--mono);color:var(--accent-strong);border-bottom:1px solid rgba(150,48,31,.35)}
+.update .more{display:inline-block;margin-top:10px;font:11.5px var(--mono);color:var(--accent-strong);border-bottom:1px solid var(--accent-line)}
 
 .gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .widget-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
@@ -173,24 +175,24 @@ h3{line-height:1.35;margin:0}
 
 .editions{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
 .edition{display:flex;flex-direction:column;padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
-.edition.pro{background:var(--ink);border-color:var(--ink);color:#f6f0e5}
+.edition.pro{background:var(--surface-2);border-color:var(--line-strong);color:var(--ink)}
 .edition .tag{display:block;font:11px var(--mono);color:var(--muted);margin-bottom:10px}
-.edition.pro .tag{color:rgba(246,240,229,.62)}
+.edition.pro .tag{color:var(--muted)}
 .edition h3{font-size:26px;line-height:1.15;margin:0 0 4px}
 .edition h3 span{color:var(--accent)}
-.edition.pro h3 span{color:#f0a28c}
+.edition.pro h3 span{color:var(--accent)}
 .edition .ed-lead{margin:0 0 16px;font-size:13px;line-height:1.7;color:var(--muted)}
-.edition.pro .ed-lead{color:rgba(246,240,229,.65)}
+.edition.pro .ed-lead{color:var(--muted)}
 .edition ul{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:8px;font-size:13px;line-height:1.55;color:var(--ink-2)}
-.edition.pro ul{color:rgba(246,240,229,.8)}
+.edition.pro ul{color:var(--ink-2)}
 .edition li{display:flex;gap:8px}
 .edition li::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--accent);flex:none;margin-top:7px}
-.edition.pro li::before{background:#f0a28c}
+.edition.pro li::before{background:var(--accent)}
 .edition li b{font-weight:600}
 .edition .ed-cta{margin-top:auto}
 .edition .btn{width:100%}
 .edition .fine{margin:10px 0 0;font-size:11.5px;line-height:1.6;color:var(--muted)}
-.edition.pro .fine{color:rgba(246,240,229,.5)}
+.edition.pro .fine{color:var(--muted)}
 .compare{width:100%;border-collapse:collapse;margin-top:20px;font-size:12.5px;font-variant-numeric:tabular-nums}
 .compare th,.compare td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 .compare th{font-weight:500;color:var(--muted);font-size:11px;font-family:var(--mono)}
@@ -208,7 +210,7 @@ h3{line-height:1.35;margin:0}
 .dl-step p{margin:0;font-size:12.5px;line-height:1.7;color:var(--muted)}
 .dl-step b{color:var(--ink);font-weight:600}
 .support-card{display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;align-items:center;margin-top:16px;padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
-.support-card img{width:180px;height:180px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.support-card img{width:180px;height:180px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
 .support-card h3{font-size:18px;margin:4px 0 6px}
 .support-card p{margin:0;font-size:13px;line-height:1.7;color:var(--muted);max-width:640px}
 .faq{margin-top:32px}
@@ -305,20 +307,23 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
 <div class="shell">
   <aside class="sidebar" aria-label="页面导航">
     <a class="brand" href="#overview" aria-label="UCalendar 首页">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="8" width="48" height="48" rx="14" fill="#211f1a"/><rect x="17" y="19" width="30" height="27" rx="5" fill="none" stroke="#f4efe5" stroke-width="2.5"/><path d="M17 28h30" stroke="#f4efe5" stroke-width="2.5"/><path d="M25 15v7M39 15v7" stroke="#c4472d" stroke-width="3.5" stroke-linecap="round"/><circle cx="32" cy="37" r="3.5" fill="#c4472d"/></svg>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="8" width="48" height="48" rx="14" fill="#101612"/><rect x="17" y="19" width="30" height="27" rx="5" fill="none" stroke="#e9e5d6" stroke-width="2.5"/><path d="M17 28h30" stroke="#e9e5d6" stroke-width="2.5"/><path d="M25 15v7M39 15v7" stroke="#7bd7b1" stroke-width="3.5" stroke-linecap="round"/><circle cx="32" cy="37" r="3.5" fill="#7bd7b1"/></svg>
       <b>UCalendar</b><span class="ver">3.8.0</span>
     </a>
     <p class="side-sub">Windows 桌面日历 · 待办 · AI 秘书</p>
     <p class="side-label">页面</p>
     <nav class="side-nav" aria-label="页内导航">
       <a href="#overview" aria-current="location">概览</a>
+      <a href="#demo">演示</a>
       <a href="#why">为什么改</a>
       <a href="#how">怎么改</a>
+      <a href="#manage">管理</a>
       <a href="#updates">更新</a>
       <a href="#widgets">组件</a>
       <a href="#boundary">边界</a>
       <a href="#editions">版本</a>
       <a href="#download">下载</a>
+      <a href="manual/">用户手册 ↗</a>
     </nav>
     <div class="side-foot">
       <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>13.6 MB</small></a>
@@ -350,6 +355,30 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
             <img src="assets/v380/ai.webp" width="1800" height="840" alt="UCalendar AI 秘书真实界面：一句话把客户会议改到下午三点，并显示本轮修改和撤销按钮" fetchpriority="high">
           </div>
           <figcaption class="shot-cap"><span class="real">真实界面 · 一句话改期</span><span>改完有检查点，可撤销</span></figcaption>
+        </figure>
+      </section>
+
+      <section id="demo" class="wrap" aria-labelledby="demo-title">
+        <div class="sec-head">
+          <div>
+            <div class="kicker">演示 · 两段</div>
+            <h2 id="demo-title">先看一遍，再决定要不要用</h2>
+          </div>
+          <p class="lead">一段 2 分半的功能速览，快速看截图、贴图、剪贴板、股票、组件和主题；一段 3 分 51 秒的完整走查，从开场按顺序看主面板、日程、待办、便签、AI 和每日打卡。</p>
+        </div>
+        <figure class="panel-wrap demo-wrap">
+          <video controls preload="none" playsinline poster="assets/v380/demo-poster.webp" width="1280" height="720" aria-label="UCalendar 功能演示视频">
+            <source src="assets/v380/demo.mp4" type="video/mp4">
+            你的浏览器不支持视频播放，可以直接下载 <a href="assets/v380/demo.mp4">演示视频</a>。
+          </video>
+          <figcaption class="panel-cap"><span><b>功能速览。</b>截图与贴图、剪贴板、股票行情、16 个组件和 28 套主题快速过一遍。</span><span>2 分 35 秒</span></figcaption>
+        </figure>
+        <figure class="panel-wrap demo-wrap">
+          <video controls preload="none" playsinline poster="assets/v380/demo-walkthrough-poster.webp" width="1280" height="720" aria-label="UCalendar 完整走查演示视频">
+            <source src="assets/v380/demo-walkthrough.mp4" type="video/mp4">
+            你的浏览器不支持视频播放，可以直接下载 <a href="assets/v380/demo-walkthrough.mp4">完整演示</a>。
+          </video>
+          <figcaption class="panel-cap"><span><b>完整走查。</b>从开场开始，按主面板、日程、待办、便签、AI 秘书、每日打卡、组件和主题走一遍。</span><span>3 分 51 秒</span></figcaption>
         </figure>
       </section>
 
@@ -409,15 +438,52 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
           </article>
         </div>
         <figure class="panel-wrap">
-          <img src="assets/v380/panel.webp" width="975" height="775" alt="UCalendar 3.8 主面板真实界面：日期卡、黄历、日程待办、右侧月历与天气">
+          <img src="assets/v380/panel.webp" width="1680" height="1330" alt="UCalendar 3.8 主面板真实界面：日期卡、黄历、日程待办、右侧月历与天气">
           <figcaption class="panel-cap"><span><b>同一份数据。</b>主面板改完，桌面上的月历、日程和倒计时也跟着变。</span><span>真实界面 · 3.8</span></figcaption>
         </figure>
+      </section>
+
+      <section id="manage" class="wrap" aria-labelledby="manage-title">
+        <div class="sec-head">
+          <div>
+            <div class="kicker">03 · 四个工作台</div>
+            <h2 id="manage-title">日程、待办、便签、项目，各有一张完整桌面</h2>
+          </div>
+          <p class="lead">主面板管“今天”，管理页管“全部”。翻月、筛选、批量整理和跨项目查看，都不挤在 840 像素里。</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot">
+            <div class="shot-frame">
+              <img src="assets/v380/manage-events.webp" width="1400" height="950" alt="UCalendar 日程管理页：月历、迷你月历、标签分类、选中日议程与搜索">
+            </div>
+            <figcaption class="shot-cap"><span class="real">日程管理</span><span>月历 / 周 / 列表 · 标签筛选 · 批量删除</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="shot-frame">
+              <img src="assets/v380/manage-todos.webp" width="1350" height="900" alt="UCalendar 待办管理页：今天 / 计划 / 全部 / 已完成导航、范围筛选、标签与四象限">
+            </div>
+            <figcaption class="shot-cap"><span class="real">待办管理</span><span>范围 / 标签 / 搜索 · 列表与四象限</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="shot-frame">
+              <img src="assets/v380/manage-notes.webp" width="1125" height="850" alt="UCalendar 便签管理页：搜索、标签、颜色、星标置顶、批量整理与导出">
+            </div>
+            <figcaption class="shot-cap"><span class="real">便签管理</span><span>搜索 · 标签 · 星标 · 批量整理</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="shot-frame">
+              <img src="assets/v380/manage-projects.webp" width="1200" height="875" alt="UCalendar 项目工作台：项目阶段、进度、时间轴与阶段待办">
+            </div>
+            <figcaption class="shot-cap"><span class="real">项目工作台</span><span>阶段 · 进度 · 时间轴 · 阶段待办</span></figcaption>
+          </figure>
+        </div>
+        <p class="gallery-note"><b>日程和待办管理页免费。</b>便签管理页和项目工作台属于 Pro；主面板里的日程、待办和便签不受影响。</p>
       </section>
 
       <section id="updates" class="wrap" aria-labelledby="update-title">
         <div class="sec-head">
           <div>
-            <div class="kicker">03 · 最新 v3.8.0</div>
+            <div class="kicker">04 · 最新 v3.8.0</div>
             <h2 id="update-title">3.8：把网页收进桌面，再让它不留痕</h2>
           </div>
           <p class="lead">3.8 新增隐私速览（Pro）：独立 InPrivate 浏览器、网页助手、页面图片、长截图与转 Markdown；便签开始支持远程图片。3.6 的主题与日期卡、3.5 的截图 / OCR、五平台音乐与贴图能力继续保留。</p>
@@ -455,17 +521,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
             <p>解除穿透时同步恢复贴图；月历日期基线对齐；新钉图默认偏移，避免与桌面原画面完全重合。</p>
           </article>
         </div>
-        <figure class="panel-wrap">
-          <img src="assets/v380/browser.webp" width="1800" height="1322" alt="UCalendar Pro 隐私速览起始页：独立 InPrivate 会话、关闭即清除、默认拦截与页面工具">
-          <figcaption class="panel-cap"><span><b>隐私速览。</b>独立 InPrivate 会话，关闭窗口后不保留 Cookie、缓存和登录状态。</span><span>真实界面 · 3.8</span></figcaption>
-        </figure>
         <div class="shot-grid">
-          <figure class="shot">
-            <div class="shot-frame">
-              <img src="assets/v380/browser-ai.webp" width="1280" height="940" alt="UCalendar Pro 网页助手：围绕当前网页总结要点，可继续追问、复制或存为便签">
-            </div>
-            <figcaption class="shot-cap"><span class="real">网页助手 · 总结 / 翻译 / 追问</span><span>引用选中 · 存为便签</span></figcaption>
-          </figure>
           <figure class="shot">
             <div class="shot-frame">
               <img src="assets/v380/browser-markdown.webp" width="1280" height="940" alt="UCalendar Pro 网页转 Markdown：正文预览、源码编辑、复制、存便签或保存 md 文件">
@@ -484,18 +540,24 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
             </div>
             <figcaption class="shot-cap"><span class="real">文字识别 · 二维码</span><span>框选即读 · 结果可复制</span></figcaption>
           </figure>
+          <figure class="shot">
+            <div class="shot-frame">
+              <img src="assets/v380/browser-ai.webp" width="1800" height="1322" alt="UCalendar Pro 隐私速览起始页：独立 InPrivate 会话、关闭即清除、默认拦截与页面工具">
+            </div>
+            <figcaption class="shot-cap"><span class="real">隐私速览 · 起始页</span><span>InPrivate · 关闭即清除 · 默认拦截</span></figcaption>
+          </figure>
         </div>
         <figure class="panel-wrap">
           <img src="assets/v380/calendar-views.webp" width="1500" height="650" alt="UCalendar 桌面日历三种显示模式：完整月历、周视图、焦点视图">
           <figcaption class="panel-cap"><span><b>三种看法。</b>完整月历看全局，周视图看时间，焦点视图只看今天。</span><span>桌面月历 · 三视图</span></figcaption>
         </figure>
-        <p class="gallery-note">完整更新记录在 <a href="https://github.com/tobaba/UCalendar/releases" target="_blank" rel="noopener" style="color:var(--accent-strong);border-bottom:1px solid rgba(150,48,31,.35)">GitHub Releases ↗</a>。</p>
+        <p class="gallery-note">完整更新记录在 <a href="https://github.com/tobaba/UCalendar/releases" target="_blank" rel="noopener" style="color:var(--accent-strong);border-bottom:1px solid var(--accent-line)">GitHub Releases ↗</a>。</p>
       </section>
 
       <section id="widgets" class="wrap" aria-labelledby="widgets-title">
         <div class="sec-head">
           <div>
-            <div class="kicker">04 · 十六个组件</div>
+            <div class="kicker">05 · 十六个组件</div>
             <h2 id="widgets-title">十六个组件，都会跟着日程变</h2>
           </div>
           <p class="lead">不是十六个静态展示卡。它们读同一份日程和待办；你在主面板改，桌面上的组件也跟着变。</p>
@@ -620,7 +682,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
       <section id="boundary" class="wrap" aria-labelledby="boundary-title">
         <div class="sec-head">
           <div>
-            <div class="kicker">05 · 先把边界说清楚</div>
+            <div class="kicker">06 · 先把边界说清楚</div>
             <h2 id="boundary-title">它不做什么，也写清楚</h2>
           </div>
           <p class="lead">工具值得信任，不是因为说得好听，是因为边界写得明白。</p>
@@ -649,7 +711,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
       <section id="editions" class="wrap" aria-labelledby="editions-title">
         <div class="sec-head">
           <div>
-            <div class="kicker">06 · 版本</div>
+            <div class="kicker">07 · 版本</div>
             <h2 id="editions-title">Lite 管好日程，Pro 帮你把一天用透</h2>
           </div>
           <p class="lead">两个版本都有 AI 秘书、日程、待办、黄历吉日和本地数据。Pro 多了项目管理、便签管理、日迹、时间册导出、今日节奏、微信机器人、剪贴板历史、自定义任务栏时钟、隐私速览 / 网页助手，以及更多组件、主题和工作区；AI 另含日迹分析师。</p>
@@ -729,12 +791,13 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
       <section id="download" class="wrap" aria-labelledby="download-title">
         <div class="download-card">
           <div>
-            <div class="kicker">07 · 下载</div>
+            <div class="kicker">08 · 下载</div>
             <h2 id="download-title">先用起来。觉得值，再支持 Pro</h2>
             <p class="lead">Pro 下载后直接可用，不登录、不弹付费墙；觉得值得，再支持长期使用。Lite 永久免费。</p>
             <div class="cta-row">
               <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>13.6 MB</small></a>
               <a class="btn ghost" href="https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe">下载 Lite <small>9.9 MB</small></a>
+              <a class="btn ghost" href="manual/">用户手册</a>
             </div>
             <p class="note">Windows 10 / 11；缺 WebView2 首次启动会自动安装。Pro 与 Lite 均使用 <span class="mono">CN=UCalendar Studio</span> 代码签名，SmartScreen 首次仍可能提示，可从 Releases 核对文件大小。</p>
           </div>
@@ -792,6 +855,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
       <div class="wrap foot">
         <span class="made"><i></i>© 2026 Tobaba · 一个人做的 Windows 桌面日历</span>
         <nav aria-label="页脚导航">
+          <a href="manual/">用户手册</a>
           <a href="https://github.com/tobaba/UCalendar" target="_blank" rel="noopener">GitHub</a>
           <a href="https://github.com/tobaba/ucalendar-lite" target="_blank" rel="noopener">Lite</a>
           <a href="https://github.com/tobaba/UCalendar/releases" target="_blank" rel="noopener">更新记录</a>
@@ -809,7 +873,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
 
 <script>
 (() => {
-  const links = [...document.querySelectorAll('.side-nav a')];
+  const links = [...document.querySelectorAll('.side-nav a')].filter((link) => link.hash);
   const sections = links
     .map((link) => document.querySelector(link.hash))
     .filter(Boolean);

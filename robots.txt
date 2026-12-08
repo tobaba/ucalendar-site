@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tobaba.github.io/ucalendar-site/sitemap.xml
