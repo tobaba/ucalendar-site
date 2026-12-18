@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UCalendar · 日历最难的，不是看，是改</title>
-<meta name="description" content="UCalendar v3.11.2 稳定正式版：Windows 桌面日历 + AI 秘书，修复截图选窗黑图与番茄钟隐藏挂起后到点失效，同步重建任务栏时钟 DLL。我的主页一页总览今天，重要日管节假日、生日与倒数日；速达统一启动应用/网页/文件，ZIP 备份换机不丢数据；16 个桌面组件、28 套主题、本地 SQLite。Pro 另有内置浏览器、截图贴图、项目、课程表与音乐。Lite 也有 AI 秘书与便签。">
+<meta name="description" content="UCalendar v3.11.2 稳定正式版：Windows 桌面日历 + AI 秘书，3.11 稳定性专项集中修复截图选窗黑图、番茄钟挂起失效、时钟停滞与自动更新并发等问题，体验更顺。我的主页一页总览今天，重要日管节假日、生日与倒数日；速达统一启动应用/网页/文件，ZIP 备份换机不丢数据；16 个桌面组件、28 套主题、本地 SQLite。Pro 另有内置浏览器、截图贴图、项目、课程表与音乐。Lite 也有 AI 秘书与便签。">
 <meta name="theme-color" content="#080b09">
 <link rel="canonical" href="https://tobaba.github.io/ucalendar-site/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="UCalendar · 日历最难的，不是看，是改">
-<meta property="og:description" content="v3.11.2 稳定正式版：修复截图选窗黑图与番茄钟隐藏挂起后到点失效，同步重建任务栏时钟 DLL。我的主页一页总览今天，重要日管节假日、生日与倒数日；速达统一启动应用/网页/文件，ZIP 备份换机不丢数据；16 个桌面组件、28 套主题、本地数据。Pro 另有内置浏览器、截图贴图、项目、课程表与音乐。Lite 也有 AI 秘书与便签。">
+<meta property="og:description" content="v3.11.2 稳定正式版：3.11 稳定性专项集中修复截图选窗黑图、番茄钟挂起失效、时钟停滞与自动更新并发等问题，体验更顺。我的主页一页总览今天，重要日管节假日、生日与倒数日；速达统一启动应用/网页/文件，ZIP 备份换机不丢数据；16 个桌面组件、28 套主题、本地数据。Pro 另有内置浏览器、截图贴图、项目、课程表与音乐。Lite 也有 AI 秘书与便签。">
 <meta property="og:image" content="https://tobaba.github.io/ucalendar-site/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="UCalendar · 日历最难的，不是看，是改">
-<meta name="twitter:description" content="v3.11.2 稳定正式版：修复截图选窗黑图与番茄钟隐藏挂起后到点失效，同步重建任务栏时钟 DLL。我的主页一页总览今天，重要日管节假日、生日与倒数日；速达统一启动应用/网页/文件，ZIP 备份换机不丢数据；16 个桌面组件、28 套主题、本地数据。Pro 另有内置浏览器、截图贴图、项目、课程表与音乐。">
+<meta name="twitter:description" content="v3.11.2 稳定正式版：3.11 稳定性专项集中修复截图选窗黑图、番茄钟挂起失效、时钟停滞与自动更新并发等问题，体验更顺。我的主页一页总览今天，重要日管节假日、生日与倒数日；速达统一启动应用/网页/文件，ZIP 备份换机不丢数据；16 个桌面组件、28 套主题、本地数据。Pro 另有内置浏览器、截图贴图、项目、课程表与音乐。">
 <meta name="twitter:image" content="https://tobaba.github.io/ucalendar-site/og.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23101612'/%3E%3Crect x='14' y='16' width='36' height='32' rx='6' fill='none' stroke='%23e9e5d6' stroke-width='3'/%3E%3Cpath d='M14 26h36' stroke='%23e9e5d6' stroke-width='3'/%3E%3Cpath d='M24 12v8M40 12v8' stroke='%237bd7b1' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='37' r='4' fill='%237bd7b1'/%3E%3C/svg%3E">
 <style>
@@ -343,7 +343,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
             <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>免费下载 · 先体验</small></a>
             <a class="btn ghost" href="https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe">下载 Lite <small>永久免费</small></a>
           </div>
-          <p class="hero-note">3.11.2 是稳定正式版：修复截图选窗时桌面组件、便签、贴图等本进程窗口出黑图的问题，改为从截图前的干净整屏帧裁剪；番茄钟隐藏或最小化挂起后到点仍会唤醒结算，不误点、不重复；同步重建任务栏时钟 DLL。Lite 也有 AI 秘书、我的主页、重要日、速达启动台、ZIP 备份、黄历吉日和桌面便签；Pro 多了项目管理、日迹、时间册导出、今日节奏、微信机器人、内置浏览器 / 网页助手、10 个桌面组件、22 套高级主题和工作区。<a href="#how">先看它怎么改 ↓</a></p>
+          <p class="hero-note">3.11 是稳定性专项：连续三个版本集中处理影响日常使用的问题——截图选窗黑图、番茄钟隐藏挂起后到点失效、时钟停滞、窗口状态与自动更新并发等，现已稳定正式版。不堆新功能，先把常用路径打磨顺；Pro 可先体验，Lite 永久免费，覆盖安装保留数据。Lite 也有 AI 秘书、我的主页、重要日、速达启动台、ZIP 备份、黄历吉日和桌面便签；Pro 多了项目管理、日迹、时间册导出、今日节奏、微信机器人、内置浏览器 / 网页助手、10 个桌面组件、22 套高级主题和工作区。<a href="#how">先看它怎么改 ↓</a></p>
           <div class="facts" aria-label="产品事实">
             <span><b>16</b> 个桌面组件</span>
             <span><b>28</b> 套主题</span>
@@ -485,9 +485,9 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
         <div class="sec-head">
           <div>
             <div class="kicker">04 · 最新 v3.11.2 · 稳定正式版</div>
-            <h2 id="update-title">3.11.2 稳定正式版：截图、番茄钟与时钟修复</h2>
+            <h2 id="update-title">3.11 稳定性专项：把日常路径一个个打磨顺</h2>
           </div>
-          <p class="lead">3.11.2 是稳定正式版，集中修复两处日常使用中的问题：截图选窗时，桌面组件、便签、贴图等 UCalendar 自身窗口不再出黑图；番茄钟在组件隐藏或最小化挂起后，到点仍由宿主唤醒页面结算，不丢专注记录。任务栏时钟 DLL 同步重建，3.11.1 的提醒模板、编辑窗校验、时间册排版与路由懒加载全部保留。</p>
+          <p class="lead">3.11 系列重点不是堆功能，而是稳定性与体验：3.11.0 整合 AI 秘书与音乐下载，3.11.1 打磨提醒模板、编辑窗、时间册与窗口复用，3.11.2 修复截图选窗黑图、番茄钟挂起失效并重建任务栏时钟 DLL。影响日常使用的高频问题已集中处理，现在适合当主力日历长期用。</p>
         </div>
         <div class="updates">
           <article class="update">
@@ -507,9 +507,9 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
             <p>任务栏时钟 DLL 随 v3.11.2 同步重建，时钟 / 日期 / 农历 / 天气与自定义样式保持可用；使用手册与自检同步更新。</p>
           </article>
           <article class="update">
-            <span class="tag">3.11.1 保留</span>
+            <span class="tag">3.11.1–3.11.2 累计</span>
             <h3>提醒模板、编辑校验、时间册与懒加载</h3>
-            <p>4 类 12 个常用提醒模板、编辑窗日期与时间校验、时间册纸面报告式排版、主面板默认不置顶自动收起，以及窗口按路由懒加载与隐藏后回收 WebView2 内存全部保留。</p>
+            <p>4 类 12 个常用提醒模板、编辑窗日期与时间校验、时间册纸面报告式排版、主面板默认不置顶自动收起，以及窗口按路由懒加载、隐藏后回收 WebView2 内存与任务栏时钟 DLL 重建全部到位。</p>
           </article>
         </div>
         <div class="shot-grid">
@@ -572,14 +572,14 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
             <img src="assets/v311/widget-agenda.webp" width="375" height="525" alt="UCalendar 日程/待办组件：逾期、今天和未来分段，日程与待办在同一条时间线上">
             <div class="widget-meta">
               <div class="widget-title"><h3>日程 / 待办</h3><span class="badge">Lite 免费</span></div>
-              <p>今天几点做什么；已逾期、待办和日程在同一条时间线上。</p>
+              <p>今天几点做什么；已逾期、待办和日程在同一条时间线上，主面板改完桌面组件立即同步。</p>
             </div>
           </article>
           <article class="widget-card">
             <img src="assets/v311/widget-pomodoro.webp" width="325" height="450" alt="UCalendar 番茄钟组件：25 分钟专注、绑定任务与今日番茄统计">
             <div class="widget-meta">
               <div class="widget-title"><h3>番茄钟</h3><span class="badge">Lite 免费</span></div>
-              <p>25 分钟专注，绑定今天的一件事；结束自动记一轮。</p>
+              <p>25 分钟专注，绑定今天的一件事；结束自动记一轮，隐藏或最小化也到点结算。</p>
             </div>
           </article>
           <article class="widget-card">
@@ -667,7 +667,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
             </div>
           </article>
         </div>
-        <p class="gallery-note"><b>Lite 6 个，Pro 另有 10 个。</b>组件支持拖拽、缩放、透明度、置顶和鼠标穿透；首次启用自动排成对齐的列，位置会记住。</p>
+        <p class="gallery-note"><b>Lite 6 个，Pro 另有 10 个。</b>组件支持拖拽、缩放、透明度、置顶和鼠标穿透；首次启用自动排成对齐的列，位置会记住。3.11 同步修了截图选窗、番茄钟挂起结算与时钟停滞；组件和主面板读同一份本地数据，改完立即同步。</p>
       </section>
 
       <section id="boundary" class="wrap" aria-labelledby="boundary-title">
@@ -813,8 +813,8 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
         <div class="faq">
           <h3>常见问题</h3>
           <details>
-            <summary>3.11.2 是正式版吗？稳定吗？</summary>
-            <p>是。v3.11.2 是稳定正式版，修复截图选窗时同进程窗口黑图与番茄钟隐藏挂起后到点失效，并同步重建任务栏时钟 DLL；已有安装直接覆盖 exe 即可，数据保留。</p>
+            <summary>现在版本稳定吗？可以放心长期用吗？</summary>
+            <p>可以。3.11 是稳定性专项，3.11.0–3.11.2 连续集中修复了截图选窗黑图、番茄钟隐藏挂起后到点失效、时钟停滞、自动更新并发、多编辑窗状态等影响日常使用的问题；已有安装覆盖 exe 即可，数据保留。不承诺零问题，但高频坑已清掉；遇到问题欢迎在 GitHub Issues 反馈。</p>
           </details>
           <details>
             <summary>Lite 和 Pro 怎么选？</summary>
