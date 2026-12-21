@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UCalendar · 日历最难的，不是看，是改</title>
-<meta name="description" content="UCalendar v3.11.2 稳定正式版：Windows 桌面日历 + AI 秘书，3.11 稳定性专项集中修复截图选窗黑图、番茄钟挂起失效、时钟停滞与自动更新并发等问题，体验更顺。我的主页一页总览今天，重要日管节假日、生日与倒数日；速达统一启动应用/网页/文件，ZIP 备份换机不丢数据；16 个桌面组件、28 套主题。Pro 与 Lite 同为单文件绿色版：不登录、无广告、数据保存在本机 SQLite、不是订阅；Pro 另有内置浏览器、截图贴图、项目、课程表与音乐。Lite 也有 AI 秘书与便签。">
+<meta name="description" content="UCalendar v3.12.0 正式版：Windows 桌面日历 + AI 秘书，新增截图录屏（MP4 / GIF、录屏缩放、点击特效与系统声音），截图工具条改两行紧凑布局。我的主页一页总览今天，重要日管节假日、生日与倒数日；速达统一启动应用/网页/文件，ZIP 备份换机不丢数据；16 个桌面组件、28 套主题。Pro 与 Lite 同为单文件绿色版：不登录、无广告、数据保存在本机 SQLite、不是订阅；Pro 另有内置浏览器、截图录屏、项目、课程表与音乐。Lite 也有 AI 秘书与便签。">
 <meta name="theme-color" content="#080b09">
 <link rel="canonical" href="https://tobaba.github.io/ucalendar-site/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="UCalendar · 日历最难的，不是看，是改">
-<meta property="og:description" content="v3.11.2 稳定正式版：3.11 稳定性专项集中修复截图选窗黑图、番茄钟挂起失效、时钟停滞与自动更新并发等问题，体验更顺。我的主页一页总览今天，重要日管节假日、生日与倒数日；速达统一启动应用/网页/文件，ZIP 备份换机不丢数据；16 个桌面组件、28 套主题。Pro 与 Lite 同为单文件绿色版：不登录、无广告、数据保存在本机 SQLite、不是订阅；Pro 另有内置浏览器、截图贴图、项目、课程表与音乐。Lite 也有 AI 秘书与便签。">
+<meta property="og:description" content="v3.12.0 正式版：新增截图录屏（MP4 / GIF、录屏缩放、点击特效与系统声音），截图工具条改两行紧凑布局。我的主页一页总览今天，重要日管节假日、生日与倒数日；速达统一启动应用/网页/文件，ZIP 备份换机不丢数据；16 个桌面组件、28 套主题。Pro 与 Lite 同为单文件绿色版：不登录、无广告、数据保存在本机 SQLite、不是订阅；Pro 另有内置浏览器、截图录屏、项目、课程表与音乐。Lite 也有 AI 秘书与便签。">
 <meta property="og:image" content="https://tobaba.github.io/ucalendar-site/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="UCalendar · 日历最难的，不是看，是改">
-<meta name="twitter:description" content="v3.11.2 稳定正式版：3.11 稳定性专项集中修复截图选窗黑图、番茄钟挂起失效、时钟停滞与自动更新并发等问题，体验更顺。我的主页一页总览今天，重要日管节假日、生日与倒数日；速达统一启动应用/网页/文件，ZIP 备份换机不丢数据；16 个桌面组件、28 套主题。Pro 与 Lite 同为单文件绿色版：不登录、无广告、数据保存在本机 SQLite、不是订阅；Pro 另有内置浏览器、截图贴图、项目、课程表与音乐。">
+<meta name="twitter:description" content="v3.12.0 正式版：新增截图录屏（MP4 / GIF、录屏缩放、点击特效与系统声音），截图工具条改两行紧凑布局。我的主页一页总览今天，重要日管节假日、生日与倒数日；速达统一启动应用/网页/文件，ZIP 备份换机不丢数据；16 个桌面组件、28 套主题。Pro 与 Lite 同为单文件绿色版：不登录、无广告、数据保存在本机 SQLite、不是订阅；Pro 另有内置浏览器、截图录屏、项目、课程表与音乐。">
 <meta name="twitter:image" content="https://tobaba.github.io/ucalendar-site/og.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23101612'/%3E%3Crect x='14' y='16' width='36' height='32' rx='6' fill='none' stroke='%23e9e5d6' stroke-width='3'/%3E%3Cpath d='M14 26h36' stroke='%23e9e5d6' stroke-width='3'/%3E%3Cpath d='M24 12v8M40 12v8' stroke='%237bd7b1' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='37' r='4' fill='%237bd7b1'/%3E%3C/svg%3E">
 <style>
@@ -342,7 +342,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
   <aside class="sidebar" aria-label="页面导航">
     <a class="brand" href="#overview" aria-label="UCalendar 首页">
       <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="8" width="48" height="48" rx="14" fill="#101612"/><rect x="17" y="19" width="30" height="27" rx="5" fill="none" stroke="#e9e5d6" stroke-width="2.5"/><path d="M17 28h30" stroke="#e9e5d6" stroke-width="2.5"/><path d="M25 15v7M39 15v7" stroke="#7bd7b1" stroke-width="3.5" stroke-linecap="round"/><circle cx="32" cy="37" r="3.5" fill="#7bd7b1"/></svg>
-      <b>UCalendar</b><span class="ver">3.11.2 正式版</span>
+      <b>UCalendar</b><span class="ver">3.12.0 正式版</span>
     </a>
     <p class="side-sub">Windows 桌面日历 · 待办 · AI 秘书</p>
     <p class="side-label">页面</p>
@@ -360,7 +360,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
       <a href="manual/">用户手册 ↗</a>
     </nav>
     <div class="side-foot">
-      <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>16.1 MB</small></a>
+      <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>16.5 MB</small></a>
       <a class="side-link" href="https://github.com/tobaba/UCalendar" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
   </aside>
@@ -369,13 +369,13 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
     <main>
       <section class="hero wrap" id="overview" aria-labelledby="hero-title">
         <div class="kicker hero-kicker">
-          <span class="live">v3.11.2 稳定正式版</span>
+          <span class="live">v3.12.0 正式版</span>
           <span>Windows 桌面日历 · 项目 / 黄历 / AI 秘书</span>
           <span class="claim"><b>Pro 是单文件绿色版</b>：不登录 · 无广告 · 本地存储 · 不是订阅</span>
         </div>
         <div>
           <h1 id="hero-title">日历最难的，不是看，是改</h1>
-          <p class="lead">会改期、待办会变、项目会推进、计划会撞车。UCalendar 把日程、待办、项目和桌面组件放在同一张桌面上；说一句“改到下午三点”，AI 秘书直接改，改完还能撤回。</p>
+          <p class="lead">会改期、待办会变、项目会推进、计划会撞车。UCalendar 把日程、待办、项目和桌面组件放在同一张桌面上；说一句“改到下午三点”，AI 秘书直接改，改完还能撤回；截图、录屏和贴图也在同一个入口。</p>
           <div class="cta-row">
             <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>免费下载 · 先体验</small></a>
             <a class="btn ghost" href="https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe">下载 Lite <small>永久免费</small></a>
@@ -520,32 +520,32 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
       <section id="updates" class="wrap" aria-labelledby="update-title">
         <div class="sec-head">
           <div>
-            <div class="kicker">04 · 最新 v3.11.2 · 稳定正式版</div>
-            <h2 id="update-title">3.11 稳定性专项：把日常路径一个个打磨顺</h2>
+            <div class="kicker">04 · 最新 v3.12.0 · 正式版</div>
+            <h2 id="update-title">3.12 正式版：截图录屏，把操作录成 MP4 / GIF</h2>
           </div>
-          <p class="lead">3.11 专注稳定性，高频问题集中处理。</p>
+          <p class="lead">3.12 新增截图录屏与教学缩放，并把截图工具条收成两行。</p>
         </div>
         <div class="updates">
           <article class="update">
-            <span class="tag">截图选窗 · Pro 与修复</span>
-            <h3>选自己的组件、便签、贴图不再黑图</h3>
-            <p>选择桌面组件、便签、贴图等本进程窗口时，不再因同进程读屏与 overlay 抓帧排除而得到黑图，改为从截图前的干净整屏帧裁剪；外部窗口仍优先抓窗口自身，其他进程回退抓屏时不再混入 overlay 遮罩和「正在抓取窗口…」状态条。</p>
-            <a class="more" href="https://github.com/tobaba/UCalendar/releases/tag/v3.11.2" target="_blank" rel="noopener">v3.11.2 更新说明 ↗</a>
+            <span class="tag">截图录屏 · Pro + Windows</span>
+            <h3>框选一段，直接录成 MP4 或 GIF</h3>
+            <p>截图工具条点「录屏」或按 <code>Ctrl+Alt+R</code> 框选录制；支持帧率、画质、系统声音与麦克风、鼠标指针、点击特效、倒计时、水印与保存目录，录完自动保存，可在 HUD 打开文件 / 文件夹、复制路径或导出另一种格式。</p>
+            <a class="more" href="https://github.com/tobaba/UCalendar/releases/tag/v3.12.0" target="_blank" rel="noopener">v3.12.0 更新说明 ↗</a>
           </article>
           <article class="update">
-            <span class="tag">番茄钟 · 免费</span>
-            <h3>隐藏或最小化挂起，到点仍会唤醒结算</h3>
-            <p>组件隐藏或最小化挂起时页面定时器冻结，导致到点不切换、不播报、不记录专注；现由宿主按结束时间定时并到点唤醒页面结算，与前台 tick 共用同一到点判定，不重复推进。</p>
+            <span class="tag">录屏缩放 · 教学放大</span>
+            <h3>左 Ctrl + 滚轮放大 1×–3×</h3>
+            <p>默认按住左 Ctrl（录制设置里可改左 Alt）滚动滚轮缩放，同修饰键 + 中键或 HUD「还原」回到 1×；录制态 HUD 实时预览倍率与画面，暂停 / 继续 / 停止顺手完成，取景框、边框与 HUD 不录入成片。</p>
           </article>
           <article class="update">
-            <span class="tag">任务栏时钟</span>
-            <h3>同步重建任务栏时钟 DLL</h3>
-            <p>任务栏时钟 DLL 随 v3.11.2 同步重建，时钟 / 日期 / 农历 / 天气与自定义样式保持可用；使用手册与自检同步更新。</p>
+            <span class="tag">截图工具条 · 两行紧凑</span>
+            <h3>属性与动作分开，小屏也不挡选区</h3>
+            <p>上行放标注工具、当前颜色、线宽与撤销 / 重做，下行放当前工具属性与重选 / OCR / 二维码 / 长截图 / 钉图 / 录屏 / 保存 / 复制；调色板点选、数字键 1–9 快选，字体下拉只显示短名。</p>
           </article>
           <article class="update">
-            <span class="tag">3.11.1–3.11.2 累计</span>
-            <h3>提醒模板、编辑校验、时间册与懒加载</h3>
-            <p>4 类 12 个常用提醒模板、编辑窗日期与时间校验、时间册纸面报告式排版、主面板默认不置顶自动收起，以及窗口按路由懒加载、隐藏后回收 WebView2 内存与任务栏时钟 DLL 重建全部到位。</p>
+            <span class="tag">修复 · 连续录制与稳定性</span>
+            <h3>暂停卡死、黑块入镜与 GIF 掉帧一并清理</h3>
+            <p>修复暂停后停止无响应、取景框与 HUD 被录成黑块、GIF 直录掉帧、取消后重录 HUD 变黑、截主面板残影以及贴图管理页被置顶贴图遮挡；录屏后立即再截图 / 录屏不再被误判忙碌。</p>
           </article>
         </div>
         <div class="shot-grid">
@@ -703,7 +703,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
             </div>
           </article>
         </div>
-        <p class="gallery-note"><b>Lite 6 个，Pro 另有 10 个。</b>组件支持拖拽、缩放、透明度、置顶和鼠标穿透；首次启用自动排成对齐的列，位置会记住。3.11 同步修了截图选窗、番茄钟挂起结算与时钟停滞；组件和主面板读同一份本地数据，改完立即同步。</p>
+        <p class="gallery-note"><b>Lite 6 个，Pro 另有 10 个。</b>组件支持拖拽、缩放、透明度、置顶和鼠标穿透；首次启用自动排成对齐的列，位置会记住。组件和主面板读同一份本地数据，改完立即同步；截图录屏时 HUD、边框与取景框也不会录入成片。</p>
       </section>
 
       <section id="boundary" class="wrap" aria-labelledby="boundary-title">
@@ -758,14 +758,14 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
               <li><b>黄历 / 吉日</b> 1900–2100 离线宜忌</li>
             </ul>
             <div class="ed-cta">
-              <a class="btn ghost" href="https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe">下载 Lite <small>10.5 MB</small></a>
+              <a class="btn ghost" href="https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe">下载 Lite <small>11.1 MB</small></a>
               <p class="fine">无广告 · 不登录 · 数据在本机</p>
             </div>
           </article>
           <article class="edition pro">
             <span class="tag">先体验 · 支持后永久解锁</span>
             <h3>UCalendar <span>Pro</span></h3>
-            <p class="ed-lead">把项目、习惯和系统状态都收进来。</p>
+            <p class="ed-lead">把项目、习惯、截图录屏和系统状态都收进来。</p>
             <ul>
               <li><b>项目管理 + 阶段进度</b> 月历项目条、时间轴、阶段提醒</li>
               <li><b>日迹 + AI 复盘</b> 记录心情、能量和一句话</li>
@@ -776,14 +776,14 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
               <li><b>系统监控</b> CPU / 内存 / GPU / 磁盘 / 网络，桌面与任务栏浮层</li>
               <li><b>课程表</b> 开学周、单双周与 20 色课程</li>
               <li><b>剪贴板历史</b> 文本 / 图片 / 文件，搜索、置顶与敏感打码</li>
-              <li><b>截图 / 贴图</b> 标注、长截图、OCR、二维码与置顶拼贴</li>
+              <li><b>截图 / 录屏 / 贴图</b> 标注、长截图、MP4 / GIF 录屏、OCR、二维码与置顶拼贴</li>
               <li><b>内置浏览器 / 网页助手</b> 多标签、登录态保留、页面图片、转 Markdown</li>
               <li><b>音乐播放</b> 五平台搜索、本地曲库与在线下载、续播与滚动歌词</li>
               <li><b>任务栏时钟</b> 时钟 / 日期 / 农历 / 天气，样式可自定义</li>
               <li><b>16</b> 个桌面组件 · <b>28</b> 套主题 · 工作区预设</li>
             </ul>
             <div class="ed-cta">
-              <a class="btn light" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>16.1 MB</small></a>
+              <a class="btn light" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>16.5 MB</small></a>
               <p class="fine">单文件绿色版 · 不登录 · 无广告 · 本地存储 · 不是订阅 · 一次支持永久解锁</p>
             </div>
           </article>
@@ -807,6 +807,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
             <tr><td>课程表</td><td>—</td><td class="hot">有</td></tr>
             <tr><td>剪贴板历史</td><td>—</td><td class="hot">有</td></tr>
             <tr><td>内置浏览器 / 网页助手</td><td>—</td><td class="hot">多标签 · 登录态保留</td></tr>
+            <tr><td>截图 / 录屏 / 贴图</td><td>—</td><td class="hot">标注 · MP4 / GIF 录屏 · OCR</td></tr>
             <tr><td>AI 秘书</td><td>有</td><td class="hot">有</td></tr>
             <tr><td>任务栏时钟</td><td>—</td><td class="hot">自定义样式</td></tr>
             <tr><td>桌面组件</td><td>6 个</td><td class="hot">16 个</td></tr>
@@ -821,12 +822,12 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
       <section id="download" class="wrap" aria-labelledby="download-title">
         <div class="download-card">
           <div>
-            <div class="kicker">08 · 下载 v3.11.2 稳定正式版</div>
+            <div class="kicker">08 · 下载 v3.12.0 正式版</div>
             <h2 id="download-title">先用起来。觉得值，再支持 Pro</h2>
             <p class="lead">Pro 与 Lite 同为单文件绿色版：不登录、无广告、本地存储、不是订阅。Pro 下载后直接可用、不弹付费墙，觉得值得再支持长期使用；Lite 永久免费。</p>
             <div class="cta-row">
-      <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>16.1 MB</small></a>
-              <a class="btn ghost" href="https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe">下载 Lite <small>10.5 MB</small></a>
+      <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>16.5 MB</small></a>
+              <a class="btn ghost" href="https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe">下载 Lite <small>11.1 MB</small></a>
               <a class="btn ghost" href="manual/">用户手册</a>
             </div>
             <p class="note">Windows 10 / 11；缺 WebView2 首次启动会自动安装。Pro 与 Lite 均使用 <span class="mono">CN=UCalendar Studio</span> 代码签名，SmartScreen 首次仍可能提示，可从 Releases 核对文件大小。</p>
@@ -855,7 +856,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
               <p class="faq-lead">先把隐私、稳定性和 Pro 价值说清楚。Pro 下载即可体验，觉得值再一次支持、永久解锁。</p>
             </div>
             <div class="faq-actions">
-              <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>16.1 MB</small></a>
+      <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>16.5 MB</small></a>
               <a class="btn ghost" href="#editions">看 Pro 多了什么</a>
             </div>
           </div>
@@ -867,7 +868,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
             <div>
               <span class="privacy-tag">隐私 · 本地优先</span>
               <h4 id="privacy-title">数据会上传吗？<strong>不会上传。</strong></h4>
-              <p>UCalendar 没有账号系统，也没有云端同步。日程、待办、便签、项目和设置都保存在你电脑上的本机 SQLite，截图与本地文件也只在本机处理。只有你主动使用 AI 秘书时，对话内容才会发送给你自己配置的模型服务商；语音播报文案会发送到微软语音服务。除此之外，数据不会离开你的电脑。</p>
+              <p>UCalendar 没有账号系统，也没有云端同步。日程、待办、便签、项目和设置都保存在你电脑上的本机 SQLite，截图、录屏与本地文件也只在本机处理。只有你主动使用 AI 秘书时，对话内容才会发送给你自己配置的模型服务商；语音播报文案会发送到微软语音服务。除此之外，数据不会离开你的电脑。</p>
               <div class="privacy-points" aria-label="隐私特点">
                 <span>本机 SQLite</span>
                 <span>无账号系统</span>
@@ -880,7 +881,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
           <div class="faq-list">
             <details>
               <summary>Pro 多了哪些能力，值不值得支持？</summary>
-              <p>如果你想让日历真正管住一整天，<strong>Pro</strong> 多了项目管理、日迹与 AI 复盘、时间册导出、今日节奏、微信机器人、内置浏览器 / 网页助手、截图贴图、音乐播放、课程表、系统监控、每日打卡 / 健康快记、剪贴板历史、自定义任务栏时钟、全部 16 个桌面组件、工作区预设和 28 套主题。Pro 下载后先体验，觉得值再一次性支持解锁，永久可用。</p>
+              <p>如果你想让日历真正管住一整天，<strong>Pro</strong> 多了项目管理、日迹与 AI 复盘、时间册导出、今日节奏、微信机器人、内置浏览器 / 网页助手、截图录屏与贴图、音乐播放、课程表、系统监控、每日打卡 / 健康快记、剪贴板历史、自定义任务栏时钟、全部 16 个桌面组件、工作区预设和 28 套主题。Pro 下载后先体验，觉得值再一次性支持解锁，永久可用。</p>
             </details>
             <details>
               <summary>怎么支持 Pro？支持后能用多久？</summary>
@@ -892,7 +893,11 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
             </details>
             <details>
               <summary>现在版本稳定吗？可以放心长期用吗？</summary>
-              <p>可以。3.11 是稳定性专项，3.11.0–3.11.2 连续集中修复了截图选窗黑图、番茄钟隐藏挂起后到点失效、时钟停滞、自动更新并发、多编辑窗状态等影响日常使用的问题；已有安装覆盖 exe 即可，数据保留。不承诺零问题，但高频坑已清掉，适合当主力日历长期用；遇到问题欢迎在 GitHub Issues 反馈。</p>
+              <p>可以。v3.12.0 在 3.11 稳定性专项基础上加入截图录屏（MP4 / GIF、教学缩放与点击特效），并修复了录屏暂停卡死、黑块入镜、GIF 掉帧、取消后重录 HUD 变黑、截主面板残影与贴图管理遮挡等问题；已有安装覆盖 exe 即可，数据保留。不承诺零问题，但高频坑已清掉，适合当主力日历长期用；遇到问题欢迎在 GitHub Issues 反馈。</p>
+            </details>
+            <details>
+              <summary>录屏怎么用？HUD 和取景框会被录进去吗？</summary>
+              <p>截图工具条点「录屏」或按 <code>Ctrl+Alt+R</code> 框选区域，在录制设置中选 MP4 或 GIF、帧率、画质、系统声音与麦克风、鼠标指针、点击特效、倒计时、水印和保存目录，点「开始录制」。录制中 HUD 可实时预览、暂停 / 继续 / 停止；默认按住左 Ctrl + 滚轮在 1×–3× 间缩放（录制设置里可改左 Alt，同修饰键 + 中键还原），取景框、边框与 HUD 不会进入成片。录屏仅 Pro + Windows 提供。</p>
             </details>
             <details>
               <summary>升级或换电脑会丢数据吗？</summary>
@@ -907,7 +912,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
           <div class="faq-cta">
             <div>
               <h4>把 Pro 的完整能力用起来</h4>
-              <p>项目管理、日迹、时间册、微信机器人、内置浏览器与 16 个桌面组件，一次解锁全部可用。</p>
+              <p>项目管理、日迹、时间册、微信机器人、内置浏览器、截图录屏与 16 个桌面组件，一次解锁全部可用。</p>
             </div>
             <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>先体验</small></a>
           </div>
