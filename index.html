@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UCalendar · 日历最难的，不是看，是改</title>
-<meta name="description" content="UCalendar v3.12.0 正式版：Windows 桌面日历 + AI 秘书，新增截图录屏（MP4 / GIF、录屏缩放、点击特效与系统声音），截图工具条改两行紧凑布局。我的主页一页总览今天，重要日管节假日、生日与倒数日；速达统一启动应用/网页/文件，ZIP 备份换机不丢数据；16 个桌面组件、28 套主题。Pro 与 Lite 同为单文件绿色版：不登录、无广告、数据保存在本机 SQLite、不是订阅；Pro 另有内置浏览器、截图录屏、项目、课程表与音乐。Lite 也有 AI 秘书与便签。">
+<meta name="description" content="UCalendar v3.12.2 正式版：Windows 桌面日历 + AI 私人秘书。录屏水印签章、贴图右键分组与旋转翻转、截图取色与标注增强；16 个桌面组件、28 套主题，日程、待办、项目、黄历、速达与内置浏览器收在同一张桌面。单文件绿色版：不登录、无广告、数据保存在本机 SQLite、不是订阅。">
 <meta name="theme-color" content="#080b09">
 <link rel="canonical" href="https://tobaba.github.io/ucalendar-site/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="UCalendar · 日历最难的，不是看，是改">
-<meta property="og:description" content="v3.12.0 正式版：新增截图录屏（MP4 / GIF、录屏缩放、点击特效与系统声音），截图工具条改两行紧凑布局。我的主页一页总览今天，重要日管节假日、生日与倒数日；速达统一启动应用/网页/文件，ZIP 备份换机不丢数据；16 个桌面组件、28 套主题。Pro 与 Lite 同为单文件绿色版：不登录、无广告、数据保存在本机 SQLite、不是订阅；Pro 另有内置浏览器、截图录屏、项目、课程表与音乐。Lite 也有 AI 秘书与便签。">
+<meta property="og:description" content="UCalendar v3.12.2 正式版：录屏水印签章、贴图右键分组与旋转翻转、截图取色与标注增强；16 个桌面组件、28 套主题，日程、待办、项目、黄历、速达与内置浏览器收在同一张桌面。单文件绿色版：不登录、无广告、数据保存在本机 SQLite、不是订阅。">
 <meta property="og:image" content="https://tobaba.github.io/ucalendar-site/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="UCalendar · 日历最难的，不是看，是改">
-<meta name="twitter:description" content="v3.12.0 正式版：新增截图录屏（MP4 / GIF、录屏缩放、点击特效与系统声音），截图工具条改两行紧凑布局。我的主页一页总览今天，重要日管节假日、生日与倒数日；速达统一启动应用/网页/文件，ZIP 备份换机不丢数据；16 个桌面组件、28 套主题。Pro 与 Lite 同为单文件绿色版：不登录、无广告、数据保存在本机 SQLite、不是订阅；Pro 另有内置浏览器、截图录屏、项目、课程表与音乐。">
+<meta name="twitter:description" content="UCalendar v3.12.2 正式版：录屏水印签章、贴图右键分组与旋转翻转、截图取色与标注增强；16 个桌面组件、28 套主题，日程、待办、项目、黄历、速达与内置浏览器收在同一张桌面。单文件绿色版：不登录、无广告、数据保存在本机 SQLite、不是订阅。">
 <meta name="twitter:image" content="https://tobaba.github.io/ucalendar-site/og.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23101612'/%3E%3Crect x='14' y='16' width='36' height='32' rx='6' fill='none' stroke='%23e9e5d6' stroke-width='3'/%3E%3Cpath d='M14 26h36' stroke='%23e9e5d6' stroke-width='3'/%3E%3Cpath d='M24 12v8M40 12v8' stroke='%237bd7b1' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='37' r='4' fill='%237bd7b1'/%3E%3C/svg%3E">
 <style>
@@ -123,7 +123,9 @@ h3{line-height:1.35;margin:0}
 .shot-cap{display:flex;justify-content:space-between;gap:14px;margin-top:10px;font-size:12px;color:var(--muted)}
 .shot-cap .real{display:flex;align-items:center;gap:6px}
 .shot-cap .real::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent)}
-.shot-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.shot-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px;align-items:start}
+.shot-grid img,.tools-grid img,.feature-shots img{clip-path:none}
+.shot-grid .shot-frame,.tools-grid .shot-frame{background:var(--surface-2)}
 
 .sec-head{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:40px;align-items:end;margin-bottom:24px}
 .sec-head .lead{font-size:14.5px;margin:0}
@@ -136,14 +138,19 @@ h3{line-height:1.35;margin:0}
 .pain .fix{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;line-height:1.6;color:var(--ink-2)}
 .pain .fix b{color:var(--ink);font-weight:600}
 
-.how-steps{display:grid;grid-template-columns:repeat(3,1fr);background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.how-step{padding:20px}
-.how-step + .how-step{border-left:1px solid var(--line)}
-.how-step .n{font:11px var(--mono);color:var(--muted)}
-.how-step blockquote{margin:12px 0 8px;font-size:14.5px;line-height:1.7;color:var(--ink)}
-.how-step p{margin:0;font-size:12.5px;line-height:1.65;color:var(--muted)}
+.how-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,494px);gap:36px;align-items:center;margin-top:16px}
+.how-steps{position:relative;display:flex;flex-direction:column;justify-content:center;padding:2px 0}
+.how-steps::before{content:"";position:absolute;left:17px;top:10%;bottom:10%;width:1px;background:linear-gradient(180deg,transparent,var(--line-strong) 12%,var(--line-strong) 88%,transparent)}
+.how-step{position:relative;padding:18px 8px 18px 54px;display:flex;flex-direction:column;justify-content:center}
+.how-step+.how-step{border-top:1px solid var(--line)}
+.how-step::before{content:"";position:absolute;left:13px;top:50%;width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px rgba(123,215,177,.12);transform:translateY(-50%)}
+.how-step .n{font:11.5px var(--mono);color:var(--accent);letter-spacing:.04em}
+.how-step blockquote{margin:11px 0 9px;font-size:17px;line-height:1.72;color:var(--ink)}
+.how-step p{margin:0;font-size:13.5px;line-height:1.7;color:var(--muted)}
+.how-layout .panel-wrap{margin-top:0;background:transparent;border:0;border-radius:0;overflow:visible}
 .panel-wrap{margin-top:20px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--dark)}
 .panel-wrap img{width:100%;height:auto;display:block;clip-path:inset(0 round 2.4%)}
+.how-layout .panel-wrap img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px;background:var(--dark);clip-path:inset(0 round 12px)}
 .demo-wrap video{display:block;width:100%;height:auto;background:var(--dark);clip-path:inset(0 round 2.4%)}
 .panel-cap{display:flex;justify-content:space-between;gap:16px;padding:10px 14px;background:var(--surface);border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
 .panel-cap b{color:var(--ink-2);font-weight:600}
@@ -154,16 +161,23 @@ h3{line-height:1.35;margin:0}
 .update h3{font-size:17px;margin-bottom:4px}
 .update p{margin:0;font-size:13px;line-height:1.7;color:var(--muted)}
 .update .more{display:inline-block;margin-top:10px;font:11.5px var(--mono);color:var(--accent-strong);border-bottom:1px solid var(--accent-line)}
+.feature-shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.feature-stage{display:grid;place-items:center;height:clamp(300px,31vw,390px);padding:10px;background:radial-gradient(circle at 50% 38%,rgba(123,215,177,.07),transparent 58%),var(--dark);border:1px solid var(--line-strong);border-radius:12px;overflow:hidden}
+.feature-stage img{width:auto;height:auto;max-width:100%;max-height:100%;border-radius:8px;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.tools-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px;align-items:start}
+.tool-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.tool-point{padding:16px 18px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+.tool-point .tag{display:block;font:11px var(--mono);color:var(--muted);margin-bottom:6px}
+.tool-point h3{font-size:15px;margin-bottom:4px}
+.tool-point p{margin:0;font-size:12.5px;line-height:1.65;color:var(--muted)}
 
-.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.widget-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.widget-card img{width:100%;height:220px;object-fit:cover;object-position:top;background:var(--dark);border-bottom:1px solid var(--line)}
-.widget-card img.contain{object-fit:contain}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:start;margin-top:20px}
+.widget-col{display:flex;flex-direction:column;gap:12px;min-width:0}
+.widget-card{display:flex;flex-direction:column;width:100%;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.widget-card img{width:100%;height:auto;background:var(--dark);border-bottom:1px solid var(--line)}
 .widget-meta{flex:1;padding:12px 14px 14px}
 .widget-title{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:3px}
 .widget-title h3{font-size:15px}
-.badge{font:11px var(--mono);color:var(--muted);white-space:nowrap}
-.badge.pro{color:var(--accent-strong)}
 .widget-meta p{margin:0;font-size:12.5px;line-height:1.6;color:var(--muted)}
 .gallery-note{margin:16px 0 0;font-size:12.5px;line-height:1.7;color:var(--muted)}
 .gallery-note b{color:var(--ink-2);font-weight:600}
@@ -175,32 +189,24 @@ h3{line-height:1.35;margin:0}
 .author-note{margin-top:16px;padding:2px 0 2px 16px;border-left:2px solid var(--accent);font-size:13px;line-height:1.75;color:var(--ink-2)}
 .author-note b{font-weight:600}
 
-.editions{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
-.edition{display:flex;flex-direction:column;padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
-.edition.pro{background:var(--surface-2);border-color:var(--line-strong);color:var(--ink)}
-.edition .tag{display:block;font:11px var(--mono);color:var(--muted);margin-bottom:10px}
-.edition.pro .tag{color:var(--muted)}
-.edition h3{font-size:26px;line-height:1.15;margin:0 0 4px}
+.editions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
+.edition{position:relative;display:flex;flex-direction:column;padding:24px;background:linear-gradient(180deg,rgba(233,229,214,.035),rgba(233,229,214,0) 140px),var(--surface);border:1px solid var(--line);border-radius:12px;color:var(--ink)}
+.edition-head{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:16px;align-items:start}
+.edition-tag{display:inline-flex;align-items:center;gap:8px;font:11px/1.4 var(--mono);color:var(--muted);margin-bottom:12px}
+.edition-tag::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent);flex:none}
+.edition-num{grid-column:2;grid-row:1 / span 2;font:400 44px/.9 var(--mono);color:rgba(233,229,214,.13);letter-spacing:-.04em;user-select:none}
+.edition h3{grid-column:1;font-size:24px;line-height:1.2;margin:0}
 .edition h3 span{color:var(--accent)}
-.edition.pro h3 span{color:var(--accent)}
-.edition .ed-lead{margin:0 0 16px;font-size:13px;line-height:1.7;color:var(--muted)}
-.edition.pro .ed-lead{color:var(--muted)}
-.edition ul{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:8px;font-size:13px;line-height:1.55;color:var(--ink-2)}
-.edition.pro ul{color:var(--ink-2)}
-.edition li{display:flex;gap:8px}
-.edition li::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--accent);flex:none;margin-top:7px}
-.edition.pro li::before{background:var(--accent)}
-.edition li b{font-weight:600}
-.edition .ed-cta{margin-top:auto}
-.edition .btn{width:100%}
-.edition .fine{margin:10px 0 0;font-size:11.5px;line-height:1.6;color:var(--muted)}
-.edition.pro .fine{color:var(--muted)}
-.compare{width:100%;border-collapse:collapse;margin-top:20px;font-size:12.5px;font-variant-numeric:tabular-nums}
-.compare th,.compare td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-.compare th{font-weight:500;color:var(--muted);font-size:11px;font-family:var(--mono)}
-.compare td:first-child{color:var(--muted)}
-.compare td+td,.compare th+th{width:25%}
-.compare .hot{color:var(--accent-strong);font-weight:600}
+.edition .ed-lead{grid-column:1 / -1;margin:8px 0 0;font-size:13px;line-height:1.7;color:var(--muted)}
+.edition ul{list-style:none;margin:20px 0 0;padding:20px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;row-gap:20px}
+.edition li{display:grid;grid-template-columns:22px minmax(0,1fr);column-gap:8px;align-items:start;min-width:0}
+.feat-num{font:10.5px/1.75 var(--mono);color:var(--muted);transition:color .16s var(--ease)}
+.edition li:hover .feat-num{color:var(--accent)}
+.edition li b{display:block;font-size:13.5px;line-height:1.45;font-weight:600;color:var(--ink)}
+.feat-desc{display:block;margin-top:2px;font-size:12.5px;line-height:1.65;color:var(--muted)}
+.edition-note{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 24px;margin-top:16px;padding:12px 16px;background:var(--surface);border:1px solid var(--line);border-radius:10px;font-size:12.5px;line-height:1.65;color:var(--muted)}
+.edition-note b{color:var(--ink);font-weight:600}
+.edition-note .ed-note-facts{font-size:12px}
 
 .download-card{display:grid;grid-template-columns:1.12fr .88fr;gap:40px;align-items:start;padding:28px;background:var(--surface);border:1px solid var(--line-strong);border-radius:12px}
 .download-card .lead{font-size:14.5px;line-height:1.75;margin-top:10px}
@@ -268,11 +274,17 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
 .to-top.is-visible{opacity:1;visibility:visible;transform:none}
 .to-top svg{width:16px;height:16px}
 
+@media(max-width:1340px){
+  .editions{grid-template-columns:1fr}
+}
 @media(max-width:1100px){
   .shell{grid-template-columns:220px minmax(0,1fr)}
   .wrap{width:min(1080px,calc(100% - 48px))}
   .hero{gap:32px}
   .sec-head{grid-template-columns:minmax(0,1fr) 320px;gap:32px}
+  .gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .how-layout{grid-template-columns:1fr;gap:24px}
+  .how-layout .panel-wrap{max-width:494px;margin-left:auto;margin-right:auto}
 }
 @media(max-width:900px){
   .shell{display:block}
@@ -300,12 +312,15 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
   h1{font-size:clamp(34px,9vw,42px)}
   h2{font-size:26px}
   .sec-head{grid-template-columns:1fr;gap:10px;margin-bottom:20px}
-  .pain-grid,.how-steps{grid-template-columns:1fr}
-  .pain + .pain,.how-step + .how-step{border-left:0;border-top:1px solid var(--line)}
+  .pain-grid{grid-template-columns:1fr}
+  .pain + .pain{border-left:0;border-top:1px solid var(--line)}
+  .how-layout{grid-template-columns:1fr}
+  .how-steps{grid-template-rows:none}
   .updates,.boundaries,.editions{grid-template-columns:1fr}
-  .shot-grid{grid-template-columns:1fr}
+  .shot-grid,.tools-grid,.tool-points,.feature-shots{grid-template-columns:1fr}
+  .feature-stage{height:auto;padding:8px}
+  .feature-stage img{width:100%;max-height:none;height:auto}
   .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .widget-card img{height:190px}
   .download-card{grid-template-columns:1fr;gap:24px;padding:20px}
   .support-card{grid-template-columns:1fr;gap:14px;padding:18px}
   .support-card img{width:150px;height:150px}
@@ -325,9 +340,14 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
 }
 @media(max-width:520px){
   .gallery{grid-template-columns:1fr}
-  .widget-card img{height:220px}
   .cta-row .btn{flex:1 1 auto}
   .hero .lead{font-size:14.5px}
+}
+@media(max-width:560px){
+  .edition{padding:20px}
+  .edition-num{font-size:36px}
+  .edition ul{grid-template-columns:1fr;row-gap:16px}
+  .edition-note{padding:12px 14px}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -342,7 +362,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
   <aside class="sidebar" aria-label="页面导航">
     <a class="brand" href="#overview" aria-label="UCalendar 首页">
       <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="8" width="48" height="48" rx="14" fill="#101612"/><rect x="17" y="19" width="30" height="27" rx="5" fill="none" stroke="#e9e5d6" stroke-width="2.5"/><path d="M17 28h30" stroke="#e9e5d6" stroke-width="2.5"/><path d="M25 15v7M39 15v7" stroke="#7bd7b1" stroke-width="3.5" stroke-linecap="round"/><circle cx="32" cy="37" r="3.5" fill="#7bd7b1"/></svg>
-      <b>UCalendar</b><span class="ver">3.12.0 正式版</span>
+      <b>UCalendar</b><span class="ver">3.12.2 正式版</span>
     </a>
     <p class="side-sub">Windows 桌面日历 · 待办 · AI 秘书</p>
     <p class="side-label">页面</p>
@@ -353,14 +373,15 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
       <a href="#how">怎么改</a>
       <a href="#manage">管理</a>
       <a href="#updates">更新</a>
+      <a href="#tools">工具</a>
       <a href="#widgets">组件</a>
       <a href="#boundary">边界</a>
-      <a href="#editions">版本</a>
+      <a href="#editions">全部功能</a>
       <a href="#download">下载</a>
       <a href="manual/">用户手册 ↗</a>
     </nav>
     <div class="side-foot">
-      <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>16.5 MB</small></a>
+      <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 UCalendar <small>16.7 MB</small></a>
       <a class="side-link" href="https://github.com/tobaba/UCalendar" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
   </aside>
@@ -369,16 +390,16 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
     <main>
       <section class="hero wrap" id="overview" aria-labelledby="hero-title">
         <div class="kicker hero-kicker">
-          <span class="live">v3.12.0 正式版</span>
+          <span class="live">v3.12.2 正式版</span>
           <span>Windows 桌面日历 · 项目 / 黄历 / AI 秘书</span>
-          <span class="claim"><b>Pro 是单文件绿色版</b>：不登录 · 无广告 · 本地存储 · 不是订阅</span>
+          <span class="claim"><b>单文件绿色版</b>：不登录 · 无广告 · 本地存储 · 不是订阅</span>
         </div>
         <div>
           <h1 id="hero-title">日历最难的，不是看，是改</h1>
           <p class="lead">会改期、待办会变、项目会推进、计划会撞车。UCalendar 把日程、待办、项目和桌面组件放在同一张桌面上；说一句“改到下午三点”，AI 秘书直接改，改完还能撤回；截图、录屏和贴图也在同一个入口。</p>
           <div class="cta-row">
-            <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>免费下载 · 先体验</small></a>
-            <a class="btn ghost" href="https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe">下载 Lite <small>永久免费</small></a>
+            <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 UCalendar <small>16.7 MB</small></a>
+            <a class="btn ghost" href="manual/">用户手册</a>
           </div>
           <div class="facts" aria-label="产品事实">
             <span><b>16</b> 个桌面组件</span>
@@ -389,7 +410,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
         </div>
         <figure class="shot">
           <div class="shot-frame">
-            <img src="assets/v311/ai.webp" width="1800" height="840" alt="UCalendar AI 秘书真实界面：一句话把客户会议改到下午三点，并显示本轮修改和撤销按钮" fetchpriority="high">
+            <img src="assets/v312/ai.webp" width="1800" height="840" alt="UCalendar AI 秘书真实界面：一句话把客户会议改到下午三点，并显示本轮修改和撤销按钮" fetchpriority="high">
           </div>
           <figcaption class="shot-cap"><span class="real">真实界面 · 一句话改期</span><span>改完有检查点，可撤销</span></figcaption>
         </figure>
@@ -404,16 +425,16 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
           <p class="lead">2 分 35 秒速览，3 分 51 秒完整走查。</p>
         </div>
         <figure class="panel-wrap demo-wrap">
-          <video controls preload="none" playsinline poster="assets/v311/demo-poster.webp" width="1280" height="720" aria-label="UCalendar 功能演示视频">
-            <source src="assets/v311/demo.mp4" type="video/mp4">
-            你的浏览器不支持视频播放，可以直接下载 <a href="assets/v311/demo.mp4">演示视频</a>。
+          <video controls preload="none" playsinline poster="assets/v312/demo-poster.webp" width="1280" height="720" aria-label="UCalendar 功能演示视频">
+            <source src="assets/v312/demo.mp4" type="video/mp4">
+            你的浏览器不支持视频播放，可以直接下载 <a href="assets/v312/demo.mp4">演示视频</a>。
           </video>
           <figcaption class="panel-cap"><span><b>功能速览。</b>截图与贴图、剪贴板、股票行情、16 个组件和 28 套主题快速过一遍。</span><span>2 分 35 秒</span></figcaption>
         </figure>
         <figure class="panel-wrap demo-wrap">
-          <video controls preload="none" playsinline poster="assets/v311/demo-walkthrough-poster.webp" width="1280" height="720" aria-label="UCalendar 完整走查演示视频">
-            <source src="assets/v311/demo-walkthrough.mp4" type="video/mp4">
-            你的浏览器不支持视频播放，可以直接下载 <a href="assets/v311/demo-walkthrough.mp4">完整演示</a>。
+          <video controls preload="none" playsinline poster="assets/v312/demo-walkthrough-poster.webp" width="1280" height="720" aria-label="UCalendar 完整走查演示视频">
+            <source src="assets/v312/demo-walkthrough.mp4" type="video/mp4">
+            你的浏览器不支持视频播放，可以直接下载 <a href="assets/v312/demo-walkthrough.mp4">完整演示</a>。
           </video>
           <figcaption class="panel-cap"><span><b>完整走查。</b>从开场开始，按主面板、日程、待办、便签、AI 秘书、每日打卡、组件和主题走一遍。</span><span>3 分 51 秒</span></figcaption>
         </figure>
@@ -457,27 +478,29 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
           </div>
           <p class="lead">把变化说清楚，剩下的交给它。</p>
         </div>
-        <div class="how-steps">
-          <article class="how-step">
-            <div class="n">01 · 说</div>
-            <blockquote>“客户把明天上午的会改到下午 3 点，避开评审，提前 10 分钟提醒。”</blockquote>
-            <p>口语就行。时间、对象、冲突、提醒，一起说。</p>
-          </article>
-          <article class="how-step">
-            <div class="n">02 · 看</div>
-            <blockquote>“已改到 11 月 2 日 15:00。明天 14:00–15:00 有产品评审，15:00 之后空着。”</blockquote>
-            <p>先看冲突，再动日程。改了什么，列给你看。</p>
-          </article>
-          <article class="how-step">
-            <div class="n">03 · 撤</div>
-            <blockquote>“本轮修改 1 项 · 撤销本轮”</blockquote>
-            <p>改时间、改提醒都留底；撤销回到修改前。</p>
-          </article>
+        <div class="how-layout">
+          <div class="how-steps">
+            <article class="how-step">
+              <div class="n">01 · 说</div>
+              <blockquote>“客户把明天上午的会改到下午 3 点，避开评审，提前 10 分钟提醒。”</blockquote>
+              <p>口语就行。时间、对象、冲突、提醒，一起说。</p>
+            </article>
+            <article class="how-step">
+              <div class="n">02 · 看</div>
+              <blockquote>“已改到 11 月 2 日 15:00。明天 14:00–15:00 有产品评审，15:00 之后空着。”</blockquote>
+              <p>先看冲突，再动日程。改了什么，列给你看。</p>
+            </article>
+            <article class="how-step">
+              <div class="n">03 · 撤</div>
+              <blockquote>“本轮修改 1 项 · 撤销本轮”</blockquote>
+              <p>改时间、改提醒都留底；撤销回到修改前。</p>
+            </article>
+          </div>
+          <figure class="panel-wrap">
+            <img src="assets/v312/panel.webp" width="1680" height="1330" alt="UCalendar 主面板真实界面：日期卡、黄历、四条今日日程、右侧完整月历与天气">
+            <figcaption class="panel-cap"><span><b>同一份数据。</b>主面板改完，桌面上的月历、日程和倒计时也跟着变。</span><span>真实界面</span></figcaption>
+          </figure>
         </div>
-        <figure class="panel-wrap">
-          <img src="assets/v311/panel.webp" width="1680" height="1330" alt="UCalendar 主面板真实界面：日期卡、黄历、日程待办、右侧月历与天气">
-          <figcaption class="panel-cap"><span><b>同一份数据。</b>主面板改完，桌面上的月历、日程和倒计时也跟着变。</span><span>真实界面</span></figcaption>
-        </figure>
       </section>
 
       <section id="manage" class="wrap" aria-labelledby="manage-title">
@@ -491,225 +514,254 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
         <div class="shot-grid">
           <figure class="shot">
             <div class="shot-frame">
-              <img src="assets/v311/manage-events.webp" width="1400" height="950" alt="UCalendar 日程管理页：月历、迷你月历、标签分类、选中日议程与搜索">
+              <img src="assets/v312/manage-events.webp" width="1500" height="1000" alt="UCalendar 日程管理页：月历、迷你月历、标签分类、选中日议程与搜索">
             </div>
             <figcaption class="shot-cap"><span class="real">日程管理</span><span>月历 / 周 / 列表 · 标签筛选 · 批量删除</span></figcaption>
           </figure>
           <figure class="shot">
             <div class="shot-frame">
-              <img src="assets/v311/manage-todos.webp" width="1350" height="900" alt="UCalendar 待办管理页：今天 / 计划 / 全部 / 已完成导航、范围筛选、标签与四象限">
+              <img src="assets/v312/manage-todos.webp" width="1500" height="1000" alt="UCalendar 待办管理页：今天 / 计划 / 全部 / 已完成导航、范围筛选、标签与四象限">
             </div>
             <figcaption class="shot-cap"><span class="real">待办管理</span><span>范围 / 标签 / 搜索 · 列表与四象限</span></figcaption>
           </figure>
           <figure class="shot">
             <div class="shot-frame">
-              <img src="assets/v311/manage-notes.webp" width="1125" height="850" alt="UCalendar 便签管理页：搜索、标签、颜色、星标置顶、批量整理与导出">
+              <img src="assets/v312/manage-notes.webp" width="1500" height="1000" alt="UCalendar 便签管理页：搜索、标签、颜色、星标置顶、批量整理与导出">
             </div>
             <figcaption class="shot-cap"><span class="real">便签管理</span><span>搜索 · 标签 · 星标 · 批量整理</span></figcaption>
           </figure>
           <figure class="shot">
             <div class="shot-frame">
-              <img src="assets/v311/manage-projects.webp" width="1200" height="875" alt="UCalendar 项目工作台：项目阶段、进度、时间轴与阶段待办">
+              <img src="assets/v312/manage-projects.webp" width="1500" height="1000" alt="UCalendar 项目工作台：项目阶段、进度、时间轴与阶段待办">
             </div>
             <figcaption class="shot-cap"><span class="real">项目工作台</span><span>阶段 · 进度 · 时间轴 · 阶段待办</span></figcaption>
           </figure>
         </div>
-        <p class="gallery-note"><b>日程、待办和便签管理页免费。</b>项目工作台属于 Pro；主面板里的日程、待办和便签不受影响。</p>
+        <p class="gallery-note"><b>主面板管“今天”，管理页管“全部”。</b>日程、待办、便签与项目各有独立管理桌面，数据与主面板实时同步。</p>
       </section>
 
       <section id="updates" class="wrap" aria-labelledby="update-title">
         <div class="sec-head">
           <div>
-            <div class="kicker">04 · 最新 v3.12.0 · 正式版</div>
-            <h2 id="update-title">3.12 正式版：截图录屏，把操作录成 MP4 / GIF</h2>
+            <div class="kicker">04 · 最新 v3.12.2 · 正式版</div>
+            <h2 id="update-title">3.12.2 正式版：录屏水印、贴图右键菜单与标注增强</h2>
           </div>
-          <p class="lead">3.12 新增截图录屏与教学缩放，并把截图工具条收成两行。</p>
+          <p class="lead">录屏可加文字 / 图片水印，贴图右键支持分组与旋转翻转，文字标注和取色更顺手。</p>
         </div>
         <div class="updates">
           <article class="update">
-            <span class="tag">截图录屏 · Pro + Windows</span>
-            <h3>框选一段，直接录成 MP4 或 GIF</h3>
-            <p>截图工具条点「录屏」或按 <code>Ctrl+Alt+R</code> 框选录制；支持帧率、画质、系统声音与麦克风、鼠标指针、点击特效、倒计时、水印与保存目录，录完自动保存，可在 HUD 打开文件 / 文件夹、复制路径或导出另一种格式。</p>
+            <span class="tag">录屏 · 水印签章</span>
+            <h3>文字 / 图片水印，连 GIF 动图也支持</h3>
+            <p>录制设置中可直接添加文字或图片水印（PNG / JPG / WebP / BMP / SVG 与 GIF 动图），支持裁剪预览、拖动定位、九宫格锚点与大小 / 透明度调节；优化水印预览与 GIF 直录性能。</p>
             <a class="more" href="https://github.com/tobaba/UCalendar/releases" target="_blank" rel="noopener">查看更新记录 ↗</a>
           </article>
           <article class="update">
-            <span class="tag">录屏缩放 · 教学放大</span>
-            <h3>左 Ctrl + 滚轮放大 1×–3×</h3>
-            <p>默认按住左 Ctrl（录制设置里可改左 Alt）滚动滚轮缩放，同修饰键 + 中键或 HUD「还原」回到 1×；录制态 HUD 实时预览倍率与画面，暂停 / 继续 / 停止顺手完成，取景框、边框与 HUD 不录入成片。</p>
+            <span class="tag">贴图 · 分组与变换</span>
+            <h3>右键直接移动到分组、旋转或翻转</h3>
+            <p>贴图右键菜单新增「移动到分组」与「旋转和翻转」二级菜单并重排顺序；图片钉图支持普通滚轮缩放与 <code>Ctrl+滚轮</code> 调透明度；修复从贴图管理启动截图时贴图窗口入镜。</p>
           </article>
           <article class="update">
-            <span class="tag">截图工具条 · 两行紧凑</span>
-            <h3>属性与动作分开，小屏也不挡选区</h3>
-            <p>上行放标注工具、当前颜色、线宽与撤销 / 重做，下行放当前工具属性与重选 / OCR / 二维码 / 长截图 / 钉图 / 录屏 / 保存 / 复制；调色板点选、数字键 1–9 快选，字体下拉只显示短名。</p>
+            <span class="tag">截图 · 标注与取色</span>
+            <h3>文字能旋转拖动，取色自动复制 HEX</h3>
+            <p>多行文字标注支持旋转与文字工具直接拖动、自动换行；取色放大镜单击自动复制 HEX，<code>Shift+单击</code> 连续取色；两行紧凑工具条在窄窗也不溢出。</p>
           </article>
           <article class="update">
-            <span class="tag">修复 · 连续录制与稳定性</span>
-            <h3>暂停卡死、黑块入镜与 GIF 掉帧一并清理</h3>
-            <p>修复暂停后停止无响应、取景框与 HUD 被录成黑块、GIF 直录掉帧、取消后重录 HUD 变黑、截主面板残影以及贴图管理页被置顶贴图遮挡；录屏后立即再截图 / 录屏不再被误判忙碌。</p>
+            <span class="tag">录屏 · 教学缩放与稳定性</span>
+            <h3>MP4 / GIF 直录，左 Ctrl + 滚轮放大 1×–3×</h3>
+            <p>截图工具条点「录屏」或按 <code>Ctrl+Alt+R</code> 框选，支持帧率、画质、系统声音与麦克风、鼠标指针、点击特效、倒计时与保存目录；取景框、边框与 HUD 不录入成片。修复暂停卡死、黑块入镜、GIF 掉帧与取消后重录 HUD 变黑。</p>
           </article>
         </div>
-        <div class="shot-grid">
-          <figure class="shot">
-            <div class="shot-frame">
-              <img src="assets/v311/ai.webp" width="1800" height="840" alt="UCalendar AI 秘书：一句话改期，显示本轮修改和撤销按钮">
+        <div class="feature-shots">
+          <figure class="feature-shot">
+            <div class="feature-stage">
+              <img src="assets/v312/record-watermark.webp" width="1040" height="1058" alt="UCalendar 录屏设置：格式、帧率、画质、倒计时、水印签章与保存目录">
             </div>
-            <figcaption class="shot-cap"><span class="real">AI 秘书 · 免费</span><span>智能体整合 · 模型快捷切换</span></figcaption>
+            <figcaption class="shot-cap"><span class="real">录屏水印</span><span>文字 · 图片 · 九宫格锚点</span></figcaption>
           </figure>
-          <figure class="shot">
-            <div class="shot-frame">
-              <img src="assets/v311/widget-music.webp" width="375" height="525" alt="UCalendar 音乐播放组件：封面、歌名、进度、滚动歌词与频谱">
+          <figure class="feature-shot">
+            <div class="feature-stage">
+              <img src="assets/v312/pin-menu.webp" width="1200" height="675" alt="UCalendar 贴图拼贴与右键菜单：拼贴图层、合并图层、移动到分组与旋转翻转子菜单">
             </div>
-            <figcaption class="shot-cap"><span class="real">音乐播放 · Pro</span><span>本地曲库 · 在线下载</span></figcaption>
-          </figure>
-          <figure class="shot">
-            <div class="shot-frame">
-              <img src="assets/v311/browser.webp" width="1680" height="1120" alt="UCalendar 内置浏览器新标签页：搜索、分类、图标、文件夹与 Dock">
-            </div>
-            <figcaption class="shot-cap"><span class="real">内置浏览器 · Pro</span><span>标签菜单 · 图标搜索</span></figcaption>
-          </figure>
-          <figure class="shot">
-            <div class="shot-frame">
-              <img src="assets/v311/home.webp" width="1680" height="1400" alt="UCalendar 我的主页：日期头、快速添加、今日安排与天气、便签、重要日、速达和本周日历卡片墙">
-            </div>
-            <figcaption class="shot-cap"><span class="real">我的主页 · 免费</span><span>日期头 · 卡片墙 · 编辑布局</span></figcaption>
+            <figcaption class="shot-cap"><span class="real">贴图右键菜单</span><span>分组 · 旋转翻转 · 拼贴</span></figcaption>
           </figure>
         </div>
         <figure class="panel-wrap">
-          <img src="assets/v311/calendar-views.webp" width="1500" height="650" alt="UCalendar 桌面日历三种显示模式：完整月历、周视图、焦点视图">
+          <img src="assets/v312/calendar-views.webp" width="1500" height="650" alt="UCalendar 桌面日历三种显示模式：完整月历、周视图、焦点视图">
           <figcaption class="panel-cap"><span><b>三种看法。</b>完整月历看全局，周视图看时间，焦点视图只看今天。</span><span>桌面月历 · 三视图</span></figcaption>
         </figure>
         <p class="gallery-note">完整更新记录在 <a href="https://github.com/tobaba/UCalendar/releases" target="_blank" rel="noopener" style="color:var(--accent-strong);border-bottom:1px solid var(--accent-line)">GitHub Releases ↗</a>。</p>
       </section>
 
+      <section id="tools" class="wrap" aria-labelledby="tools-title">
+        <div class="sec-head">
+          <div>
+            <div class="kicker">05 · 不只日历</div>
+            <h2 id="tools-title">主页总览与内置浏览器，也在同一个窗口</h2>
+          </div>
+          <p class="lead">把今天摊开，也能不切软件查资料、收图片、转 Markdown。</p>
+        </div>
+        <div class="tools-grid">
+          <figure class="shot">
+            <div class="shot-frame">
+              <img src="assets/v312/home.webp" width="1800" height="1200" alt="UCalendar 我的主页：左侧导航、日期头、今日时间线、天气、便签与本周日历卡片墙">
+            </div>
+            <figcaption class="shot-cap"><span class="real">我的主页</span><span>日期头 · 今日时间线 · 卡片墙</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="shot-frame">
+              <img src="assets/v312/browser.webp" width="1680" height="1120" alt="UCalendar 内置浏览器新标签页：搜索、分类、常用图标、文件夹与 Dock">
+            </div>
+            <figcaption class="shot-cap"><span class="real">内置浏览器</span><span>多标签 · 图标文件夹 · 图片提取</span></figcaption>
+          </figure>
+        </div>
+        <div class="tool-points">
+          <article class="tool-point">
+            <span class="tag">主页</span>
+            <h3>六张卡片，一眼看完今天</h3>
+            <p>今日安排、天气、便签、重要日、速达与本周日历；卡片可拖拽、隐藏或恢复默认。</p>
+          </article>
+          <article class="tool-point">
+            <span class="tag">浏览器</span>
+            <h3>查资料、收图片、转 Markdown</h3>
+            <p>多标签独立进程，右键提取页面图片、长截图、保存正文为 Markdown；登录态与常用图标保存在本机。</p>
+          </article>
+          <article class="tool-point">
+            <span class="tag">网页助手</span>
+            <h3>把选中文字直接问 AI</h3>
+            <p>引用页面选中段落提问，回答可复制、存为便签或重新回答；每个网页单独保留对话。</p>
+          </article>
+        </div>
+      </section>
+
       <section id="widgets" class="wrap" aria-labelledby="widgets-title">
         <div class="sec-head">
           <div>
-            <div class="kicker">05 · 十六个组件</div>
+            <div class="kicker">06 · 十六个组件</div>
             <h2 id="widgets-title">十六个组件，都会跟着日程变</h2>
           </div>
           <p class="lead">组件不是静态卡片，改日程就跟着变。</p>
         </div>
         <div class="gallery">
           <article class="widget-card">
-            <img src="assets/v311/widget-calendar.webp" width="375" height="525" alt="UCalendar 月历组件：农历、节气、节假日、日程点与下一个日程">
+            <img src="assets/v312/widget-calendar.webp" width="375" height="525" alt="UCalendar 月历组件：农历、节气、节假日、日程点与下一个日程">
             <div class="widget-meta">
-              <div class="widget-title"><h3>月历</h3><span class="badge">Lite 免费</span></div>
+              <div class="widget-title"><h3>月历</h3></div>
               <p>农历、节气、节假日和日程点；这个月哪里有空，一眼看到。</p>
             </div>
           </article>
           <article class="widget-card">
-            <img src="assets/v311/widget-weather.webp" width="375" height="650" alt="UCalendar 天气组件：南京市实时天气、逐时预报和 7 天预报">
+              <img src="assets/v312/widget-weather.webp" width="375" height="540" alt="UCalendar 天气组件：南京市实时天气、逐时预报和 7 天预报">
             <div class="widget-meta">
-              <div class="widget-title"><h3>天气</h3><span class="badge">Lite 免费</span></div>
+              <div class="widget-title"><h3>天气</h3></div>
               <p>逐时和 7 天预报；出门前不用再开网页。</p>
             </div>
           </article>
           <article class="widget-card">
-            <img src="assets/v311/widget-agenda.webp" width="375" height="525" alt="UCalendar 日程/待办组件：逾期、今天和未来分段，日程与待办在同一条时间线上">
+            <img src="assets/v312/widget-agenda.webp" width="375" height="525" alt="UCalendar 日程/待办组件：逾期、今天和未来分段，日程与待办在同一条时间线上">
             <div class="widget-meta">
-              <div class="widget-title"><h3>日程 / 待办</h3><span class="badge">Lite 免费</span></div>
+              <div class="widget-title"><h3>日程 / 待办</h3></div>
               <p>今天几点做什么；已逾期、待办和日程在同一条时间线上，主面板改完桌面组件立即同步。</p>
             </div>
           </article>
           <article class="widget-card">
-            <img src="assets/v311/widget-pomodoro.webp" width="325" height="450" alt="UCalendar 番茄钟组件：25 分钟专注、绑定任务与今日番茄统计">
+            <img src="assets/v312/widget-pomodoro.webp" width="325" height="450" alt="UCalendar 番茄钟组件：25 分钟专注、绑定任务与今日番茄统计">
             <div class="widget-meta">
-              <div class="widget-title"><h3>番茄钟</h3><span class="badge">Lite 免费</span></div>
+              <div class="widget-title"><h3>番茄钟</h3></div>
               <p>25 分钟专注，绑定今天的一件事；结束自动记一轮，隐藏或最小化也到点结算。</p>
             </div>
           </article>
           <article class="widget-card">
-            <img src="assets/v311/widget-stickynote.webp" width="375" height="400" alt="UCalendar 便签组件：想法、周末采购和客户电话三张彩色便签">
+            <img src="assets/v312/widget-stickynote.webp" width="375" height="400" alt="UCalendar 便签组件：想法、周末采购和客户电话三张彩色便签">
             <div class="widget-meta">
-              <div class="widget-title"><h3>便签</h3><span class="badge">Lite 免费</span></div>
-              <p>随手记，支持标签和颜色；桌面便签与便签管理页都免费。</p>
+              <div class="widget-title"><h3>便签</h3></div>
+              <p>随手记，支持标签和颜色；桌面便签、快速记录与便签管理页同步。</p>
             </div>
           </article>
           <article class="widget-card">
-            <img src="assets/v311/widget-countdown.webp" width="375" height="300" alt="UCalendar 倒计时组件：圣诞、元旦和春节等重要日子一眼可见">
+            <img src="assets/v312/widget-countdown.webp" width="375" height="300" alt="UCalendar 倒计时组件：圣诞、元旦和春节等重要日子一眼可见">
             <div class="widget-meta">
-              <div class="widget-title"><h3>倒计时</h3><span class="badge">Lite 免费</span></div>
+              <div class="widget-title"><h3>倒计时</h3></div>
               <p>项目上线、家人生日、春节；重要日子有数。</p>
             </div>
           </article>
           <article class="widget-card">
-            <img src="assets/v311/widget-clock.webp" width="350" height="214" alt="UCalendar 世界时钟组件：本地时间、农历，以及伦敦、纽约和东京时间">
+            <img src="assets/v312/widget-clock.webp" width="350" height="220" alt="UCalendar 世界时钟组件：本地时间、农历，以及伦敦、纽约和东京时间">
             <div class="widget-meta">
-              <div class="widget-title"><h3>世界时钟</h3><span class="badge pro">Pro</span></div>
+              <div class="widget-title"><h3>世界时钟</h3></div>
               <p>本地时间、农历，再加伦敦、纽约和东京；跨时区开会不心算。</p>
             </div>
           </article>
           <article class="widget-card">
-            <img src="assets/v311/widget-stopwatch.webp" width="325" height="350" alt="UCalendar 秒表组件：分段计时与最快最慢标记">
+            <img src="assets/v312/widget-stopwatch.webp" width="325" height="350" alt="UCalendar 秒表组件：分段计时与最快最慢标记">
             <div class="widget-meta">
-              <div class="widget-title"><h3>秒表</h3><span class="badge pro">Pro</span></div>
+              <div class="widget-title"><h3>秒表</h3></div>
               <p>分段计时；最快最慢自动标出来。</p>
             </div>
           </article>
           <article class="widget-card">
-            <img src="assets/v311/widget-progress.webp" width="350" height="325" alt="UCalendar 时间进度组件：今天、本周、本月和今年进度条">
+            <img src="assets/v312/widget-progress.webp" width="350" height="325" alt="UCalendar 时间进度组件：今天、本周、本月和今年进度条">
             <div class="widget-meta">
-              <div class="widget-title"><h3>时间进度</h3><span class="badge pro">Pro</span></div>
+              <div class="widget-title"><h3>时间进度</h3></div>
               <p>今天、本周、本月、今年走了多少；设置生日后还能看人生进度。</p>
             </div>
           </article>
           <article class="widget-card">
-            <img src="assets/v311/widget-project.webp" width="375" height="325" alt="UCalendar 项目进度组件：进行中的项目、剩余天数与进度环">
+            <img src="assets/v312/widget-project.webp" width="375" height="325" alt="UCalendar 项目进度组件：进行中的项目、剩余天数与进度环">
             <div class="widget-meta">
-              <div class="widget-title"><h3>项目进度</h3><span class="badge pro">Pro</span></div>
+              <div class="widget-title"><h3>项目进度</h3></div>
               <p>进行中的项目按截止日排好；进度环、当前阶段和剩余天数一眼看到，点一下打开项目。</p>
             </div>
           </article>
           <article class="widget-card">
-            <img src="assets/v311/widget-stock.webp" width="450" height="525" alt="UCalendar 股票行情组件：上证指数、深证成指、创业板指、恒生指数、纳斯达克等自选行情">
+            <img src="assets/v312/widget-stock.webp" width="450" height="525" alt="UCalendar 股票行情组件：上证指数、深证成指、创业板指、恒生指数、纳斯达克等自选行情">
             <div class="widget-meta">
-              <div class="widget-title"><h3>股票行情</h3><span class="badge pro">Pro</span></div>
+              <div class="widget-title"><h3>股票行情</h3></div>
               <p>自选最多 20 只，实时行情和 K 线；多源自动回退与冷却，减少等待。</p>
             </div>
           </article>
           <article class="widget-card">
-            <img src="assets/v311/widget-music.webp" width="400" height="250" alt="UCalendar 音乐播放组件：专辑封面、滚动歌词、播放进度和系统媒体控制">
+              <img src="assets/v312/widget-music.webp" width="800" height="500" alt="UCalendar 音乐播放组件：专辑封面、滚动歌词、播放进度和系统媒体控制">
             <div class="widget-meta">
-              <div class="widget-title"><h3>音乐播放</h3><span class="badge pro">Pro</span></div>
+              <div class="widget-title"><h3>音乐播放</h3></div>
               <p>五平台音乐页、本地队列与重启续播；组件显示歌词和 6 种系统混音频谱，也接管 Windows 系统媒体。</p>
             </div>
           </article>
           <article class="widget-card">
-            <img src="assets/v311/widget-daily.webp" width="340" height="320" alt="UCalendar 每日打卡组件：喝水 3/8、阅读已完成、体重未记录，附血压与体重快记">
+            <img src="assets/v312/widget-daily.webp" width="340" height="320" alt="UCalendar 每日打卡组件：喝水 3/8、阅读已完成、体重未记录，附血压与体重快记">
             <div class="widget-meta">
-              <div class="widget-title"><h3>每日打卡</h3><span class="badge pro">Pro</span></div>
+              <div class="widget-title"><h3>每日打卡</h3></div>
               <p>打卡 / 计数 / 测量三种习惯；连续天数、今日进度、血压和体重都在一张卡上。</p>
             </div>
           </article>
           <article class="widget-card">
-            <img src="assets/v311/widget-sysmon.webp" width="420" height="300" alt="UCalendar 系统监控组件：CPU、温度、内存、GPU、磁盘和网络曲线">
+            <img src="assets/v312/widget-sysmon.webp" width="420" height="300" alt="UCalendar 系统监控组件：CPU、温度、内存、GPU、磁盘和网络曲线">
             <div class="widget-meta">
-              <div class="widget-title"><h3>系统监控</h3><span class="badge pro">Pro</span></div>
+              <div class="widget-title"><h3>系统监控</h3></div>
               <p>CPU、温度、内存、GPU、磁盘和网络；列表、曲线、紧凑、仪表四种样式。</p>
             </div>
           </article>
           <article class="widget-card">
-            <img src="assets/v311/widget-timetable.webp" width="480" height="560" alt="UCalendar 课程表组件：第 12 周周一至周五网格，高等数学、大学英语与音乐鉴赏">
+            <img src="assets/v312/widget-timetable.webp" width="480" height="560" alt="UCalendar 课程表组件：第 12 周周一至周五网格，高等数学、大学英语与音乐鉴赏">
             <div class="widget-meta">
-              <div class="widget-title"><h3>课程表</h3><span class="badge pro">Pro</span></div>
+              <div class="widget-title"><h3>课程表</h3></div>
               <p>开学周、单双周和周末自动隐藏；宽窗周网格，窄窗自动切成逐日议程。</p>
             </div>
           </article>
           <article class="widget-card">
-            <img class="contain" src="assets/v311/widget-clipboard.webp" width="380" height="300" alt="UCalendar 剪贴板历史组件：网址和颜色记录，支持类型筛选、搜索与置顶">
+            <img src="assets/v312/widget-clipboard.webp" width="380" height="560" alt="UCalendar 剪贴板历史组件：网址和颜色记录，支持类型筛选、搜索与置顶">
             <div class="widget-meta">
-              <div class="widget-title"><h3>剪贴板历史</h3><span class="badge pro">Pro</span></div>
+              <div class="widget-title"><h3>剪贴板历史</h3></div>
               <p>自动记录文本、图片和文件；类型筛选、全文搜索、置顶与敏感内容打码。</p>
             </div>
           </article>
         </div>
-        <p class="gallery-note"><b>Lite 6 个，Pro 另有 10 个。</b>组件支持拖拽、缩放、透明度、置顶和鼠标穿透；首次启用自动排成对齐的列，位置会记住。组件和主面板读同一份本地数据，改完立即同步；截图录屏时 HUD、边框与取景框也不会录入成片。</p>
+        <p class="gallery-note"><b>十六个组件，统一在桌面工作。</b>组件支持拖拽、缩放、透明度、置顶和鼠标穿透；首次启用自动排成对齐的列，位置会记住。组件和主面板读同一份本地数据，改完立即同步；截图录屏时 HUD、边框与取景框也不会录入成片。</p>
       </section>
 
       <section id="boundary" class="wrap" aria-labelledby="boundary-title">
         <div class="sec-head">
           <div>
-            <div class="kicker">06 · 先把边界说清楚</div>
+            <div class="kicker">07 · 先把边界说清楚</div>
             <h2 id="boundary-title">它不做什么，也写清楚</h2>
           </div>
           <p class="lead">说得好听，不如边界写得明白。</p>
@@ -729,112 +781,75 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
           </article>
           <article class="boundary">
             <h3>不是订阅</h3>
-            <p>Pro 与 Lite 同为单文件绿色版：不登录、无广告、本地存储，不是订阅。Pro 是自愿支持码，一次支持，永久解锁，不是按月扣费；Lite 现有功能长期免费。</p>
+            <p>UCalendar 是单文件绿色版：不登录、无广告、本地存储。下载后可体验完整功能 14 天，之后自愿获取支持码永久解锁，一次支持，不是按月扣费。</p>
           </article>
         </div>
-        <div class="author-note"><b>UCalendar 由一个人开发和维护。</b>没有团队、没有融资，也没有“增长实验”。你觉得它有用，再支持；不支持，Lite 也一直能用。</div>
+        <div class="author-note"><b>UCalendar 由一个人开发和维护。</b>没有团队、没有融资，也没有“增长实验”。你觉得它有用，再支持；不获取支持码，也能随时备份并导出自己的数据。</div>
       </section>
 
       <section id="editions" class="wrap" aria-labelledby="editions-title">
         <div class="sec-head">
           <div>
-            <div class="kicker">07 · 版本</div>
-            <h2 id="editions-title">Lite 管好日程，Pro 帮你把一天用透</h2>
+            <div class="kicker">08 · 一个版本，全部功能</div>
+            <h2 id="editions-title">一个 UCalendar，把一天稳稳管住</h2>
           </div>
-          <p class="lead">共有 AI 秘书、我的主页和重要日；见下表。</p>
+          <p class="lead">日程、项目、截图录屏、浏览器与 AI 秘书都在同一个 exe 里，没有拆分版本。</p>
         </div>
         <div class="editions">
           <article class="edition">
-            <span class="tag">永久免费</span>
-            <h3>UCalendar <span>Lite</span></h3>
-            <p class="ed-lead">先把日程、待办和桌面组件管好；项目管理和日迹时间册留给 Pro。</p>
+            <header class="edition-head">
+              <span class="edition-tag">日常与专注</span>
+              <h3>把今天<span>排明白</span></h3>
+              <span class="edition-num" aria-hidden="true">01</span>
+              <p class="ed-lead">从一条日程到一年的节奏，都落在同一份本地数据里。</p>
+            </header>
             <ul>
-              <li><b>6</b> 个桌面组件</li>
-              <li><b>6</b> 套主题</li>
-              <li><b>AI 秘书</b> 一句话改日程</li>
-              <li>我的主页 / 重要日 / 速达 / 日程 / 待办 / 月历 / 便签与便签管理 / 倒计时 / 番茄钟 / 天气</li>
-              <li><b>备份与恢复</b> ZIP 打包数据库、设置与附件</li>
-              <li><b>便签远程图片</b> Markdown 图片直接显示</li>
-              <li><b>黄历 / 吉日</b> 1900–2100 离线宜忌</li>
+              <li><span class="feat-num" aria-hidden="true">01</span><div><b>日程 / 待办 / 便签</b><span class="feat-desc">月历、提醒、四象限、模板与自然语言速记</span></div></li>
+              <li><span class="feat-num" aria-hidden="true">02</span><div><b>我的主页 / 重要日</b><span class="feat-desc">一页总览；节假日、生日、纪念日、倒数日与节气</span></div></li>
+              <li><span class="feat-num" aria-hidden="true">03</span><div><b>项目 / 课程表 / 每日打卡</b><span class="feat-desc">阶段进度、周网格、习惯连续与健康快记</span></div></li>
+              <li><span class="feat-num" aria-hidden="true">04</span><div><b>今日节奏 / 日迹 / 时间册</b><span class="feat-desc">排程、日迹底稿与可导出画册</span></div></li>
+              <li><span class="feat-num" aria-hidden="true">05</span><div><b>黄历 / 吉日 / 速达</b><span class="feat-desc">1900–2100 离线宜忌，应用、网页与文件统一启动</span></div></li>
+              <li><span class="feat-num" aria-hidden="true">06</span><div><b>语音播报 / 备份恢复</b><span class="feat-desc">提醒语音、整点报时、ZIP 备份与失败回滚</span></div></li>
             </ul>
-            <div class="ed-cta">
-              <a class="btn ghost" href="https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe">下载 Lite <small>11.1 MB</small></a>
-              <p class="fine">无广告 · 不登录 · 数据在本机</p>
-            </div>
           </article>
-          <article class="edition pro">
-            <span class="tag">先体验 · 支持后永久解锁</span>
-            <h3>UCalendar <span>Pro</span></h3>
-            <p class="ed-lead">把项目、习惯、截图录屏和系统状态都收进来。</p>
+          <article class="edition">
+            <header class="edition-head">
+              <span class="edition-tag">桌面与工具</span>
+              <h3>把桌面变成<span>工作台</span></h3>
+              <span class="edition-num" aria-hidden="true">02</span>
+              <p class="ed-lead">桌面组件、截图录屏、浏览器与 AI 秘书共用同一套本机数据。</p>
+            </header>
             <ul>
-              <li><b>项目管理 + 阶段进度</b> 月历项目条、时间轴、阶段提醒</li>
-              <li><b>日迹 + AI 复盘</b> 记录心情、能量和一句话</li>
-              <li><b>时间册导出</b> 单日或范围，带走这一天</li>
-              <li><b>今日节奏</b> 按精力安排今天</li>
-              <li><b>微信机器人</b> 扫码绑定，私聊查改日程 / 待办 / 便签</li>
-              <li><b>每日打卡 + 健康快记</b> 习惯连续、血压 / 体重趋势与提醒</li>
-              <li><b>系统监控</b> CPU / 内存 / GPU / 磁盘 / 网络，桌面与任务栏浮层</li>
-              <li><b>课程表</b> 开学周、单双周与 20 色课程</li>
-              <li><b>剪贴板历史</b> 文本 / 图片 / 文件，搜索、置顶与敏感打码</li>
-              <li><b>截图 / 录屏 / 贴图</b> 标注、长截图、MP4 / GIF 录屏、OCR、二维码与置顶拼贴</li>
-              <li><b>内置浏览器 / 网页助手</b> 多标签、登录态保留、页面图片、转 Markdown</li>
-              <li><b>音乐播放</b> 五平台搜索、本地曲库与在线下载、续播与滚动歌词</li>
-              <li><b>任务栏时钟</b> 时钟 / 日期 / 农历 / 天气，样式可自定义</li>
-              <li><b>16</b> 个桌面组件 · <b>28</b> 套主题 · 工作区预设</li>
+              <li><span class="feat-num" aria-hidden="true">01</span><div><b>16 个桌面组件 · 28 套主题</b><span class="feat-desc">拖拽、贴边隐藏、收起胶囊、工作区预设</span></div></li>
+              <li><span class="feat-num" aria-hidden="true">02</span><div><b>自定义任务栏时钟 / 系统监控</b><span class="feat-desc">日期、农历、天气与 CPU / 内存 / GPU / 网络</span></div></li>
+              <li><span class="feat-num" aria-hidden="true">03</span><div><b>截图 / 录屏 / 贴图</b><span class="feat-desc">标注、OCR、长截图、MP4 / GIF、水印签章、钉图拼贴</span></div></li>
+              <li><span class="feat-num" aria-hidden="true">04</span><div><b>内置浏览器 / 网页助手</b><span class="feat-desc">多标签、登录态保留、页面图片、转 Markdown</span></div></li>
+              <li><span class="feat-num" aria-hidden="true">05</span><div><b>音乐播放 / 剪贴板历史</b><span class="feat-desc">五平台搜索、本地曲库与在线下载、歌词；文本 / 图片 / 文件</span></div></li>
+              <li><span class="feat-num" aria-hidden="true">06</span><div><b>AI 私人秘书</b><span class="feat-desc">改期、增删待办、联网搜索、文件读写与工具审批</span></div></li>
             </ul>
-            <div class="ed-cta">
-              <a class="btn light" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>16.5 MB</small></a>
-              <p class="fine">单文件绿色版 · 不登录 · 无广告 · 本地存储 · 不是订阅 · 一次支持永久解锁</p>
-            </div>
           </article>
         </div>
-        <p class="gallery-note"><b>两个版本都是单文件绿色版：不登录、无广告、本地存储、不是订阅。</b>数据保存在本机 SQLite，功能差异见下表。</p>
-        <table class="compare" aria-label="Lite 与 Pro 功能对比">
-          <thead><tr><th>对比项</th><th>Lite</th><th class="hot">Pro</th></tr></thead>
-          <tbody>
-            <tr><td>项目管理 / 阶段进度</td><td>—</td><td class="hot">有</td></tr>
-            <tr><td>便签管理页</td><td>有</td><td class="hot">有</td></tr>
-            <tr><td>黄历 / 吉日查询</td><td>有</td><td class="hot">有</td></tr>
-            <tr><td>我的主页 / 重要日</td><td>有</td><td class="hot">有</td></tr>
-            <tr><td>速达启动台</td><td>有</td><td class="hot">有</td></tr>
-            <tr><td>备份与恢复</td><td>有</td><td class="hot">有</td></tr>
-            <tr><td>日迹 + AI 复盘</td><td>—</td><td class="hot">有</td></tr>
-            <tr><td>时间册导出</td><td>—</td><td class="hot">单日 / 范围</td></tr>
-            <tr><td>今日节奏</td><td>—</td><td class="hot">有</td></tr>
-            <tr><td>微信机器人</td><td>—</td><td class="hot">有</td></tr>
-            <tr><td>每日打卡 / 健康快记</td><td>—</td><td class="hot">有</td></tr>
-            <tr><td>系统监控</td><td>—</td><td class="hot">桌面 + 任务栏浮层</td></tr>
-            <tr><td>课程表</td><td>—</td><td class="hot">有</td></tr>
-            <tr><td>剪贴板历史</td><td>—</td><td class="hot">有</td></tr>
-            <tr><td>内置浏览器 / 网页助手</td><td>—</td><td class="hot">多标签 · 登录态保留</td></tr>
-            <tr><td>截图 / 录屏 / 贴图</td><td>—</td><td class="hot">标注 · MP4 / GIF 录屏 · OCR</td></tr>
-            <tr><td>AI 秘书</td><td>有</td><td class="hot">有</td></tr>
-            <tr><td>任务栏时钟</td><td>—</td><td class="hot">自定义样式</td></tr>
-            <tr><td>桌面组件</td><td>6 个</td><td class="hot">16 个</td></tr>
-            <tr><td>主题</td><td>6 套</td><td class="hot">28 套</td></tr>
-            <tr><td>工作区预设</td><td>—</td><td class="hot">有</td></tr>
-            <tr><td>后续新增功能</td><td>现有功能长期可用</td><td class="hot">优先获得</td></tr>
-            <tr><td>支持方式</td><td>永久免费</td><td class="hot">自愿支持，永久解锁</td></tr>
-          </tbody>
-        </table>
+        <div class="edition-note">
+          <span><b>完整功能，下载即体验 14 天。</b>之后可自愿获取支持码永久解锁。</span>
+          <span class="ed-note-facts">一次支持，永久解锁，不是订阅 · 不登录，无广告 · 数据保存在本机 SQLite</span>
+        </div>
       </section>
 
       <section id="download" class="wrap" aria-labelledby="download-title">
         <div class="download-card">
           <div>
-            <div class="kicker">08 · 下载 v3.12.0 正式版</div>
-            <h2 id="download-title">先用起来。觉得值，再支持 Pro</h2>
-            <p class="lead">Pro 与 Lite 同为单文件绿色版：不登录、无广告、本地存储、不是订阅。Pro 下载后直接可用、不弹付费墙，觉得值得再支持长期使用；Lite 永久免费。</p>
+            <div class="kicker">09 · 下载 v3.12.2 正式版</div>
+            <h2 id="download-title">先用起来。觉得值，再获取支持码</h2>
+            <p class="lead">单文件绿色版：不登录、无广告、本地存储、不是订阅。下载后可体验完整功能 14 天；之后自愿获取支持码永久解锁，数据始终留在本机。</p>
             <div class="cta-row">
-      <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>16.5 MB</small></a>
-              <a class="btn ghost" href="https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe">下载 Lite <small>11.1 MB</small></a>
+              <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 UCalendar <small>16.7 MB</small></a>
               <a class="btn ghost" href="manual/">用户手册</a>
             </div>
-            <p class="note">Windows 10 / 11；缺 WebView2 首次启动会自动安装。Pro 与 Lite 均使用 <span class="mono">CN=UCalendar Studio</span> 代码签名，SmartScreen 首次仍可能提示，可从 Releases 核对文件大小。</p>
+            <p class="note">Windows 10 / 11；缺 WebView2 首次启动会自动安装。UCalendar 使用 <span class="mono">CN=UCalendar Studio</span> 代码签名，SmartScreen 首次仍可能提示，可从 Releases 核对文件大小。</p>
           </div>
           <div class="dl-steps">
             <div class="dl-step"><div class="n">01</div><p><b>下载 exe，双击运行。</b>不用安装，不写系统目录。</p></div>
-            <div class="dl-step"><div class="n">02</div><p><b>数据默认在 <span class="mono">%LOCALAPPDATA%\UCalendar</span>。</b>exe 同目录放 <span class="mono">data\</span> 时使用便携目录。</p></div>
+            <div class="dl-step"><div class="n">02</div><p><b>数据默认在 exe 同目录 <span class="mono">data\</span>。</b>便携绿色；程序目录不可写时回退 <span class="mono">%LOCALAPPDATA%\UCalendar</span>。</p></div>
             <div class="dl-step"><div class="n">03</div><p><b>AI 需要填自己的 API Key。</b>不填也能用日程、待办和桌面组件。</p></div>
           </div>
         </div>
@@ -843,7 +858,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
           <img src="assets/support-qr.png?v=0e6929b0" width="180" height="180" alt="UCalendar 作者微信二维码">
           <div>
             <div class="kicker">自愿支持</div>
-            <h3>觉得有用，再支持 Pro</h3>
+            <h3>觉得有用，再获取支持码</h3>
             <p>一次支持，永久解锁；不是订阅。扫码加好友 → 发红包 → 收到支持码填上即可。</p>
           </div>
         </div>
@@ -853,11 +868,11 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
             <div>
               <div class="kicker">FAQ · 买前常问</div>
               <h3>常见问题</h3>
-              <p class="faq-lead">先把隐私、稳定性和 Pro 价值说清楚。Pro 下载即可体验，觉得值再一次支持、永久解锁。</p>
+              <p class="faq-lead">先把隐私、稳定性和支持方式说清楚。下载即可体验完整功能，觉得值再获取支持码、永久解锁。</p>
             </div>
             <div class="faq-actions">
-      <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>16.5 MB</small></a>
-              <a class="btn ghost" href="#editions">看 Pro 多了什么</a>
+              <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 UCalendar <small>16.7 MB</small></a>
+              <a class="btn ghost" href="#editions">看完整功能</a>
             </div>
           </div>
 
@@ -880,24 +895,24 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
 
           <div class="faq-list">
             <details>
-              <summary>Pro 多了哪些能力，值不值得支持？</summary>
-              <p>如果你想让日历真正管住一整天，<strong>Pro</strong> 多了项目管理、日迹与 AI 复盘、时间册导出、今日节奏、微信机器人、内置浏览器 / 网页助手、截图录屏与贴图、音乐播放、课程表、系统监控、每日打卡 / 健康快记、剪贴板历史、自定义任务栏时钟、全部 16 个桌面组件、工作区预设和 28 套主题。Pro 下载后先体验，觉得值再一次性支持解锁，永久可用。</p>
+              <summary>UCalendar 有哪些能力？</summary>
+              <p>如果把日程真正管住一整天，<strong>UCalendar</strong> 把项目管理、日迹与 AI 复盘、时间册导出、今日节奏、微信机器人、内置浏览器 / 网页助手、截图录屏与贴图、音乐播放、课程表、系统监控、每日打卡 / 健康快记、剪贴板历史、自定义任务栏时钟、全部 16 个桌面组件、工作区预设和 28 套主题都放在同一个 exe 里。下载后可体验完整功能 14 天，觉得值再一次性获取支持码解锁，永久可用。</p>
             </details>
             <details>
-              <summary>怎么支持 Pro？支持后能用多久？</summary>
-              <p>扫码添加作者微信，发红包支持后获得专属支持码，在软件里填入即可解锁。<strong>一次支持，永久解锁，一人一码</strong>；不是订阅，也没有自动续费，后续新增功能优先获得。</p>
+              <summary>怎么获取支持码？支持后能用多久？</summary>
+              <p>扫码添加作者微信，发红包支持后获得专属支持码，在软件里填入即可解锁。<strong>一次支持，永久解锁</strong>；不是订阅，也没有自动续费，后续新增功能无需再次付费。</p>
             </details>
             <details>
-              <summary>Pro 要登录、有广告或订阅吗？</summary>
-              <p>都不用。Pro 是单文件绿色版：<strong>不登录、无广告、不绑定账号</strong>，也没有订阅和自动续费。下载后先体验，觉得值得再一次性自愿支持解锁，永久可用。</p>
+              <summary>要登录、有广告或订阅吗？</summary>
+              <p>都不用。UCalendar 是单文件绿色版：<strong>不登录、无广告、不绑定账号</strong>，也没有订阅和自动续费。下载后可体验完整功能 14 天，觉得值得再一次性自愿获取支持码，永久可用。</p>
             </details>
             <details>
               <summary>现在版本稳定吗？可以放心长期用吗？</summary>
-              <p>可以。v3.12.0 在 3.11 稳定性专项基础上加入截图录屏（MP4 / GIF、教学缩放与点击特效），并修复了录屏暂停卡死、黑块入镜、GIF 掉帧、取消后重录 HUD 变黑、截主面板残影与贴图管理遮挡等问题；已有安装覆盖 exe 即可，数据保留。不承诺零问题，但高频坑已清掉，适合当主力日历长期用；遇到问题欢迎在 GitHub Issues 反馈。</p>
+              <p>可以。v3.12.2 在 3.12 基础上加入录屏水印签章、贴图右键分组与旋转翻转、文字标注旋转与取色自动复制，并修复截图录屏与贴图管理的一批问题；已有安装覆盖 exe 即可，数据保留。不承诺零问题，但高频坑已清掉，适合当主力日历长期用；遇到问题欢迎在 GitHub Issues 反馈。</p>
             </details>
             <details>
               <summary>录屏怎么用？HUD 和取景框会被录进去吗？</summary>
-              <p>截图工具条点「录屏」或按 <code>Ctrl+Alt+R</code> 框选区域，在录制设置中选 MP4 或 GIF、帧率、画质、系统声音与麦克风、鼠标指针、点击特效、倒计时、水印和保存目录，点「开始录制」。录制中 HUD 可实时预览、暂停 / 继续 / 停止；默认按住左 Ctrl + 滚轮在 1×–3× 间缩放（录制设置里可改左 Alt，同修饰键 + 中键还原），取景框、边框与 HUD 不会进入成片。录屏仅 Pro + Windows 提供。</p>
+              <p>截图工具条点「录屏」或按 <code>Ctrl+Alt+R</code> 框选区域，在录制设置中选 MP4 或 GIF、帧率、画质、系统声音与麦克风、鼠标指针、点击特效、倒计时、水印文字或图片和保存目录，点「开始录制」。录制中 HUD 可实时预览、暂停 / 继续 / 停止；默认按住左 Ctrl + 滚轮在 1×–3× 间缩放（录制设置里可改左 Alt，同修饰键 + 中键还原），取景框、边框与 HUD 不会进入成片。录屏在 Windows 上提供。</p>
             </details>
             <details>
               <summary>升级或换电脑会丢数据吗？</summary>
@@ -911,10 +926,10 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
 
           <div class="faq-cta">
             <div>
-              <h4>把 Pro 的完整能力用起来</h4>
-              <p>项目管理、日迹、时间册、微信机器人、内置浏览器、截图录屏与 16 个桌面组件，一次解锁全部可用。</p>
+              <h4>把完整能力用起来</h4>
+              <p>项目管理、日迹、时间册、微信机器人、内置浏览器、截图录屏与 16 个桌面组件，都在同一个 exe 里。</p>
             </div>
-            <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 Pro <small>先体验</small></a>
+            <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 UCalendar <small>16.7 MB</small></a>
           </div>
         </div>
       </section>
@@ -926,7 +941,6 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
         <nav aria-label="页脚导航">
           <a href="manual/">用户手册</a>
           <a href="https://github.com/tobaba/UCalendar" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://github.com/tobaba/ucalendar-lite" target="_blank" rel="noopener">Lite</a>
           <a href="https://github.com/tobaba/UCalendar/releases" target="_blank" rel="noopener">更新记录</a>
           <a href="https://github.com/tobaba/UCalendar/issues" target="_blank" rel="noopener">Issues</a>
           <a href="mailto:tobestway@foxmail.com">联系</a>
@@ -985,6 +999,88 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
     window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
   });
+
+  const gallery = document.querySelector('.gallery');
+  if (gallery) {
+    const cards = [...gallery.querySelectorAll('.widget-card')];
+    const gap = 12;
+    const colCount = () => getComputedStyle(gallery).gridTemplateColumns.split(' ').filter(Boolean).length || 1;
+    const colHeight = (items) => items.reduce((sum, it) => sum + it.h, 0) + gap * Math.max(0, items.length - 1);
+    const layoutGallery = () => {
+      const count = colCount();
+      gallery.textContent = '';
+      const cols = Array.from({ length: count }, () => {
+        const el = document.createElement('div');
+        el.className = 'widget-col';
+        gallery.append(el);
+        return { el, items: [] };
+      });
+      cards.forEach((card, index) => {
+        let best = 0;
+        for (let i = 1; i < count; i++) {
+          if (colHeight(cols[i].items) < colHeight(cols[best].items)) best = i;
+        }
+        cols[best].el.append(card);
+        cols[best].items.push({ card, h: card.getBoundingClientRect().height, index });
+      });
+      for (let iter = 0; iter < 40; iter++) {
+        const heights = cols.map((c) => colHeight(c.items));
+        const curMax = Math.max(...heights);
+        let bestMax = curMax;
+        let plan = null;
+        for (let a = 0; a < count; a++) {
+          for (let b = 0; b < count; b++) {
+            if (a === b) continue;
+            const A = cols[a].items;
+            const B = cols[b].items;
+            const others = heights.filter((_, k) => k !== a && k !== b);
+            for (let i = 0; i < A.length; i++) {
+              const moveA = A.filter((_, k) => k !== i);
+              const moveB = [...B, A[i]];
+              const mm = Math.max(...others, colHeight(moveA), colHeight(moveB));
+              if (mm < bestMax - 1) { bestMax = mm; plan = { kind: 'move', a, b, i }; }
+              for (let j = 0; j < B.length; j++) {
+                const swapA = [...A];
+                const swapB = [...B];
+                swapA[i] = B[j];
+                swapB[j] = A[i];
+                const sm = Math.max(...others, colHeight(swapA), colHeight(swapB));
+                if (sm < bestMax - 1) { bestMax = sm; plan = { kind: 'swap', a, b, i, j }; }
+              }
+            }
+          }
+        }
+        if (!plan) break;
+        if (plan.kind === 'move') {
+          cols[plan.b].items.push(cols[plan.a].items.splice(plan.i, 1)[0]);
+        } else {
+          const A = cols[plan.a].items;
+          const B = cols[plan.b].items;
+          [A[plan.i], B[plan.j]] = [B[plan.j], A[plan.i]];
+        }
+      }
+      cols.forEach((col) => {
+        col.items.sort((x, y) => x.index - y.index);
+        col.items.forEach((it) => col.el.append(it.card));
+      });
+    };
+    let lastCols = 0;
+    let lastWidth = 0;
+    let resizeTimer = 0;
+    const run = () => {
+      lastCols = colCount();
+      lastWidth = gallery.clientWidth;
+      layoutGallery();
+    };
+    run();
+    document.fonts?.ready.then(run);
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        if (colCount() !== lastCols || Math.abs(gallery.clientWidth - lastWidth) > 8) run();
+      }, 120);
+    });
+  }
 })();
 </script>
 </body>
