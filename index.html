@@ -161,9 +161,17 @@ h3{line-height:1.35;margin:0}
 .toolbar-panel img{clip-path:none;border-radius:0}
 .panel-cap{display:flex;justify-content:space-between;gap:16px;padding:10px 14px;background:var(--surface);border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
 .panel-cap b{color:var(--ink-2);font-weight:600}
-.pet-panel{background:radial-gradient(circle at 50% 38%,rgba(123,215,177,.07),transparent 58%),var(--dark)}
-.pet-stage{display:grid;place-items:center;padding:20px 16px 10px}
-.pet-stage img{width:auto;height:auto;max-width:100%;max-height:460px;display:block;clip-path:none}
+.pet-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:920px;margin:20px auto 0}
+.pet-card{margin:0;border:1px solid var(--line-strong);border-radius:12px;overflow:hidden;background:radial-gradient(circle at 22% 46%,rgba(255,186,140,.16),transparent 50%),radial-gradient(circle at 85% 10%,rgba(123,215,177,.14),transparent 55%),#17221c}
+.pet-card--xiaou{background:radial-gradient(circle at 24% 44%,rgba(140,206,255,.15),transparent 52%),radial-gradient(circle at 86% 10%,rgba(255,163,199,.12),transparent 55%),#17221c}
+.pet-stage{display:grid;place-items:center;padding:14px 18px 4px;min-width:0}
+.pet-stage img{width:100%;max-width:258px;height:auto;display:block;clip-path:none}
+.pet-card .panel-cap{display:flex;flex-direction:column;align-items:flex-start;gap:7px;padding:14px 20px 18px;background:transparent;border-top:0;font-size:13px;line-height:1.7;color:rgba(255,255,255,.72)}
+.pet-card .panel-cap b{color:#f4f7f2;font-weight:600}
+.pet-card .panel-cap p{margin:0}
+.pet-name{display:flex;align-items:baseline;gap:8px;font-size:14px;font-weight:700;color:#fff}
+.pet-name em{font:11px var(--mono);font-style:normal;letter-spacing:.06em;color:rgba(255,255,255,.48)}
+.pet-meta{font:11px var(--mono);letter-spacing:.04em;color:rgba(255,255,255,.4)}
 
 .updates{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 .update{padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
@@ -331,8 +339,10 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
   .shot-grid,.tools-grid,.tool-points,.feature-shots{grid-template-columns:1fr}
   .feature-stage{height:auto;padding:8px}
   .feature-stage img{width:100%;max-height:none;height:auto}
-  .pet-stage{padding:12px 8px 6px}
-  .pet-stage img{width:100%;max-height:none}
+  .pet-duo{grid-template-columns:1fr;gap:12px}
+  .pet-stage{padding:10px 8px 2px}
+  .pet-stage img{width:100%;max-width:240px;max-height:none}
+  .pet-card .panel-cap{gap:6px;padding:10px 15px 15px;font-size:12.5px;line-height:1.65}
   .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
   .download-card{grid-template-columns:1fr;gap:24px;padding:20px}
   .support-card{grid-template-columns:1fr;gap:14px;padding:18px}
@@ -588,12 +598,28 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
             <p>番茄钟新增提前提醒、中断恢复与全屏休息；音乐上一曲 / 下一曲 / 播放暂停可设全局快捷键，启动时默认静默恢复本地播放；主面板时钟悬停显示今日 / 今年进度与开机建议，天气图标统一为 WebP。</p>
           </article>
         </div>
-        <figure class="panel-wrap pet-panel">
-          <div class="pet-stage">
-            <img src="assets/v313/pet-music.webp" width="720" height="600" alt="UCalendar 桌面陪伴小橘动图：戴着耳机听歌轻摆，摸摸头开心闭眼，敲键盘时露出专注与冒汗表情">
-          </div>
-          <figcaption class="panel-cap"><span><b>小橘听歌与敲键盘。</b>播放音乐时会跟着节拍轻摆、冒出音符；摸摸头开心闭眼，敲键盘时又会切换成专注或冒汗表情。</span><span>真实界面 · 动态 WebP</span></figcaption>
-        </figure>
+        <div class="pet-duo">
+          <figure class="pet-card">
+            <div class="pet-stage">
+              <img src="assets/v313/pet-music.webp" width="720" height="600" loading="lazy" decoding="async" alt="UCalendar 桌面陪伴小橘动图：戴着耳机听歌轻摆，摸摸头开心闭眼，敲键盘时露出专注与冒汗表情">
+            </div>
+            <figcaption class="panel-cap">
+              <span class="pet-name">小橘<em>桌面陪伴 · 橘猫</em></span>
+              <p><b>耳机一戴，谁都不爱。</b>音乐一响就跟着节拍晃，冒出小音符；你敲键盘，它也跟着起哄。摸摸头会眯眼冒爱心，忙不过来还会替你冒汗。</p>
+              <span class="pet-meta">真实界面 · 听歌 / 打字 / 摸头</span>
+            </figcaption>
+          </figure>
+          <figure class="pet-card pet-card--xiaou">
+            <div class="pet-stage">
+              <img src="assets/v313/pet-xiaou.webp" width="720" height="600" loading="lazy" decoding="async" alt="UCalendar 桌面陪伴小U动图：安静待机时自然眨眼，摸摸头脸红冒爱心，敲键盘时专注发光，输入太急时冒汗">
+            </div>
+            <figcaption class="panel-cap">
+              <span class="pet-name">小U<em>私人秘书 · 搭档</em></span>
+              <p><b>你没空的时候，她替你认真。</b>你敲键盘，她也同步敲；专注时闭眼凝神、光环绕头，被摸头会脸红冒爱心，任务太急还会偷偷冒汗。</p>
+              <span class="pet-meta">真实界面 · 专注 / 开心 / 冒汗</span>
+            </figcaption>
+          </figure>
+        </div>
         <div class="feature-shots">
           <figure class="feature-shot">
             <div class="feature-stage">
