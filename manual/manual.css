@@ -305,7 +305,6 @@ button { color: inherit; }
   white-space: nowrap;
 }
 .badge-pro { border-color: var(--accent-line); color: var(--accent-deep); }
-.badge-lite { border-color: rgba(143, 214, 168, .30); color: var(--green); }
 .badge-windows { border-color: rgba(134, 184, 201, .30); color: var(--blue); }
 
 /* Content */
