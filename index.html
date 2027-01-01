@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UCalendar · 日历最难的，不是看，是改</title>
-<meta name="description" content="UCalendar v3.13.0 正式版：Windows 桌面日历 + AI 私人秘书。新增桌面陪伴小U / 小橘、内置浏览器收藏与最近浏览、管理页行内删除与批量管理、番茄钟与音乐快捷键；16 个桌面组件、28 套主题，日程、待办、项目、黄历、速达与内置浏览器收在同一张桌面。单文件绿色版：不登录、无广告、数据保存在本机 SQLite、不是订阅。">
+<meta name="description" content="UCalendar v3.14.0 正式版：Windows 桌面日历 + AI 私人秘书。新增截图智能元素选区、实时桌面录屏与教学缩放、便签链接与 Markdown 工具栏，桌面陪伴支持音乐节拍驱动与提醒气泡，并修复独立窗口拖动；16 个桌面组件、28 套主题，日程、待办、项目、黄历、速达与内置浏览器收在同一张桌面。单文件绿色版：不登录、无广告、数据保存在本机 SQLite、不是订阅。">
 <meta name="theme-color" content="#080b09">
 <link rel="canonical" href="https://tobaba.github.io/ucalendar-site/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="UCalendar · 日历最难的，不是看，是改">
-<meta property="og:description" content="UCalendar v3.13.0 正式版：新增桌面陪伴小U / 小橘、内置浏览器收藏与最近浏览、管理页行内删除与批量管理、番茄钟与音乐快捷键；16 个桌面组件、28 套主题，日程、待办、项目、黄历、速达与内置浏览器收在同一张桌面。单文件绿色版：不登录、无广告、数据保存在本机 SQLite、不是订阅。">
+<meta property="og:description" content="UCalendar v3.14.0 正式版：新增截图智能元素选区、实时桌面录屏与教学缩放、便签链接与 Markdown 工具栏，桌面陪伴支持音乐节拍驱动与提醒气泡，并修复独立窗口拖动；16 个桌面组件、28 套主题，日程、待办、项目、黄历、速达与内置浏览器收在同一张桌面。单文件绿色版：不登录、无广告、数据保存在本机 SQLite、不是订阅。">
 <meta property="og:image" content="https://tobaba.github.io/ucalendar-site/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="UCalendar · 日历最难的，不是看，是改">
-<meta name="twitter:description" content="UCalendar v3.13.0 正式版：新增桌面陪伴小U / 小橘、内置浏览器收藏与最近浏览、管理页行内删除与批量管理、番茄钟与音乐快捷键；16 个桌面组件、28 套主题，日程、待办、项目、黄历、速达与内置浏览器收在同一张桌面。单文件绿色版：不登录、无广告、数据保存在本机 SQLite、不是订阅。">
+<meta name="twitter:description" content="UCalendar v3.14.0 正式版：新增截图智能元素选区、实时桌面录屏与教学缩放、便签链接与 Markdown 工具栏，桌面陪伴支持音乐节拍驱动与提醒气泡，并修复独立窗口拖动；16 个桌面组件、28 套主题，日程、待办、项目、黄历、速达与内置浏览器收在同一张桌面。单文件绿色版：不登录、无广告、数据保存在本机 SQLite、不是订阅。">
 <meta name="twitter:image" content="https://tobaba.github.io/ucalendar-site/og.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23101612'/%3E%3Crect x='14' y='16' width='36' height='32' rx='6' fill='none' stroke='%23e9e5d6' stroke-width='3'/%3E%3Cpath d='M14 26h36' stroke='%23e9e5d6' stroke-width='3'/%3E%3Cpath d='M24 12v8M40 12v8' stroke='%237bd7b1' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='37' r='4' fill='%237bd7b1'/%3E%3C/svg%3E">
 <style>
@@ -385,7 +385,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
   <aside class="sidebar" aria-label="页面导航">
     <a class="brand" href="#overview" aria-label="UCalendar 首页">
       <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="8" width="48" height="48" rx="14" fill="#101612"/><rect x="17" y="19" width="30" height="27" rx="5" fill="none" stroke="#e9e5d6" stroke-width="2.5"/><path d="M17 28h30" stroke="#e9e5d6" stroke-width="2.5"/><path d="M25 15v7M39 15v7" stroke="#7bd7b1" stroke-width="3.5" stroke-linecap="round"/><circle cx="32" cy="37" r="3.5" fill="#7bd7b1"/></svg>
-      <b>UCalendar</b><span class="ver">3.13.0 正式版</span>
+      <b>UCalendar</b><span class="ver">3.14.0 正式版</span>
     </a>
     <p class="side-sub">Windows 桌面日历 · 待办 · AI 秘书</p>
     <p class="side-label">页面</p>
@@ -404,7 +404,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
       <a href="manual/">用户手册 ↗</a>
     </nav>
     <div class="side-foot">
-      <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 UCalendar <small>16.9 MB</small></a>
+      <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 UCalendar <small>17.0 MB</small></a>
       <a class="side-link" href="https://github.com/tobaba/UCalendar" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
   </aside>
@@ -413,7 +413,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
     <main>
       <section class="hero wrap" id="overview" aria-labelledby="hero-title">
         <div class="kicker hero-kicker">
-          <span class="live">v3.13.0 正式版</span>
+          <span class="live">v3.14.0 正式版</span>
           <span>Windows 桌面日历 · 项目 / 黄历 / AI 秘书</span>
           <span class="claim"><b>单文件绿色版</b>：不登录 · 无广告 · 本地存储 · 不是订阅</span>
         </div>
@@ -421,7 +421,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
           <h1 id="hero-title">日历最难的，不是看，是改</h1>
           <p class="lead">会改期、待办会变、项目会推进、计划会撞车。UCalendar 把日程、待办、项目和桌面组件放在同一张桌面上；说一句“改到下午三点”，AI 秘书直接改，改完还能撤回；截图、录屏、贴图与桌面陪伴也在同一个入口。</p>
           <div class="cta-row">
-            <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 UCalendar <small>16.9 MB</small></a>
+            <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 UCalendar <small>17.0 MB</small></a>
             <a class="btn ghost" href="manual/">用户手册</a>
           </div>
           <div class="facts" aria-label="产品事实">
@@ -570,32 +570,32 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
       <section id="updates" class="wrap" aria-labelledby="update-title">
         <div class="sec-head">
           <div>
-            <div class="kicker">04 · 最新 v3.13.0 · 正式版</div>
-            <h2 id="update-title">3.13.0 正式版：桌面陪伴、浏览器收藏与更顺手的日常</h2>
+            <div class="kicker">04 · 最新 v3.14.0 · 正式版</div>
+            <h2 id="update-title">3.14.0 正式版：智能元素选区、实时桌面录屏与更稳的日常</h2>
           </div>
-          <p class="lead">小U / 小橘陪在桌面；内置浏览器收藏与最近浏览；管理页行内删除与批量管理；番茄钟、音乐快捷键一起补齐。</p>
+          <p class="lead">截图自动识别界面元素，录屏改在实时桌面上圈选并支持教学缩放；便签链接、快捷添加、桌面陪伴节拍与独立窗口拖动一起补齐。</p>
         </div>
         <div class="updates">
           <article class="update">
-            <span class="tag">桌面陪伴 · 新增</span>
-            <h3>小U / 小橘住进桌面，听歌时会跟着轻摆</h3>
-            <p>Windows Pro 新增桌面陪伴：3D 工位场景、键鼠输入联动、歇一会儿姿态、六种表情、音乐节拍轻摆与音符粒子、久坐提醒气泡与全屏静默；支持右键菜单、滚轮缩放、鼠标穿透与 <code>Ctrl+Alt+G</code> 全局快捷键。新配置默认关闭，配置与角色包随备份迁移。</p>
+            <span class="tag">截图 · 智能元素选区</span>
+            <h3>悬停高亮、单击选中，标注整块应用</h3>
+            <p>截图选区自动高亮光标下的界面元素，单击选中进入编辑、滚轮切换候选层级；矩形、椭圆、高亮、马赛克、模糊、荧光区域等标注可一键应用到整个元素。文字标注支持选中、拖动、旋转、八向缩放与自动换行。</p>
             <a class="more" href="https://github.com/tobaba/UCalendar/releases" target="_blank" rel="noopener">查看更新记录 ↗</a>
           </article>
           <article class="update">
-            <span class="tag">浏览器 · 收藏与历史</span>
-            <h3>工具栏星标、历史搜索与地址栏联想</h3>
-            <p>内置浏览器新增收藏与最近浏览：星标当前页、搜索 / 单条删除 / 清空历史，地址栏按当前浏览记录做前缀联想，<code>Ctrl+D</code> 收藏、<code>Ctrl+H</code> 打开收藏与历史面板。</p>
+            <span class="tag">录屏 · 实时桌面与教学缩放</span>
+            <h3>在真实桌面上圈选，Ctrl + 滚轮放大讲解</h3>
+            <p>录屏选区直接显示实时桌面，支持自动识别元素与窗口后圈选；录制中按住 Ctrl + 滚轮在 1×–3× 间教学缩放，Ctrl + 右键或 HUD 还原，配合倍率预览、光标发光拖尾、倒计时卡片与可收起实时预览。</p>
           </article>
           <article class="update">
-            <span class="tag">日程 / 待办 / 便签 · 管理页</span>
-            <h3>行内删除、批量管理，重复日程先选作用域</h3>
-            <p>管理页支持卡片 / 行内删除与批量管理；重复日程删除时确认整个系列、仅此实例或本次及以后；行右键菜单与多选快捷操作补齐，我的主页时间线同步接入删除确认与失败提示。</p>
+            <span class="tag">便签 / 我的主页 / 快捷添加</span>
+            <h3>链接可识别编辑，留空直接新建</h3>
+            <p>便签支持识别与编辑网页 / 本地链接，Markdown 工具栏补齐链接、格式与表格操作；我的主页速达卡可切换分区，主面板与主页快捷添加留空直接打开新建窗口，删除日程或待办后自动关闭对应编辑窗。</p>
           </article>
           <article class="update">
-            <span class="tag">番茄钟 · 音乐 · 其他</span>
-            <h3>提前提醒、全屏休息与音乐全局快捷键</h3>
-            <p>番茄钟新增提前提醒、中断恢复与全屏休息；音乐上一曲 / 下一曲 / 播放暂停可设全局快捷键，启动时默认静默恢复本地播放；主面板时钟悬停显示今日 / 今年进度与开机建议，天气图标统一为 WebP。</p>
+            <span class="tag">桌面陪伴 · 性能与修复</span>
+            <h3>跟着节拍点头轻摆，提醒改在角色旁显示</h3>
+            <p>音乐播放时按频谱起音、节拍与相位驱动小U / 小橘轻摆、点头、音频特效与音符粒子；纯提醒优先以气泡显示在角色旁。同步优化常驻动画与空闲渲染调度，修复预热窗口挂起失效与独立窗口拖动 / 双击最大化问题。</p>
           </article>
         </div>
         <div class="pet-duo">
@@ -605,7 +605,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
             </div>
             <figcaption class="panel-cap">
               <span class="pet-name">小橘<em>桌面陪伴 · 橘猫</em></span>
-              <p><b>耳机一戴，谁都不爱。</b>音乐一响就跟着节拍晃，冒出小音符；你敲键盘，它也跟着起哄。摸摸头会眯眼冒爱心，忙不过来还会替你冒汗。</p>
+              <p><b>耳机一戴，谁都不爱。</b>按频谱起音、节拍与相位驱动轻摆点头，冒出小音符；你敲键盘，它也跟着起哄。摸摸头会眯眼冒爱心，忙不过来还会替你冒汗。</p>
               <span class="pet-meta">真实界面 · 听歌 / 打字 / 摸头</span>
             </figcaption>
           </figure>
@@ -615,7 +615,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
             </div>
             <figcaption class="panel-cap">
               <span class="pet-name">小U<em>私人秘书 · 搭档</em></span>
-              <p><b>你没空的时候，她替你认真。</b>你敲键盘，她也同步敲；专注时闭眼凝神、光环绕头，被摸头会脸红冒爱心，任务太急还会偷偷冒汗。</p>
+              <p><b>你没空的时候，她替你认真。</b>你敲键盘，她也同步敲；音乐响起跟着节拍点头轻摆，纯提醒会以气泡出现在身边。专注时闭眼凝神、光环绕头，被摸头会脸红冒爱心。</p>
               <span class="pet-meta">真实界面 · 专注 / 开心 / 冒汗</span>
             </figcaption>
           </figure>
@@ -671,7 +671,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
           <article class="tool-point">
             <span class="tag">主页</span>
             <h3>六张卡片，一眼看完今天</h3>
-            <p>今日安排、天气、便签、重要日、速达与本周日历；卡片可拖拽、隐藏或恢复默认。</p>
+            <p>今日安排、天气、便签、重要日、速达与本周日历；卡片可拖拽、隐藏或恢复默认，速达卡可切换指定分区。</p>
           </article>
           <article class="tool-point">
             <span class="tag">浏览器</span>
@@ -857,7 +857,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
               <p class="ed-lead">从一条日程到一年的节奏，都落在同一份本地数据里。</p>
             </header>
             <ul>
-              <li><span class="feat-num" aria-hidden="true">01</span><div><b>日程 / 待办 / 便签</b><span class="feat-desc">月历、提醒、四象限、模板与自然语言速记</span></div></li>
+              <li><span class="feat-num" aria-hidden="true">01</span><div><b>日程 / 待办 / 便签</b><span class="feat-desc">月历、提醒、四象限、模板、自然语言速记与链接 / Markdown 便签</span></div></li>
               <li><span class="feat-num" aria-hidden="true">02</span><div><b>我的主页 / 重要日</b><span class="feat-desc">一页总览；节假日、生日、纪念日、倒数日与节气</span></div></li>
               <li><span class="feat-num" aria-hidden="true">03</span><div><b>项目 / 课程表 / 每日打卡</b><span class="feat-desc">阶段进度、周网格、习惯连续与健康快记</span></div></li>
               <li><span class="feat-num" aria-hidden="true">04</span><div><b>今日节奏 / 日迹 / 时间册</b><span class="feat-desc">排程、日迹底稿与可导出画册</span></div></li>
@@ -873,9 +873,9 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
               <p class="ed-lead">桌面组件、截图录屏、浏览器与 AI 秘书共用同一套本机数据。</p>
             </header>
             <ul>
-              <li><span class="feat-num" aria-hidden="true">01</span><div><b>16 个桌面组件 · 28 套主题 · 桌面陪伴</b><span class="feat-desc">拖拽、贴边隐藏、收起胶囊、工作区预设；小U / 小橘双角色</span></div></li>
+              <li><span class="feat-num" aria-hidden="true">01</span><div><b>16 个桌面组件 · 28 套主题 · 桌面陪伴</b><span class="feat-desc">拖拽、贴边隐藏、收起胶囊、工作区预设；小U / 小橘节拍陪伴与提醒气泡</span></div></li>
               <li><span class="feat-num" aria-hidden="true">02</span><div><b>自定义任务栏时钟 / 系统监控</b><span class="feat-desc">日期、农历、天气与 CPU / 内存 / GPU / 网络</span></div></li>
-              <li><span class="feat-num" aria-hidden="true">03</span><div><b>截图 / 录屏 / 贴图</b><span class="feat-desc">标注、OCR、长截图、MP4 / GIF、水印签章、钉图拼贴</span></div></li>
+              <li><span class="feat-num" aria-hidden="true">03</span><div><b>截图 / 录屏 / 贴图</b><span class="feat-desc">智能元素选区、标注、OCR、长截图、实时桌面录屏与教学缩放、MP4 / GIF、水印签章、钉图拼贴</span></div></li>
               <li><span class="feat-num" aria-hidden="true">04</span><div><b>内置浏览器 / 网页助手</b><span class="feat-desc">多标签、登录态保留、收藏与最近浏览、页面图片、转 Markdown</span></div></li>
               <li><span class="feat-num" aria-hidden="true">05</span><div><b>音乐播放 / 剪贴板历史</b><span class="feat-desc">五平台搜索、本地曲库与在线下载、歌词；上一曲 / 下一曲 / 播放暂停快捷键</span></div></li>
               <li><span class="feat-num" aria-hidden="true">06</span><div><b>AI 私人秘书</b><span class="feat-desc">改期、增删待办、联网搜索、文件读写与工具审批</span></div></li>
@@ -891,11 +891,11 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
       <section id="download" class="wrap" aria-labelledby="download-title">
         <div class="download-card">
           <div>
-            <div class="kicker">09 · 下载 v3.13.0 正式版</div>
+            <div class="kicker">09 · 下载 v3.14.0 正式版</div>
             <h2 id="download-title">先用起来。觉得值，再获取支持码</h2>
             <p class="lead">单文件绿色版：不登录、无广告、本地存储、不是订阅。下载后可体验完整功能 14 天；之后自愿获取支持码永久解锁，数据始终留在本机。</p>
             <div class="cta-row">
-              <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 UCalendar <small>16.9 MB</small></a>
+              <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 UCalendar <small>17.0 MB</small></a>
               <a class="btn ghost" href="manual/">用户手册</a>
             </div>
             <p class="note">Windows 10 / 11；缺 WebView2 首次启动会自动安装。UCalendar 使用 <span class="mono">CN=UCalendar Studio</span> 代码签名，SmartScreen 首次仍可能提示，可从 Releases 核对文件大小。</p>
@@ -924,7 +924,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
               <p class="faq-lead">先把隐私、稳定性和支持方式说清楚。下载即可体验完整功能，觉得值再获取支持码、永久解锁。</p>
             </div>
             <div class="faq-actions">
-              <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 UCalendar <small>16.9 MB</small></a>
+              <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 UCalendar <small>17.0 MB</small></a>
               <a class="btn ghost" href="#editions">看完整功能</a>
             </div>
           </div>
@@ -961,11 +961,11 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
             </details>
             <details>
               <summary>现在版本稳定吗？可以放心长期用吗？</summary>
-              <p>可以。v3.13.0 新增桌面陪伴（小U / 小橘）、内置浏览器收藏与最近浏览、管理页行内删除与批量管理、番茄钟提前提醒 / 全屏休息与音乐全局快捷键，并收敛 WebView2 挂起与内存档位、修复陪伴「歇一会儿」被鼠标打断等问题；已有安装覆盖 exe 即可，数据保留。不承诺零问题，但高频坑已清掉，适合当主力日历长期用；遇到问题欢迎在 GitHub Issues 反馈。</p>
+              <p>可以。v3.14.0 新增截图智能元素选区、实时桌面录屏与教学缩放、便签链接 / Markdown 工具栏，桌面陪伴支持频谱节拍驱动与纯提醒气泡，并修复独立窗口拖动 / 双击最大化与预热窗口挂起导致的偶发失效；已有安装覆盖 exe 即可，数据保留。不承诺零问题，但高频坑已清掉，适合当主力日历长期用；遇到问题欢迎在 GitHub Issues 反馈。</p>
             </details>
             <details>
               <summary>录屏怎么用？HUD 和取景框会被录进去吗？</summary>
-              <p>截图工具条点「录屏」或按 <code>Ctrl+Alt+R</code> 框选区域，在录制设置中选 MP4 或 GIF、帧率、画质、系统声音与麦克风、鼠标指针、点击特效、倒计时、水印文字或图片和保存目录，点「开始录制」。录制中 HUD 可实时预览、暂停 / 继续 / 停止；默认按住左 Ctrl + 滚轮在 1×–3× 间缩放（录制设置里可改左 Alt，同修饰键 + 中键还原），取景框、边框与 HUD 不会进入成片。录屏在 Windows 上提供。</p>
+              <p>截图工具条点「录屏」或按 <code>Ctrl+Alt+R</code> 进入实时桌面选区，可自动识别元素 / 窗口后单击圈选，也可手动拖拽；在录制设置中选 MP4 或 GIF、帧率、画质、系统声音与麦克风、鼠标指针、点击特效、倒计时、水印文字或图片和保存目录，点「开始录制」。录制中 HUD 可实时预览（可收起 / 展开）、暂停 / 继续 / 停止；默认按住左 Ctrl + 滚轮在 1×–3× 间缩放（录制设置里可改左 Alt，Ctrl + 右键或 HUD 还原），并有光标发光拖尾与倒计时卡片。取景框、边框与 HUD 不会进入成片。录屏在 Windows 上提供。</p>
             </details>
             <details>
               <summary>升级或换电脑会丢数据吗？</summary>
@@ -982,7 +982,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px}
               <h4>把完整能力用起来</h4>
               <p>项目管理、日迹、时间册、桌面陪伴、内置浏览器、截图录屏与 16 个桌面组件，都在同一个 exe 里。</p>
             </div>
-            <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 UCalendar <small>16.9 MB</small></a>
+            <a class="btn primary" href="https://github.com/tobaba/UCalendar/releases/latest/download/UCalendar.exe">下载 UCalendar <small>17.0 MB</small></a>
           </div>
         </div>
       </section>
